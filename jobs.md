@@ -4,9 +4,9 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 972
+**Active matching jobs:** 971
 
-**New in the last 24 hours:** 1
+**New in the last 24 hours:** 0
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -113,7 +113,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Revantage Corporate Services | Insurance Technology & AI Analytics Intern | Analytics | Dallas, TX, Chicago, IL | simplify | 2026-10-28 09:18 PM EDT | [Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539) |
 | 🇺🇸 USA |  | DriveWealth | AI Consulting Associate Program – AI Engineer Intern | Machine Learning / AI | Chicago, IL | simplify | 2026-10-28 01:32 AM EDT | [Apply](https://jobs.ashbyhq.com/drivewealth/a214dd6c-e3ac-481e-8308-bf74c2032b8a/application?embed=true) |
 | 🇺🇸 USA |  | Powertown | Machine Learning Engineer Intern | Machine Learning / AI | Boston, MA | simplify | 2026-10-28 01:32 AM EDT | [Apply](https://jobs.ashbyhq.com/powertown/754a7189-5505-459d-a7d3-dda2e0eaf38b/application?embed=true) |
-| 🇺🇸 USA |  | EQT Corporation | AI Intern | Machine Learning / AI | Remote in USA | simplify | 2026-10-27 12:15 PM EDT | [Apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5462562008) |
 | 🇺🇸 USA |  | Zillow | Data Science Intern | Data Science | Seattle, WA | simplify | 2026-10-27 01:33 AM EDT | [Apply](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Data-Science-Intern_P751677-1) |
 | 🇺🇸 USA |  | Meta | Research Scientist Intern - AI Core Machine Learning | Machine Learning / AI | Seattle, WA, Bellevue, WA, Sunnyvale, CA | simplify | 2026-10-23 08:54 PM EDT | [Apply](https://www.metacareers.com/jobs/1648122343381284) |
 | 🇺🇸 USA |  | UL Solutions | Data Science Intern | Data Science | Northbrook, IL, Chicago, IL | simplify | 2026-10-23 11:12 AM EDT | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629) |
@@ -226,7 +225,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | TikTok | Machine Learning Scientist Intern - Global E-Commerce Content Recommendation | Machine Learning / AI | Seattle, WA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://lifeattiktok.com/search/7525650208522193159) |
 | 🇺🇸 USA |  | Radix Trading | Quantitative Technologist C++ Intern | GIS / Geospatial | Chicago, IL | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://job-boards.greenhouse.io/radixuniversity/jobs/8500265002) |
 | 🇺🇸 USA |  | Output Biosciences | Research Intern, Machine Learning | Machine Learning / AI | New York, NY, San Francisco, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.ashbyhq.com/output/da2723ca-a418-49f1-b7da-a4f383dd8239) |
-| 🌎 Other | 🔥 NEW | L.L.Bean | Marketing Analytics Intern | Analytics | Freeport, ME | simplify | 2026-11-28 01:44 PM EST | [Apply](https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305) |
+| 🌎 Other |  | L.L.Bean | Marketing Analytics Intern | Analytics | Freeport, ME | simplify | 2026-11-28 01:44 PM EST | [Apply](https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305) |
 | 🌎 Other |  | Carpenter Technology | Business Continuity Data Analyst & Reporting Intern | Analytics | Reading, PA | simplify | 2026-11-27 09:46 PM EST | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047) |
 | 🌎 Other |  | Maersk | Insights & Analytics Intern | Analytics | Santa Fe Springs, CA | simplify | 2026-11-27 09:46 PM EST | [Apply](https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969) |
 | 🌎 Other |  | Samsung | Data Engineer Intern | Data Engineering | Plano, TX | simplify | 2026-11-27 09:46 PM EST | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374) |
