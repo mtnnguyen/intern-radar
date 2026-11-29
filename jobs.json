@@ -1,5 +1,37 @@
 [
   {
+    "id": "5f2f7ee352afe9188a23",
+    "company": "PayPal",
+    "source": "simplify",
+    "title": "Machine Learning Engineer Intern",
+    "location": "San Jose, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
+    "published_at": 1793836800,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-11-29T07:14:54.827018+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e955ecd26b177748603f",
+    "company": "PayPal",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "San Jose, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
+    "published_at": 1793836800,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-11-29T07:14:54.826974+00:00",
+    "status": "open"
+  },
+  {
     "id": "06e9e93f7aaba3679ee7",
     "company": "L.L.Bean",
     "source": "simplify",
@@ -9033,7 +9065,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-10-29T23:39:15.162459+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "627c3fb972730c84614c",
