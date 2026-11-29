@@ -4,7 +4,7 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 973
+**Active matching jobs:** 972
 
 **New in the last 24 hours:** 1
 
@@ -240,7 +240,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Revelyst | IT AI Process Innovation Intern - Business Intelligence | Analytics | Irvine, CA | simplify | 2026-11-27 09:46 PM EST | [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666) |
 | 🌎 Other |  | Regeneron Pharmaceuticals | Workplace Strategy & Planning Analytics Intern | Analytics | Tarrytown, NY | simplify | 2026-11-27 09:46 PM EST | [Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1) |
 | 🌎 Other |  | Regeneron Pharmaceuticals | Environment Intern - Health & Safety Training & Analytics | Analytics | Tarrytown, NY | simplify | 2026-11-27 09:46 PM EST | [Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2) |
-| 🌎 Other |  | Northrop Grumman | Artificial Intelligence/Machine Learning Engineer Intern | Machine Learning / AI | Morrisville, NC | simplify | 2026-11-27 09:46 PM EST | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-AI-ML-Engineering-Intern---Morrisville-NC_R10261585-1) |
 | 🌎 Other |  | Generac | AI Engineer Intern | Machine Learning / AI | Waukesha, WI | simplify | 2026-11-27 09:46 PM EST | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511) |
 | 🌎 Other |  | Generac | Consumer Experience Data Analyst Intern | Analytics | Pewaukee, WI | simplify | 2026-11-27 09:46 PM EST | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Pewaukee-WI---USA/Consumer-Experience-Data-Analyst-Intern_JR17206) |
 | 🌎 Other |  | Baker Hughes | Modelling and Data Analytics Intern | Analytics | Farnborough, UK | simplify | 2026-11-27 09:46 PM EST | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444) |
@@ -467,8 +466,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Constellation Energy | Geothermal Production Analytics Engineer Intern | Data Engineering, Analytics | Middletown, CA | simplify | 2026-11-05 09:04 AM EST | [Apply](https://jobs.constellationenergy.com/jobs/140400?icims=1&lang=en-us) |
 | 🌎 Other |  | Constellation Energy | Load Forecasting & Analytics Intern | Analytics | Baltimore, MD | simplify | 2026-11-05 09:04 AM EST | [Apply](https://jobs.constellationenergy.com/jobs/139493?icims=1&lang=en-us) |
 | 🌎 Other |  | 84 Lumber | Business Intelligence Intern - Business Intelligence | Analytics | Eighty Four, PA | simplify | 2026-11-05 09:04 AM EST | [Apply](https://careers.84lumber.com/jobs/26178?icims=1) |
-| 🌎 Other |  | PayPal | Data Scientist Intern | Data Science | San Jose, CA | simplify | 2026-11-05 12:54 AM EST | [Apply](https://paypal.eightfold.ai/careers/job/274922982821) |
-| 🌎 Other |  | PayPal | Machine Learning Engineer Intern | Machine Learning / AI | San Jose, CA | simplify | 2026-11-05 12:54 AM EST | [Apply](https://paypal.eightfold.ai/careers/job/274922983149) |
+| 🌎 Other |  | PayPal | Data Scientist Intern | Data Science | San Jose, CA | simplify | 2026-11-05 12:54 AM EST | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582) |
+| 🌎 Other |  | PayPal | Machine Learning Engineer Intern | Machine Learning / AI | San Jose, CA | simplify | 2026-11-05 12:54 AM EST | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581) |
 | 🌎 Other |  | Toyota Research Institute | Automated Driving Advanced Development Intern - Machine Learning Research | Machine Learning / AI | Los Altos, CA | simplify | 2026-11-05 12:54 AM EST | [Apply](https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476/apply) |
 | 🌎 Other |  | Great American Insurance Company | Business Intelligence Intern - Power BI | Analytics | Cincinnati, OH | simplify | 2026-11-04 01:39 PM EST | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Business-Intelligence--Power-BI--Intern---Summer-2027_R9843) |
 | 🌎 Other |  | Procter & Gamble | Talent Analytics & Assessment Science Intern | Analytics | Cincinnati, OH | simplify | 2026-11-04 01:39 PM EST | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Intern--Talent-Analytics---Assessment-Science_R000162095) |
