@@ -1,5 +1,37 @@
 [
   {
+    "id": "449d8069b01c3fd5a160",
+    "company": "Live Nation Entertainment",
+    "source": "simplify",
+    "title": "Strategy and Analytics Intern",
+    "location": "Beverly Hills, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525",
+    "published_at": 1795996800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-11-30T14:36:38.045808+00:00",
+    "status": "open"
+  },
+  {
+    "id": "059ad7ab2748d59d9a1d",
+    "company": "Travelers",
+    "source": "simplify",
+    "title": "Data Science Leadership Development Program Intern",
+    "location": "Hartford, CT, St Paul, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
+    "published_at": 1795996800,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-11-30T14:36:38.045756+00:00",
+    "status": "open"
+  },
+  {
     "id": "52c69693744772d84091",
     "company": "Micron Technology",
     "source": "simplify",
@@ -606,7 +638,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718733+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fc55febe597e2d0b89a9",
@@ -1087,7 +1119,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-28T02:46:54.698307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bd11e33123013b8836e9",
@@ -12238,7 +12270,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-23T00:36:01.860698+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6454a42a33038ff74bb6",
@@ -12255,7 +12287,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-23T00:36:01.860691+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c356f5ddbe62f275b1af",
@@ -12335,7 +12367,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-23T00:36:01.860582+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3ecb1fbb670f1ab030e3",
@@ -12994,7 +13026,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-20T23:39:08.907080+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ee189f7903c69b63ac33",
@@ -16395,7 +16427,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-09T19:43:57.452124+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bed70f9fba8ace6a5212",
@@ -17389,7 +17421,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-06T23:52:30.277157+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c110abd1f205d440f7ca",
@@ -17437,7 +17469,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-06T23:52:30.277012+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b785d8c9c98729429901",
