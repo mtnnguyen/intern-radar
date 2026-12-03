@@ -1,5 +1,343 @@
 [
   {
+    "id": "822d99b5145ce21175d8",
+    "company": "Space Dynamics Laboratory",
+    "source": "simplify",
+    "title": "Applied Scientific AI and Machine Learning Intern",
+    "location": "Albuquerque, NM",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship",
+    "published_at": 1796311690,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034832+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9bd7cd40bcc2e33e7afc",
+    "company": "SOCOTEC UK & Ireland",
+    "source": "simplify",
+    "title": "AI Intern",
+    "location": "London, UK, Altrincham, UK, Bretby, Burton-on-Trent, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689",
+    "published_at": 1796295701,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034764+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e033a72ca1baa89917e9",
+    "company": "Dewberry",
+    "source": "simplify",
+    "title": "GIS Analyst Intern",
+    "location": "Tampa, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers-dewberry.icims.com/jobs/18352/job?mobile=true&needsRedirect=false",
+    "published_at": 1796256000,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034756+00:00",
+    "status": "open"
+  },
+  {
+    "id": "50e1788a9d8ac5f0ee91",
+    "company": "General Dynamics Mission Systems",
+    "source": "simplify",
+    "title": "Data Engineering and Analytics Intern",
+    "location": "Scottsdale, AZ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false",
+    "published_at": 1796256000,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034690+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c2646e2d9e4f4eeb0c77",
+    "company": "Analysis Group",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Montreal, QC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false",
+    "published_at": 1796256000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034614+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ede353dba85dadd25285",
+    "company": "Analysis Group",
+    "source": "simplify",
+    "title": "Senior Data Science Intern",
+    "location": "Montreal, QC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false",
+    "published_at": 1796256000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034605+00:00",
+    "status": "open"
+  },
+  {
+    "id": "39f26b9215e3a02f4a4b",
+    "company": "Analysis Group",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job?mobile=true&needsRedirect=false",
+    "published_at": 1796256000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034596+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f5d1024e369206c2324b",
+    "company": "Analysis Group",
+    "source": "simplify",
+    "title": "Senior Data Science Intern",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false",
+    "published_at": 1796256000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034580+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9104d231b3a73706dffb",
+    "company": "Mayo Clinic",
+    "source": "simplify",
+    "title": "Computational Pathology and AI Intern",
+    "location": "Rochester, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828",
+    "published_at": 1796255835,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034562+00:00",
+    "status": "open"
+  },
+  {
+    "id": "fc7e3868d30da7483ce1",
+    "company": "Tapestry",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Jacksonville, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
+    "published_at": 1796169600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034532+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e866da99ddfb7a32322f",
+    "company": "PrizePicks",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Atlanta, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://prizepicks.com/position?gh_jid=8209421003",
+    "published_at": 1796233263,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034518+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ccbc75533dc251dafb6b",
+    "company": "Atlassian",
+    "source": "simplify",
+    "title": "Financial Data Analyst Intern",
+    "location": "SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job",
+    "published_at": 1796169600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034438+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f05e3a010bb2fb6b8846",
+    "company": "Shamrock Foods Company",
+    "source": "simplify",
+    "title": "Data Science Intern - Workforce Intelligence",
+    "location": "Phoenix, AZ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df",
+    "published_at": 1796254842,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034429+00:00",
+    "status": "open"
+  },
+  {
+    "id": "40f6375eeee7c848ec0d",
+    "company": "GoFundMe",
+    "source": "simplify",
+    "title": "Machine Learning Engineer Intern",
+    "location": "SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+    "published_at": 1796253715,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034417+00:00",
+    "status": "open"
+  },
+  {
+    "id": "531b462ce9c31ed0ed60",
+    "company": "Langan Engineering & Environmental Services",
+    "source": "simplify",
+    "title": "GIS Intern Co-op - GIS",
+    "location": "Denver, CO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
+    "published_at": 1796230034,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034377+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e8167c46d687903ab2f9",
+    "company": "Langan Engineering & Environmental Services",
+    "source": "simplify",
+    "title": "GIS Intern Co-op - GIS",
+    "location": "Charlotte, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
+    "published_at": 1796230001,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034369+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2db9f764066d376a82eb",
+    "company": "Langan Engineering & Environmental Services",
+    "source": "simplify",
+    "title": "GIS Intern Co-op - GIS",
+    "location": "Philadelphia, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009",
+    "published_at": 1796230020,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034361+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ff789ebbc0008547de8a",
+    "company": "W.R. Berkley",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Chesterfield, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false",
+    "published_at": 1796169600,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034316+00:00",
+    "status": "open"
+  },
+  {
+    "id": "94ebc06132479beae2b9",
+    "company": "Veradigm",
+    "source": "simplify",
+    "title": "Client Success Analytics Intern",
+    "location": "Raleigh, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224",
+    "published_at": 1796169600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034213+00:00",
+    "status": "open"
+  },
+  {
+    "id": "371098c4541452957007",
+    "company": "Moog",
+    "source": "simplify",
+    "title": "Computer Science Intern - Data Analytics",
+    "location": "Buffalo, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766",
+    "published_at": 1796169600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034156+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d25c87f7ee92549a81ae",
+    "company": "Granite Construction",
+    "source": "simplify",
+    "title": "People Analytics Intern - Data Engineering",
+    "location": "Watsonville, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545",
+    "published_at": 1796169600,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-03T19:58:11.034103+00:00",
+    "status": "open"
+  },
+  {
     "id": "f02fe997adc6d9166a8b",
     "company": "RaceTrac",
     "source": "simplify",
@@ -223,7 +561,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-02T18:34:00.096260+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2d48935a8c3fa9784757",
@@ -255,7 +593,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-02T18:34:00.096228+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "95e09a21fce51a8de62e",
@@ -400,7 +738,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-01T23:44:03.506248+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a1cd017933c2b810d3c8",
@@ -416,7 +754,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-01T23:44:03.506229+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "74bd3b806585135e003b",
@@ -577,7 +915,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-01T23:44:03.506081+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "765dc023b8352c00f0b2",
@@ -899,7 +1237,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-01T05:03:28.086921+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9cdb6d2570b035d8469c",
@@ -1652,7 +1990,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-28T02:46:54.718934+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3e253cf4e72981895bfe",
@@ -1924,7 +2262,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-28T02:46:54.718634+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4fb2cf2975bc46c770ef",
@@ -2229,7 +2567,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-28T02:46:54.718275+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "dcecf0c1aac0848543df",
@@ -2293,7 +2631,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-11-27T11:29:41.577405+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6241f06724e7149371a6",
@@ -2678,7 +3016,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-11-24T16:04:33.204941+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9b0fa8b2f725dbe0a0f2",
@@ -5393,7 +5731,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-13T10:03:39.475665+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e7ec61f977791324ab4b",
@@ -5506,7 +5844,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-13T02:42:55.927491+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d80dc00adfa3c5f68965",
@@ -7893,7 +8231,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-06T01:29:46.123663+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9f11bae7995c0b2ba258",
@@ -7941,7 +8279,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-06T01:29:46.123587+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6330bf55c6b11d469069",
@@ -8454,7 +8792,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-05T05:54:27.522929+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "eea46b01378f909929b9",
@@ -9015,7 +9353,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-03T03:39:36.304141+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "17dcd857453b482a6a7a",
@@ -9403,7 +9741,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-02T13:45:54.468337+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5b7e9dbf03eb4c9cbaa5",
@@ -10223,7 +10561,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-29T23:39:15.162505+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c28728e7e8506f7f5ca9",
@@ -10351,7 +10689,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-29T19:48:05.974621+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c1a8d8363cb40990cdd8",
@@ -10783,7 +11121,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-29T01:18:25.716396+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0da8a0bd3558c1e9078c",
@@ -10943,7 +11281,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-29T01:18:25.716139+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7feff42d78284dcab447",
@@ -11023,7 +11361,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-29T01:18:25.716013+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "3ca9871649093c5587dc",
@@ -12932,7 +13270,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-10-23T15:12:07.368185+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9591291d0554f738e400",
@@ -13509,7 +13847,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-23T00:36:01.860592+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d66f9e7b7c8d4d7eb3c6",
@@ -16543,7 +16881,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-13T23:51:45.262427+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9ed361cd1c0742846c0e",
@@ -16624,7 +16962,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-13T23:51:45.262182+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1907f4407a9a89083399",
@@ -20216,7 +20554,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-02T23:46:44.025294+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1247a7ca6403bcfa583f",
@@ -20280,7 +20618,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-02T23:46:44.025099+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "d5e141f35c9cd73a891d",
@@ -22068,7 +22406,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-25T23:30:03.390692+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "93c1eee6381c5410d940",
@@ -23671,7 +24009,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-21T23:59:00.761024+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "40a857bc1fa55cecf4f6",
@@ -27645,7 +27983,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.540013+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3b69ea8c108d891f9919",
@@ -29057,7 +29395,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.531139+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f3f655c787383d4e8e5e",
@@ -29299,7 +29637,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3f64c6d50a6b5c0f62af",
@@ -34119,7 +34457,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.490935+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6ad99c1b7724744e75df",
@@ -34891,7 +35229,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.476307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4ed369b720d25909cece",
@@ -34923,7 +35261,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.476307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7dedc91d1e46b6165226",
@@ -34939,7 +35277,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.476307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "90fa633c2be0b838706c",
@@ -36158,7 +36496,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.475306+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "88364c7ef59aebfe98c0",
