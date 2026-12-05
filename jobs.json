@@ -1,5 +1,21 @@
 [
   {
+    "id": "37aabc49f4edd6d1c3f0",
+    "company": "Seven Research",
+    "source": "simplify",
+    "title": "Machine Learning Engineer Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+    "published_at": 1796467832,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-05T18:32:49.779230+00:00",
+    "status": "open"
+  },
+  {
     "id": "e4944df69da77add8858",
     "company": "NVIDIA",
     "source": "simplify",
@@ -7847,7 +7863,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-10T02:57:09.885895+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fedee61e75b432483107",
@@ -7863,7 +7879,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-10T02:57:09.885861+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "382e766e802debe71a07",
@@ -31531,7 +31547,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.507606+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "dbcf979e0578bf5079aa",
