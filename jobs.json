@@ -1,5 +1,197 @@
 [
   {
+    "id": "e5d609407a65c2c532a0",
+    "company": "Honeywell",
+    "source": "simplify",
+    "title": "Full Stack Data Engineer Co-op",
+    "location": "Atlanta, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301",
+    "published_at": 1796428629,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-05T01:46:56.572268+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a82eebd4b25919b4c0a4",
+    "company": "Honeywell",
+    "source": "simplify",
+    "title": "Data Engineer Intern - Data Engineering",
+    "location": "Atlanta, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
+    "published_at": 1796428628,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-05T01:46:56.572254+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d208dbcb99e65561ddb7",
+    "company": "Xometry",
+    "source": "simplify",
+    "title": "Marketing Analytics Intern",
+    "location": "Lexington, KY, North Bethesda, MD",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/xometry/jobs/5317432007",
+    "published_at": 1796416065,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-05T01:46:56.572237+00:00",
+    "status": "open"
+  },
+  {
+    "id": "612ddfbff7d1466e9f1b",
+    "company": "USAFacts",
+    "source": "simplify",
+    "title": "Graduate Research and Data Analyst Intern",
+    "location": "Bellevue, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
+    "published_at": 1796414555,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-05T01:46:56.572172+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b24bc54b0f04a4a898f8",
+    "company": "Tactile Medical",
+    "source": "simplify",
+    "title": "Data Analytics Intern - Enablement",
+    "location": "Minneapolis, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009",
+    "published_at": 1796418942,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-05T01:46:56.572156+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a639883ce7b72d96063f",
+    "company": "Kawartha Dairy",
+    "source": "simplify",
+    "title": "Sales Analytics Student Intern - Sales Strategy & Business Analytics",
+    "location": "Kawartha Lakes, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kawartha.bamboohr.com/careers/694/",
+    "published_at": 1796427673,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-05T01:46:56.572142+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2da105356c61963a61ac",
+    "company": "Parsons",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Huntsville, AL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
+    "published_at": 1796342400,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-05T01:46:56.571981+00:00",
+    "status": "open"
+  },
+  {
+    "id": "3d55ab6bc9d25ebd9968",
+    "company": "North Carolina's Electric Cooperatives",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Raleigh, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354",
+    "published_at": 1796425409,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-05T01:46:56.571961+00:00",
+    "status": "open"
+  },
+  {
+    "id": "cf033a544ceac4da00ff",
+    "company": "Bloom Nutrition",
+    "source": "simplify",
+    "title": "Influencer Marketing Data Analyst Intern",
+    "location": "Austin, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429",
+    "published_at": 1796342400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-05T01:46:56.571921+00:00",
+    "status": "open"
+  },
+  {
+    "id": "eb7e603bc1869f4df749",
+    "company": "Jones Lang LaSalle",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Atlanta, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
+    "published_at": 1796342400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-05T01:46:56.571893+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5acf87084619954a8f45",
+    "company": "McKinstry",
+    "source": "simplify",
+    "title": "AI Intern",
+    "location": "Seattle, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false",
+    "published_at": 1796426657,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-05T01:46:56.571854+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6b1b39be82a6c1473c89",
+    "company": "First Financial Bank",
+    "source": "simplify",
+    "title": "Advanced Analytics & Product Delivery Intern",
+    "location": "Cincinnati, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461",
+    "published_at": 1796342400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-05T01:46:56.571798+00:00",
+    "status": "open"
+  },
+  {
     "id": "7d94d137e7d2331c00dc",
     "company": "Entrust",
     "source": "simplify",
@@ -607,7 +799,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-03T19:58:11.034518+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ccbc75533dc251dafb6b",
@@ -5088,7 +5280,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-20T01:11:53.512384+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1d27c7c255ea0c53e698",
@@ -5553,7 +5745,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-17T04:50:39.396232+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "d875a9110136872b7217",
@@ -6132,7 +6324,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-13T10:03:39.475711+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "ba4776adb4fca9e1c6f6",
@@ -6180,7 +6372,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-13T10:03:39.475606+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "0cba132b44b631d08004",
@@ -6341,7 +6533,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-13T02:42:55.927432+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "50a8669875a273bbb9dc",
@@ -7111,7 +7303,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-11T03:04:07.550348+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "e59eba946ee9b498a05d",
@@ -8007,7 +8199,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-09T20:41:54.357004+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "ada460cdccd66a2367c7",
@@ -9642,7 +9834,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-03T23:38:08.776608+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "88331b1dfdb82dcb45bf",
@@ -16767,7 +16959,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-15T00:09:17.418170+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "52c97e1fab3e7ae63196",
@@ -16784,7 +16976,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-10-15T00:09:17.418158+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "6bb158a9e996df69e0e3",
@@ -16800,7 +16992,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-15T00:09:17.418146+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "4cb76b1652f69f987684",
@@ -16816,7 +17008,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-15T00:09:17.418134+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "7778e531b5af04afd067",
@@ -16832,7 +17024,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-15T00:09:17.418122+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "ea80a2aee50ab263f4ac",
@@ -16880,7 +17072,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-15T00:09:17.418071+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "248cc97490cffedd471e",
@@ -16896,7 +17088,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-15T00:09:17.418059+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "23c7663f916cf3126125",
@@ -17137,7 +17329,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-14T02:53:49.161564+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "48f98e4676f0cc46ede5",
@@ -18196,7 +18388,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-10T02:43:23.212463+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "472293a4a86307cf64f7",
@@ -18420,7 +18612,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-09T07:28:36.694278+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "3b782afe4b15844db6e6",
@@ -18436,7 +18628,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-09T07:28:36.694229+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "ae7d2291a872b8f6d189",
@@ -18708,7 +18900,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-08T15:58:58.829802+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "1f754d333e69f0a68230",
@@ -18820,7 +19012,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-08T02:02:47.243634+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "6e8f644b1ea60536111c",
@@ -18836,7 +19028,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-08T02:02:47.243628+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "2dede4ab526db27dbc6c",
@@ -18852,7 +19044,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-08T02:02:47.243622+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "6b6efdd3f8de3063aa3b",
@@ -18868,7 +19060,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-08T02:02:47.243611+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "49c677a1693ae4769bfc",
@@ -18884,7 +19076,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-08T02:02:47.243603+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "0e920d8e6b1881b2b2a2",
@@ -18900,7 +19092,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-08T02:02:47.243596+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "68d27a0196b9a52c08ba",
@@ -20811,7 +21003,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-04T14:25:31.543453+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "ddc4c64c1ee43e028f57",
@@ -21341,7 +21533,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-01T23:43:25.907611+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "8bd9425750be2066a3c0",
@@ -23865,7 +24057,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-22T23:37:19.083414+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "abfe28b8b18ecba7de1f",
@@ -25372,7 +25564,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-18T05:54:19.386713+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "84c9fecd5f6282c5feb6",
@@ -26798,7 +26990,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-16T00:26:30.972651+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "f13fab76c5b150b769f4",
@@ -28528,7 +28720,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.539002+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "fc997f9c1d22bc6ff1c4",
@@ -34119,7 +34311,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "dcdd907959815c17c3b7",
@@ -34135,7 +34327,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "6c88696ddcfc5a0c3cb3",
@@ -34151,7 +34343,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "facaf7a7e4fa3dc2b345",
@@ -34167,7 +34359,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "5b6fdf5680b1b77b2670",
@@ -34183,7 +34375,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "d47ec4ec28e2e0652e00",
@@ -35838,7 +36030,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.476307+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "bd0c01c68ac52d50f504",
@@ -35854,7 +36046,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.476307+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "be4b61b19e9833cc350a",
@@ -37716,7 +37908,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.459696+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "1414674c8c2233abc93b",
@@ -37732,7 +37924,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.459696+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "829dd8831a04dc4fda42",
@@ -37748,7 +37940,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.459696+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "3c8ad4543c0dc4987b93",
@@ -38372,7 +38564,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.459696+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "2f1f793f15c55150d619",
@@ -38726,7 +38918,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.459696+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "f1ea1c28d8263758c5f6",
@@ -39159,7 +39351,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.456578+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "4074bcfa58d00dd265f4",
@@ -39175,7 +39367,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.456578+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "766f93ab04718268d53f",
@@ -39191,7 +39383,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.456578+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "0261ffe0aeb567adcd45",
@@ -39319,7 +39511,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.456578+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "cea746833ba4e8100406",
@@ -39480,7 +39672,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.455569+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "304e7867b32285bf8fdb",
@@ -39657,7 +39849,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.454571+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "96729cd880fc5a46be22",
@@ -39802,7 +39994,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.453561+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "4a88264b47db135be5e8",
@@ -40490,7 +40682,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "4c4a196b54674040e552",
@@ -40506,7 +40698,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "bfc2390ab8ad26c66b4a",
@@ -40522,7 +40714,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "d30d8ef800e169625ec7",
@@ -40538,7 +40730,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "7c69f7a2044e1a8d0e17",
@@ -40554,7 +40746,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "d1fd8bc2a8e3ad5c574e",
@@ -40570,7 +40762,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "7cd4d443fb9cd569f15e",
@@ -40586,7 +40778,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "752386c26d6c3514b25f",
@@ -40602,7 +40794,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "107d2c24c00935aa829d",
@@ -40618,7 +40810,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "e7fa95b33505656d5a1f",
@@ -40634,7 +40826,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "e8df8bcbf15a2d194048",
@@ -40650,7 +40842,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "7bf5eb181ae95dcf57f7",
@@ -40682,7 +40874,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "6682ce40c174e30ef74b",
@@ -40794,7 +40986,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a1f08d9786891225fc59",
@@ -40826,7 +41018,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "602e4f6352833b82eaac",
@@ -40842,7 +41034,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "9cc3e58dd61bc6bc842e",
@@ -40858,7 +41050,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "f525334245fcdab67aae",
@@ -40874,7 +41066,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "b9d3f2395c6683b3b26b",
@@ -40890,7 +41082,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "111d544312d43c822362",
@@ -40906,7 +41098,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "57bffca3f32a22423ef4",
@@ -40922,7 +41114,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "f06f288a9b86be182a67",
@@ -40938,7 +41130,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "d94aca73a650122b7a06",
@@ -40954,7 +41146,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "3bac3ae86480d8b359ef",
@@ -40970,7 +41162,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "06b479d9625fbfcc8292",
@@ -40986,7 +41178,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "b0bc3e5f24988abed3ee",
@@ -41002,7 +41194,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "d86d0457f0b6cc40e84c",
@@ -41018,7 +41210,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "007cbb68b32cccf97852",
@@ -41034,7 +41226,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "51b5d295f99568683069",
@@ -41098,7 +41290,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "cee8127fbf3f278b1b62",
@@ -41164,7 +41356,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "12c1b72acc45d6b88bc5",
@@ -41180,7 +41372,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "a9b8a682c7d70c253e32",
@@ -41196,7 +41388,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "0ad995310c1a2d3a8226",
