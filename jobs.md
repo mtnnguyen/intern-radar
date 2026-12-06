@@ -4,9 +4,9 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 944
+**Active matching jobs:** 940
 
-**New in the last 24 hours:** 6
+**New in the last 24 hours:** 5
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -229,7 +229,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other | 🔥 NEW | Colgate-Palmolive | Data Analyst & Visualization Intern | Analytics | NYC | simplify | 2026-12-06 12:01 PM EST | [Apply](https://jobs.colgate.com/job/New-York-Data-Analyst-&-Visualization-Intern-NY-10001/1454046500/?ats=successfactors) |
 | 🌎 Other | 🔥 NEW | KLA | Materials Science & Data Analytics R&D Intern | Analytics | Milpitas, CA | simplify | 2026-12-05 07:31 PM EST | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) |
 | 🌎 Other | 🔥 NEW | Susquehanna International Group | Machine Learning Research Intern | Machine Learning / AI | Bala Cynwyd, PA | simplify | 2026-12-05 07:31 PM EST | [Apply](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) |
-| 🌎 Other | 🔥 NEW | Seven Research | Machine Learning Engineer Intern | Machine Learning / AI | NYC | simplify | 2026-12-05 01:32 PM EST | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
+| 🌎 Other |  | Seven Research | Machine Learning Engineer Intern | Machine Learning / AI | NYC | simplify | 2026-12-05 01:32 PM EST | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
 | 🌎 Other |  | Honeywell | Full Stack Data Engineer Co-op | Data Engineering | Atlanta, GA | simplify | 2026-12-04 08:46 PM EST | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) |
 | 🌎 Other |  | Honeywell | Data Engineer Intern - Data Engineering | Data Engineering | Atlanta, GA | simplify | 2026-12-04 08:46 PM EST | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289) |
 | 🌎 Other |  | Xometry | Marketing Analytics Intern | Analytics | Lexington, KY, North Bethesda, MD | simplify | 2026-12-04 08:46 PM EST | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
@@ -852,10 +852,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Universal Health Services | Software Engineer Intern - Data Analytics | Analytics | King of Prussia, PA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.uhsinc.com/jobs/367247?icims=1) |
 | 🌎 Other |  | AeroVironment | Machine Learning Intern | Machine Learning / AI | Centreville, VA, Minneapolis, MN | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Minneapolis-MN/Summer-2027-Machine-Learning-Intern_8389) |
 | 🌎 Other |  | Southern Star Central Gas Pipeline | GIS Analyst Intern | GIS / Geospatial | Owensboro, KY | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://careers-sscgp.icims.com/jobs/3036/job?mobile=true&needsRedirect=false) |
-| 🌎 Other |  | TWG Global | Data Science Intern - MAQR | Data Science | Santa Monica, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://apply.workable.com/twgai/j/AC536E5EE2/apply) |
-| 🌎 Other |  | TWG Global | AI Engineer Intern - Summer 2027 | Machine Learning / AI | Santa Monica, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://apply.workable.com/twgai/j/772CD136FF/apply) |
-| 🌎 Other |  | TWG Global | AI Data Science Intern - AI/ML Center of Excellence | Data Science | London, UK, Remote in UK | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://apply.workable.com/twgai/j/1206BF981C/apply) |
-| 🌎 Other |  | TWG Global | Data Science Intern - SOLT | Data Science | Santa Monica, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://apply.workable.com/twgai/j/263B34D737/apply) |
 | 🌎 Other |  | Perpay | Analytics Intern | Analytics | Philadelphia, PA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://job-boards.greenhouse.io/perpay/jobs/4076934007) |
 | 🌎 Other |  | Pella | Data Engineer Intern - Summer 2027 | Data Engineering | Pella, IA, Urbandale, IA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253304) |
 | 🌎 Other |  | Philips | Data Engineering Co-op | Data Engineering | Reedsville, PA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Reedsville-Pennsylvania-United-States/Co-op-Data-Engineering-Reedsville--PA-July-December-2027_587486) |
