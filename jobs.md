@@ -4,9 +4,9 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 941
+**Active matching jobs:** 944
 
-**New in the last 24 hours:** 4
+**New in the last 24 hours:** 6
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇨🇦 Ontario |  | Canadian Solar | Data Engineer Intern | Data Engineering | Kitchener, ON, Canada | simplify | 2026-11-27 09:46 PM EST | [Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603) |
 | 🇨🇦 Ontario |  | John Deere | Data Analytics Student Intern - Data and Analytics | Analytics | Des Moines, IA, Waterloo, IA, Moline, IL | simplify | 2026-11-20 10:59 PM EST | [Apply](https://johndeere.eightfold.ai/careers/job/137484575742) |
 | 🇨🇦 Ontario |  | Honeywell Aerospace | Artificial Intelligence Engineer Intern | Machine Learning / AI | Kanata, Ottawa, ON, Canada | simplify | 2026-11-20 03:36 AM EST | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) |
-| 🇨🇦 Canada | 🔥 NEW | NVIDIA | Agentic AI Engineer Intern - Summer 2027 | Machine Learning / AI | Canada, Santa Clara, CA, United States | simplify | 2026-12-05 04:51 AM EST | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) |
+| 🇨🇦 Canada |  | NVIDIA | Agentic AI Engineer Intern - Summer 2027 | Machine Learning / AI | Canada, Santa Clara, CA, United States | simplify | 2026-12-05 04:51 AM EST | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) |
 | 🇨🇦 Canada |  | Kawartha Dairy | Sales Analytics Student Intern - Sales Strategy & Business Analytics | Analytics | Kawartha Lakes, ON, Canada | simplify | 2026-12-04 08:46 PM EST | [Apply](https://kawartha.bamboohr.com/careers/694/) |
 | 🇨🇦 Canada |  | 4AG Robotics | Multidisciplinary Data Analyst Co-op | Analytics | British Columbia, Canada, Salmon Arm, BC, Canada | simplify | 2026-12-04 05:11 AM EST | [Apply](https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc) |
 | 🇨🇦 Canada |  | Analysis Group | Data Science Intern | Data Science | Montreal, QC, Canada | simplify | 2026-12-03 02:58 PM EST | [Apply](https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false) |
@@ -64,6 +64,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇨🇦 Canada |  | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | Machine Learning / AI | Montreal, QC, Canada | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) |
 | 🇨🇦 Canada |  | Epic Games | Machine Learning Intern - Special Projects - Epic Research Group | Machine Learning / AI | Montreal, QC, Canada | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
 | 🇨🇦 Canada |  | Cohere | Machine Learning Intern/Co-op | Machine Learning / AI | Canada, United Kingdom, United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b/application) |
+| 🇺🇸 USA | 🔥 NEW | Skyworks | Data Engineering Co-op | Data Engineering | United States | simplify | 2026-12-06 12:01 PM EST | [Apply](https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors) |
 | 🇺🇸 USA |  | Bloom Nutrition | Influencer Marketing Data Analyst Intern | Analytics | Austin, TX | simplify | 2026-12-04 08:46 PM EST | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429) |
 | 🇺🇸 USA |  | McKinstry | AI Intern | Machine Learning / AI | Seattle, WA | simplify | 2026-12-04 08:46 PM EST | [Apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
 | 🇺🇸 USA |  | Cambridge Associates | Data Science & AI Engineer Intern | Data Science, Machine Learning / AI | Boston, MA | simplify | 2026-12-04 05:11 AM EST | [Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) |
@@ -224,6 +225,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664221) |
 | 🇺🇸 USA |  | Expedia Group | Machine Learning Science Intern | Machine Learning / AI | Austin, TX, San Jose, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585) |
 | 🇺🇸 USA |  | Output Biosciences | Research Intern, Machine Learning | Machine Learning / AI | New York, NY, San Francisco, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.ashbyhq.com/output/da2723ca-a418-49f1-b7da-a4f383dd8239) |
+| 🌎 Other | 🔥 NEW | Skyworks | Audio AI Engineer Intern | Machine Learning / AI | Hillsboro, OR | simplify | 2026-12-06 12:01 PM EST | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors) |
+| 🌎 Other | 🔥 NEW | Colgate-Palmolive | Data Analyst & Visualization Intern | Analytics | NYC | simplify | 2026-12-06 12:01 PM EST | [Apply](https://jobs.colgate.com/job/New-York-Data-Analyst-&-Visualization-Intern-NY-10001/1454046500/?ats=successfactors) |
 | 🌎 Other | 🔥 NEW | KLA | Materials Science & Data Analytics R&D Intern | Analytics | Milpitas, CA | simplify | 2026-12-05 07:31 PM EST | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) |
 | 🌎 Other | 🔥 NEW | Susquehanna International Group | Machine Learning Research Intern | Machine Learning / AI | Bala Cynwyd, PA | simplify | 2026-12-05 07:31 PM EST | [Apply](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) |
 | 🌎 Other | 🔥 NEW | Seven Research | Machine Learning Engineer Intern | Machine Learning / AI | NYC | simplify | 2026-12-05 01:32 PM EST | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
