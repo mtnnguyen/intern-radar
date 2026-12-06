@@ -1,5 +1,37 @@
 [
   {
+    "id": "98eaa96e81a7ffdfb4cd",
+    "company": "KLA",
+    "source": "simplify",
+    "title": "Materials Science & Data Analytics R&D Intern",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
+    "published_at": 1796428800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-06T00:31:19.362185+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ba3fe8d51e4de2123e83",
+    "company": "Susquehanna International Group",
+    "source": "simplify",
+    "title": "Machine Learning Research Intern",
+    "location": "Bala Cynwyd, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false",
+    "published_at": 1793865150,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-06T00:31:19.362132+00:00",
+    "status": "open"
+  },
+  {
     "id": "37aabc49f4edd6d1c3f0",
     "company": "Seven Research",
     "source": "simplify",
@@ -42752,7 +42784,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.419194+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b50c844bbb6c2df1a171",
@@ -42768,7 +42800,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-09-14T14:26:16.419194+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8b3a5cb9cd534720b20e",
