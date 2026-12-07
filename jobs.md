@@ -6,7 +6,7 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Active matching jobs:** 940
 
-**New in the last 24 hours:** 5
+**New in the last 24 hours:** 3
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -227,8 +227,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Output Biosciences | Research Intern, Machine Learning | Machine Learning / AI | New York, NY, San Francisco, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.ashbyhq.com/output/da2723ca-a418-49f1-b7da-a4f383dd8239) |
 | 🌎 Other | 🔥 NEW | Skyworks | Audio AI Engineer Intern | Machine Learning / AI | Hillsboro, OR | simplify | 2026-12-06 12:01 PM EST | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors) |
 | 🌎 Other | 🔥 NEW | Colgate-Palmolive | Data Analyst & Visualization Intern | Analytics | NYC | simplify | 2026-12-06 12:01 PM EST | [Apply](https://jobs.colgate.com/job/New-York-Data-Analyst-&-Visualization-Intern-NY-10001/1454046500/?ats=successfactors) |
-| 🌎 Other | 🔥 NEW | KLA | Materials Science & Data Analytics R&D Intern | Analytics | Milpitas, CA | simplify | 2026-12-05 07:31 PM EST | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) |
-| 🌎 Other | 🔥 NEW | Susquehanna International Group | Machine Learning Research Intern | Machine Learning / AI | Bala Cynwyd, PA | simplify | 2026-12-05 07:31 PM EST | [Apply](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) |
+| 🌎 Other |  | KLA | Materials Science & Data Analytics R&D Intern | Analytics | Milpitas, CA | simplify | 2026-12-05 07:31 PM EST | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) |
+| 🌎 Other |  | Susquehanna International Group | Machine Learning Research Intern | Machine Learning / AI | Bala Cynwyd, PA | simplify | 2026-12-05 07:31 PM EST | [Apply](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) |
 | 🌎 Other |  | Seven Research | Machine Learning Engineer Intern | Machine Learning / AI | NYC | simplify | 2026-12-05 01:32 PM EST | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
 | 🌎 Other |  | Honeywell | Full Stack Data Engineer Co-op | Data Engineering | Atlanta, GA | simplify | 2026-12-04 08:46 PM EST | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) |
 | 🌎 Other |  | Honeywell | Data Engineer Intern - Data Engineering | Data Engineering | Atlanta, GA | simplify | 2026-12-04 08:46 PM EST | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289) |
