@@ -1,5 +1,71 @@
 [
   {
+    "id": "5f2515798eb3dfae642f",
+    "company": "Apple",
+    "source": "simplify",
+    "title": "Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.apple.com/en-us/details/200698078",
+    "published_at": 1796629829,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-07T15:53:29.821103+00:00",
+    "status": "open"
+  },
+  {
+    "id": "47ab3c29f19a6b64d8d3",
+    "company": "RTX",
+    "source": "simplify",
+    "title": "Statistics & Data Analytics Intern",
+    "location": "East Hartford, CT",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
+    "published_at": 1796515200,
+    "categories": [
+      "Analytics",
+      "Statistics"
+    ],
+    "first_seen": "2026-12-07T15:53:29.821087+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f7e521013cc739817135",
+    "company": "RTX",
+    "source": "simplify",
+    "title": "Engine Diagnostics Analytics and Data Engineer Intern",
+    "location": "Connecticut, East Hartford, CT",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+    "published_at": 1796515200,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-07T15:53:29.821070+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6a5aca28c159373c5333",
+    "company": "Solventum",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Eagan, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+    "published_at": 1796515200,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-07T15:53:29.821021+00:00",
+    "status": "open"
+  },
+  {
     "id": "d93c726af497885f51dc",
     "company": "Skyworks",
     "source": "simplify",
@@ -782,7 +848,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-12-03T19:58:11.034756+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "50e1788a9d8ac5f0ee91",
@@ -2294,7 +2360,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-29T07:14:54.827018+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e955ecd26b177748603f",
@@ -2310,7 +2376,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-29T07:14:54.826974+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "06e9e93f7aaba3679ee7",
@@ -4285,7 +4351,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-22T06:01:29.978619+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5afd98eedb7308fa6b92",
@@ -5648,7 +5714,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-18T03:42:19.077221+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8ca27dbe477247b1f630",
@@ -5744,7 +5810,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-17T13:56:46.880492+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "59e9357da8fbbe028850",
@@ -8039,7 +8105,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-10T02:57:09.885673+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ccf2f5671baa4a34eb4a",
@@ -9433,7 +9499,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-05T05:54:27.523187+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5d6d4ba7918e6b6198ac",
@@ -9465,7 +9531,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-05T05:54:27.523127+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ad77c706bdb6eb7f9388",
@@ -15355,7 +15421,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-20T23:39:08.906795+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4b0d39e90c88e214c5f9",
@@ -18420,7 +18486,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-10T02:43:23.212584+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "76e640e06dd37a2c404a",
@@ -24714,7 +24780,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-21T23:59:00.761057+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1aaf0e436956879a8dbd",
@@ -25483,7 +25549,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-19T05:07:57.023337+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e08625d89e5c9e56507c",
