@@ -1,5 +1,375 @@
 [
   {
+    "id": "bacf4c6bda411c6636e6",
+    "company": "Bristol Myers Squibb",
+    "source": "simplify",
+    "title": "Spatial Omics Data Platform & AI Agents Intern",
+    "location": "Cambridge, MA, Princeton, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335",
+    "published_at": 1796601600,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711794+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f2324a8141b7d89e9a90",
+    "company": "Woven",
+    "source": "simplify",
+    "title": "Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply",
+    "published_at": 1796696804,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711756+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a501c8b22535b38dfb20",
+    "company": "Proofpoint",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "Sunnyvale, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
+    "published_at": 1796601600,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711729+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6e22d4b86bd522709aee",
+    "company": "Underwriters Laboratories",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
+    "published_at": 1796601600,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711706+00:00",
+    "status": "open"
+  },
+  {
+    "id": "31a1a43512dba59c84a5",
+    "company": "Northrop Grumman",
+    "source": "simplify",
+    "title": "AI and Data Analyst Intern",
+    "location": "Falls Church, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262",
+    "published_at": 1796601600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711697+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7965ba2a608307c62acb",
+    "company": "G2",
+    "source": "simplify",
+    "title": "AI Engineering Intern",
+    "location": "Chicago, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application?embed=true",
+    "published_at": 1796601600,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711673+00:00",
+    "status": "open"
+  },
+  {
+    "id": "378abe391c4f710d1c0c",
+    "company": "Bristol Myers Squibb",
+    "source": "simplify",
+    "title": "Data Science Intern - Data Science - Pharmacometric Programming",
+    "location": "Cambridge, MA, Princeton, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
+    "published_at": 1796601600,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711657+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e0fb2829cdd765d2756b",
+    "company": "ASML",
+    "source": "simplify",
+    "title": "Data Engineer Co-op Intern",
+    "location": "San Diego, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239",
+    "published_at": 1796601600,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711550+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9bc5f1aa808c86d4463f",
+    "company": "Boston Scientific",
+    "source": "simplify",
+    "title": "R&D Research Data Science Intern",
+    "location": "United States",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bostonscientific.eightfold.ai/careers/job/563602813968810",
+    "published_at": 1794957900,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711522+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e852bf653ffa5877e455",
+    "company": "AeroVironment",
+    "source": "simplify",
+    "title": "Data Analytics and Generative AI Intern",
+    "location": "Simi Valley, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+    "published_at": 1796601600,
+    "categories": [
+      "Analytics",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711481+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8972f55c049d6b82e568",
+    "company": "AeroVironment",
+    "source": "simplify",
+    "title": "Data Analytics and GenAI Intern",
+    "location": "Albuquerque, NM",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
+    "published_at": 1796601600,
+    "categories": [
+      "Analytics",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711465+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4295b485f13c908d6403",
+    "company": "Cboe",
+    "source": "simplify",
+    "title": "Data Analyst Co-op Intern - Equities Execution Consulting",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895",
+    "published_at": 1796601600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711434+00:00",
+    "status": "open"
+  },
+  {
+    "id": "56779aad5ad8df0c0fcc",
+    "company": "iCapital Network",
+    "source": "simplify",
+    "title": "Data Governance Intern - Engineering and Analytics",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002",
+    "published_at": 1796661744,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711401+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f1b1c25f4b91d0596b2a",
+    "company": "PNC Financial Services",
+    "source": "simplify",
+    "title": "Data, Modeling, and Analytics Intern - Modeling",
+    "location": "Tysons, VA, Pittsburgh, PA, East Brunswick, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1",
+    "published_at": 1796601600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711380+00:00",
+    "status": "open"
+  },
+  {
+    "id": "02e3b49a3cba334bf857",
+    "company": "Maersk",
+    "source": "simplify",
+    "title": "Insights & Analytics Intern",
+    "location": "Santa Fe Springs, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969-2",
+    "published_at": 1796601600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711339+00:00",
+    "status": "open"
+  },
+  {
+    "id": "3cf8574704c3871adc2d",
+    "company": "STV",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://stvinc.wd5.myworkdayjobs.com/stv/job/Montgomery-Street-San-Francisco-California/Data-Analyst-Intern---Spring-2027_JR6607-1",
+    "published_at": 1796601600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711323+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8bea462fd96c519e2437",
+    "company": "State of North Carolina",
+    "source": "simplify",
+    "title": "Geographic Information System Technician Intern",
+    "location": "North Carolina",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786",
+    "published_at": 1796601600,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711264+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5748ec9bdc7b00b0943e",
+    "company": "State of North Carolina",
+    "source": "simplify",
+    "title": "Geographic Information System Intern",
+    "location": "North Carolina",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706",
+    "published_at": 1796601600,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711246+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7907d3d2b59755741e20",
+    "company": "Meta",
+    "source": "simplify",
+    "title": "Embodied AI Intern - Advanced Manufacturing",
+    "location": "Seattle, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.metacareers.com/jobs/1788979895518004",
+    "published_at": 1796685340,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711192+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f2438c3838a1db350b0a",
+    "company": "RAVE Aerospace",
+    "source": "simplify",
+    "title": "Engineering Analytics Intern",
+    "location": "Brea, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.workable.com/raveaerospace/j/181611F66A/apply",
+    "published_at": 1796675812,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711132+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7a7a1a06e0d6f8010553",
+    "company": "KLA",
+    "source": "simplify",
+    "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1",
+    "published_at": 1796601600,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711096+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d8879fea0e6d5bd39b4f",
+    "company": "KLA",
+    "source": "simplify",
+    "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
+    "published_at": 1796601600,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711067+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b31e7830bdd37740d1be",
+    "company": "Saputo",
+    "source": "simplify",
+    "title": "Business Intelligence Analyst Intern - Finance & HR Solutions",
+    "location": "Montreal, QC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380",
+    "published_at": 1796601600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-08T04:46:48.711028+00:00",
+    "status": "open"
+  },
+  {
     "id": "5f2515798eb3dfae642f",
     "company": "Apple",
     "source": "simplify",
@@ -431,7 +801,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-04T19:08:26.811731+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "59e5ae4faf3b65e3b6b7",
@@ -592,7 +962,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T10:11:37.579759+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "afcd2cdd452e9b85a2d9",
@@ -704,7 +1074,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-04T10:11:37.579554+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d316866b21bbd9fe4f1b",
@@ -1236,7 +1606,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-02T18:34:00.096501+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6be7964047087874e298",
@@ -1348,7 +1718,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-02T18:34:00.096279+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "309acdff592b6db6eecd",
@@ -1380,7 +1750,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-02T18:34:00.096248+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "15197fb88adff62543fa",
@@ -1637,7 +2007,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-01T23:44:03.506138+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6d9714211ea7dee8eb16",
@@ -1767,7 +2137,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-01T23:44:03.505985+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7a27178138d9c7c6ed37",
@@ -1911,7 +2281,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-01T23:44:03.505777+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3d4a63dcc77210381e3c",
@@ -2232,7 +2602,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-01T05:03:28.086360+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4373c9e9588656f9e182",
@@ -2809,7 +3179,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-28T02:46:54.718914+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "095153a1081b87a3a64e",
@@ -4302,7 +4672,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-22T14:28:09.183971+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "2f2cf0f3642a6963c670",
@@ -4881,7 +5251,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-21T03:59:16.224418+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ae0c8f22f08951854b40",
@@ -5282,7 +5652,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-20T08:36:07.318438+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e3504bd759e2df0bde41",
@@ -5298,7 +5668,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-20T08:36:07.318424+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ab743bf6f5c011206e20",
@@ -5522,7 +5892,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-19T19:00:21.159628+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4ce42c2c409eb82474bb",
@@ -6292,7 +6662,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-14T02:53:54.892012+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cdefb87c9b732e281c10",
@@ -6711,7 +7081,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-13T02:42:55.927432+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "50a8669875a273bbb9dc",
@@ -8265,7 +8635,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-10T02:57:09.885334+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "456ac99cc1ef7b951edf",
@@ -8377,7 +8747,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-09T20:41:54.357004+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ada460cdccd66a2367c7",
@@ -9402,7 +9772,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-05T14:04:00.685696+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "c82f5c64aa1cd74f5f1f",
@@ -10673,7 +11043,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-31T12:51:10.340266+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "40e1fb9e269adb6d0032",
@@ -11540,7 +11910,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-29T19:48:05.974493+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "28735d9d528d7d6ae597",
@@ -13688,7 +14058,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-24T00:54:10.363484+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f00da8bd063db1d4f9fb",
@@ -14009,7 +14379,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-23T15:12:07.368338+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f3ebfb5c9952200fe735",
@@ -15277,7 +15647,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-10-20T23:39:08.907201+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "31a4cb3bbf3e432a5bfc",
@@ -16126,7 +16496,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-17T09:14:21.076172+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8b340476489ce63c48dc",
@@ -16287,7 +16657,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-17T00:42:57.464505+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5182b3db4ae0c998e607",
@@ -19495,7 +19865,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-08T02:02:47.243246+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d41f25dca1e8ac975d83",
@@ -20329,7 +20699,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-10-06T08:05:04.904506+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c6c23f4c3a04ff82880d",
@@ -22275,7 +22645,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-01T01:33:07.409531+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6cc43e48882243118765",
@@ -25549,7 +25919,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-19T05:07:57.023337+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "e08625d89e5c9e56507c",
@@ -29011,7 +29381,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.537952+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "800f66141dcac3ac4d3f",
@@ -30600,7 +30970,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "e8e5fe79b2d73f5711f6",
@@ -30811,7 +31181,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "b9fb70313dfba6e46f6f",
@@ -41870,7 +42240,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.439377+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0c6dbda2d4eff2eef5e6",
@@ -42352,7 +42722,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.434844+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "847e9ff2d17a24bbb225",
