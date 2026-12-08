@@ -1,5 +1,37 @@
 [
   {
+    "id": "021b50a8d117d1a0af05",
+    "company": "National Life",
+    "source": "simplify",
+    "title": "Data Science Intern - Summer 2027",
+    "location": "Montpelier, VT, Addison, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
+    "published_at": 1796741818,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-08T16:00:27.927667+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f6e92d2f5e67159cfa42",
+    "company": "Axcelis Technologies",
+    "source": "simplify",
+    "title": "Data Scientist Co-op",
+    "location": "Beverly, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184",
+    "published_at": 1796688000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-08T16:00:27.927633+00:00",
+    "status": "open"
+  },
+  {
     "id": "bacf4c6bda411c6636e6",
     "company": "Bristol Myers Squibb",
     "source": "simplify",
@@ -1122,7 +1154,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-04T10:11:37.579485+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6780fb745c099a263232",
@@ -5988,7 +6020,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-18T20:43:46.392914+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fb5288b3952abbfab5e7",
@@ -7883,7 +7915,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-11T03:04:07.550248+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "fb3530a1d41e81a57c20",
@@ -11926,7 +11958,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-29T19:48:05.974436+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0c2c94ae6d39bbc6582f",
@@ -12856,7 +12888,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-28T00:05:22.981196+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d59822fff9f99ab13774",
@@ -14042,7 +14074,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-24T00:54:10.363569+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2b1bad1350535f9216e6",
@@ -18423,7 +18455,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-13T00:33:50.785191+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8cc279b6147a4e56a3df",
@@ -24412,7 +24444,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-23T23:05:46.743102+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7269cc7cf4725c230b62",
