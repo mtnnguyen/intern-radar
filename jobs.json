@@ -1,5 +1,197 @@
 [
   {
+    "id": "11051978036f7b220929",
+    "company": "GEICO",
+    "source": "simplify",
+    "title": "TDP Software and AI Intern",
+    "location": "Palo Alto, CA, NYC, Bethesda, MD",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
+    "published_at": 1796688000,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-09T01:48:07.037035+00:00",
+    "status": "open"
+  },
+  {
+    "id": "83b741af5bee83c6b86f",
+    "company": "Viking Forest Products",
+    "source": "simplify",
+    "title": "Business Analytics Intern - Trading Operations",
+    "location": "Eden Prairie, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern",
+    "published_at": 1796773146,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036878+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9b75f5250c005428a76b",
+    "company": "The Aerospace Corporation",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Chantilly, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396",
+    "published_at": 1796688000,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036794+00:00",
+    "status": "open"
+  },
+  {
+    "id": "622b7a70c466bdd7bb2d",
+    "company": "Baxter International",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Round Lake, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1",
+    "published_at": 1796688000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036784+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a7e28b70efa35a5c0b35",
+    "company": "Leidos",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Fort Belvoir, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704",
+    "published_at": 1796688000,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036750+00:00",
+    "status": "open"
+  },
+  {
+    "id": "acd62ee928fd5555e3bd",
+    "company": "Barclays",
+    "source": "simplify",
+    "title": "Customer and Digital Data Scientist Intern",
+    "location": "Glasgow, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291",
+    "published_at": 1796688000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036740+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2c0b25df8afa7cf5329d",
+    "company": "Eversource Energy",
+    "source": "simplify",
+    "title": "GIS Intern",
+    "location": "Springfield, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636",
+    "published_at": 1796688000,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036693+00:00",
+    "status": "open"
+  },
+  {
+    "id": "46df1720e62d17f06255",
+    "company": "Keysight Technologies",
+    "source": "simplify",
+    "title": "AI and Business Analytics Intern",
+    "location": "Santa Rosa, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.keysight.com/jobs/58523?icims=1&lang=en-us",
+    "published_at": 1796755860,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036583+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e6468d536d8de87ecf79",
+    "company": "Shamrock Foods Company",
+    "source": "simplify",
+    "title": "Business Analytics Intern - Commercial Sales",
+    "location": "Phoenix, AZ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07",
+    "published_at": 1796771810,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036563+00:00",
+    "status": "open"
+  },
+  {
+    "id": "bc3989d90f9bed78fab7",
+    "company": "Virginia Green",
+    "source": "simplify",
+    "title": "Applications & Analytics Intern",
+    "location": "Richmond, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply",
+    "published_at": 1796772181,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036533+00:00",
+    "status": "open"
+  },
+  {
+    "id": "78678ce5eef3e59c2f45",
+    "company": "Lucid Motors",
+    "source": "simplify",
+    "title": "IT AI Engineering Intern",
+    "location": "Newark, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
+    "published_at": 1796755522,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036471+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c8c9a842f17a6a4b1d50",
+    "company": "Madison International Realty",
+    "source": "simplify",
+    "title": "Business Analytics Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://madisonint.bamboohr.com/careers/21/",
+    "published_at": 1796744014,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-09T01:48:07.036383+00:00",
+    "status": "open"
+  },
+  {
     "id": "021b50a8d117d1a0af05",
     "company": "National Life",
     "source": "simplify",
@@ -271,7 +463,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-08T04:46:48.711339+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3cf8574704c3871adc2d",
@@ -1026,7 +1218,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T10:11:37.579700+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d28d6a86df6448753683",
@@ -1042,7 +1234,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T10:11:37.579685+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3128f15efdab49576335",
@@ -2522,7 +2714,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-01T05:03:28.086715+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a2cdcc661279a0bf0c6e",
@@ -2794,7 +2986,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-28T18:44:52.098669+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a50831fa609c7ad73936",
@@ -2939,7 +3131,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-28T02:46:54.719338+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7b2947d7866d678be6bc",
@@ -3484,7 +3676,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718627+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8d0bba5fee363a1355bb",
@@ -13832,7 +14024,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-24T13:38:21.628472+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "8d06d8a75a5ad4421d50",
@@ -15919,7 +16111,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-20T17:45:10.442547+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "26720857a779f78429c1",
@@ -19432,7 +19624,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-09T01:16:01.389405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "0215158a85e1eb4f9766",
@@ -19720,7 +19912,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-08T02:02:47.243464+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ebb6482e7351188f6736",
@@ -19929,7 +20121,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-07T17:32:41.123676+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3cc959c3b1062aca6984",
@@ -22193,7 +22385,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-01T23:43:25.907559+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "12a0f42b88e9cd93236b",
@@ -22854,7 +23046,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-30T22:35:58.760612+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "791bc6bd964183188a30",
@@ -32047,7 +32239,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.507606+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7f3a9d607aafe143ab43",
@@ -33027,7 +33219,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.507606+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "831eb169f94db9f5f1d4",
@@ -36241,7 +36433,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.476307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "baa56079826e3d3abd31",
@@ -38006,7 +38198,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.473306+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "96e5295b443ab7deea1e",
@@ -40155,7 +40347,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.456578+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "b84c471d6c2a274b5cab",
