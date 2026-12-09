@@ -1,5 +1,54 @@
 [
   {
+    "id": "1937f6b3c5fe52482616",
+    "company": "EPRI",
+    "source": "simplify",
+    "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+    "location": "Remote in USA, Charlotte, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
+    "published_at": 1796774400,
+    "categories": [
+      "Data Science",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-09T13:45:07.429036+00:00",
+    "status": "open"
+  },
+  {
+    "id": "dc0191cdd3612d2c7468",
+    "company": "Samsung Research America",
+    "source": "simplify",
+    "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+    "location": "Mountain View, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+    "published_at": 1796776348,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-09T13:45:07.429019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b46eb0f8290172e64d49",
+    "company": "The Aerospace Corporation",
+    "source": "simplify",
+    "title": "Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division",
+    "location": "El Segundo, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436",
+    "published_at": 1796688000,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-09T13:45:07.428970+00:00",
+    "status": "open"
+  },
+  {
     "id": "11051978036f7b220929",
     "company": "GEICO",
     "source": "simplify",
@@ -1459,7 +1508,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-03T19:58:11.034690+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c2646e2d9e4f4eeb0c77",
@@ -5779,7 +5828,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-20T08:36:07.318578+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9100dacf43f76dfafc2d",
@@ -8539,7 +8588,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-10T10:56:19.426620+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7dc54c749977a6820106",
@@ -22305,7 +22354,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-01T23:43:25.907611+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8bd9425750be2066a3c0",
@@ -42320,7 +42369,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.441373+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ffc13ab4d7cf6956f2a5",
