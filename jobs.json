@@ -1,5 +1,38 @@
 [
   {
+    "id": "10234f29781febc3b32d",
+    "company": "Capital One",
+    "source": "simplify",
+    "title": "Data Analytics Engineering Intern - Summer 2027",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1",
+    "published_at": 1796860800,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T20:17:29.143815+00:00",
+    "status": "open"
+  },
+  {
+    "id": "014f9e51804a01433d33",
+    "company": "OpenSesame",
+    "source": "simplify",
+    "title": "AI Intern",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://boards.greenhouse.io/opensesame/jobs/8435502",
+    "published_at": 1796165202,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T20:17:29.143738+00:00",
+    "status": "open"
+  },
+  {
     "id": "c6e111d105eab66c8907",
     "company": "Standard Aero",
     "source": "simplify",
@@ -381,7 +414,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-10T04:41:27.477721+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d026a0188673a90ab8ab",
@@ -397,7 +430,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-10T04:41:27.477712+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "629ab4f254b76ba17ccb",
@@ -1779,7 +1812,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-04T10:11:37.579523+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a5989050bd75d00baa83",
@@ -1795,7 +1828,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-04T10:11:37.579495+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "693fae05a599ce8c0867",
@@ -1827,7 +1860,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-04T10:11:37.579463+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a277694302543e9ab017",
@@ -5684,7 +5717,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-11-21T03:59:16.224792+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d74cba3a0c60fbbe7544",
@@ -12135,7 +12168,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-30T16:26:48.414223+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a7817cf22b6c2391729c",
@@ -13223,7 +13256,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-29T01:18:25.716013+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3ca9871649093c5587dc",
@@ -15580,7 +15613,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-23T00:36:01.860740+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "98f9740ecf61d8b7a9f7",
@@ -15854,7 +15887,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-23T00:36:01.860415+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3619155878ca4ae59c4a",
@@ -16111,7 +16144,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-22T00:11:43.424568+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c17faffa63819faeccee",
@@ -16176,7 +16209,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-21T18:03:07.311438+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "840f6f4157d8403143ad",
@@ -21661,7 +21694,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-06T01:33:02.289888+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "d52c8046e9cb3e419480",
@@ -27090,7 +27123,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-17T22:56:15.021382+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "438d36683f821d593c4f",
@@ -28227,7 +28260,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-16T00:26:30.972651+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f13fab76c5b150b769f4",
@@ -44005,7 +44038,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.419194+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4f7350200f951ffbcab7",
