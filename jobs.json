@@ -1,5 +1,421 @@
 [
   {
+    "id": "c6e111d105eab66c8907",
+    "company": "Standard Aero",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Winnipeg, MB, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361",
+    "published_at": 1796868435,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.478151+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1635408a8c6f34b25a54",
+    "company": "DFX5",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://dfx5hq.bamboohr.com/careers/67/",
+    "published_at": 1796861207,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T04:41:27.478102+00:00",
+    "status": "open"
+  },
+  {
+    "id": "091efc9287d2a544fb1c",
+    "company": "Forward Networks",
+    "source": "simplify",
+    "title": "AI Engineering Intern",
+    "location": "Santa Clara, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003",
+    "published_at": 1796835141,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T04:41:27.478070+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8c7302203dfac7ef5be5",
+    "company": "Redapt",
+    "source": "simplify",
+    "title": "Artificial Intelligence Intern - AI",
+    "location": "Las Vegas, NV",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/redapt/jobs/5507059008",
+    "published_at": 1796848867,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T04:41:27.478064+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8584008e097433e3a18a",
+    "company": "Keysight Technologies",
+    "source": "simplify",
+    "title": "Machine Learning Engineer Intern",
+    "location": "Loveland, CO, Santa Rosa, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us",
+    "published_at": 1796846100,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T04:41:27.478052+00:00",
+    "status": "open"
+  },
+  {
+    "id": "14850ba217fb06daaa1a",
+    "company": "Bose",
+    "source": "simplify",
+    "title": "Audio Machine Learning Research Intern - Summer 2027",
+    "location": "Framingham, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
+    "published_at": 1796774400,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T04:41:27.478032+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9170353bab10fbd30e77",
+    "company": "TikTok",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lifeattiktok.com/search/7717336838855198981",
+    "published_at": 1796859864,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.478015+00:00",
+    "status": "open"
+  },
+  {
+    "id": "524c4fff655ba0432e7d",
+    "company": "TikTok",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lifeattiktok.com/search/7717337783493085493",
+    "published_at": 1796859864,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.478010+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d8987922428973c099af",
+    "company": "TikTok",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lifeattiktok.com/search/7714527106076543285",
+    "published_at": 1796859864,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.478005+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5aaf1272371b56abe61b",
+    "company": "Stifel",
+    "source": "simplify",
+    "title": "Data Analyst Intern - Summer 2027",
+    "location": "St. Louis, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us",
+    "published_at": 1796851920,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477999+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6109c7e3a59ef428d8aa",
+    "company": "Motorola Solutions",
+    "source": "simplify",
+    "title": "Edge AI Engineer Intern",
+    "location": "Plantation, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
+    "published_at": 1796774400,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477966+00:00",
+    "status": "open"
+  },
+  {
+    "id": "91a464e7e75e85bb3b44",
+    "company": "Baird",
+    "source": "simplify",
+    "title": "Finance Data & Analytics Intern",
+    "location": "Milwaukee, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2",
+    "published_at": 1796774400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477961+00:00",
+    "status": "open"
+  },
+  {
+    "id": "67660abe19d7b84d7fd4",
+    "company": "Bayesian Health",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true",
+    "published_at": 1796774400,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477954+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e3421ad9231d63c057a8",
+    "company": "Callaway Golf",
+    "source": "simplify",
+    "title": "Business Data Reporting and Analytics Intern",
+    "location": "Carlsbad, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991",
+    "published_at": 1796774400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477949+00:00",
+    "status": "open"
+  },
+  {
+    "id": "003647151962305857ff",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Data Analyst Intern - Personal Banking",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713",
+    "published_at": 1796774400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477941+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e4c15369b1a6686c0967",
+    "company": "Stifel",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "St. Louis, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false",
+    "published_at": 1796774400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477895+00:00",
+    "status": "open"
+  },
+  {
+    "id": "700aa75fbf75b954544e",
+    "company": "Post Holdings",
+    "source": "simplify",
+    "title": "Applied Analytics Intern",
+    "location": "St. Louis, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us",
+    "published_at": 1796838600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477890+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f230e5a8857d157235c6",
+    "company": "iCapital Network",
+    "source": "simplify",
+    "title": "AI Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002",
+    "published_at": 1796852534,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477860+00:00",
+    "status": "open"
+  },
+  {
+    "id": "972246957e3de4373f54",
+    "company": "Goaly",
+    "source": "simplify",
+    "title": "Applied AI Engineer Intern",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true",
+    "published_at": 1796774400,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477825+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f3f743e80d5c825639de",
+    "company": "Westinghouse Electric Company",
+    "source": "simplify",
+    "title": "Summer Intern - Reporting & Analytics",
+    "location": "Cranberry Township, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors",
+    "published_at": 1796858266,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477784+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f40442842b3749b6bfda",
+    "company": "Lowes Foods Grocery Stores",
+    "source": "simplify",
+    "title": "Data Analytics & Analytics Intern",
+    "location": "Winston-Salem, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false",
+    "published_at": 1796774400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477778+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2328a54360a19afe6acf",
+    "company": "Lowes Foods Grocery Stores",
+    "source": "simplify",
+    "title": "Data Analytics Intern - Merchandising - Trend Development",
+    "location": "Winston-Salem, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers-lowesfoods.icims.com/jobs/144324/job?mobile=true&needsRedirect=false",
+    "published_at": 1796774400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477771+00:00",
+    "status": "open"
+  },
+  {
+    "id": "377568de6cc29a1833c4",
+    "company": "Sanofi",
+    "source": "simplify",
+    "title": "Operational Excellence Digital Analytics Co-op",
+    "location": "Framingham, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1",
+    "published_at": 1796774400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477751+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7cfbc5d3f35b6fcf39e3",
+    "company": "Elevance Health",
+    "source": "simplify",
+    "title": "Undergraduate Clinical Analytics Intern",
+    "location": "Chicago, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774-2",
+    "published_at": 1796774400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477721+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d026a0188673a90ab8ab",
+    "company": "Elevance Health",
+    "source": "simplify",
+    "title": "Graduate Clinical Analytics Intern",
+    "location": "Richmond, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775-2",
+    "published_at": 1796774400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477712+00:00",
+    "status": "open"
+  },
+  {
+    "id": "629ab4f254b76ba17ccb",
+    "company": "Multiverse Computing",
+    "source": "simplify",
+    "title": "Machine Learning Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor",
+    "published_at": 1796822084,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-10T04:41:27.477649+00:00",
+    "status": "open"
+  },
+  {
     "id": "1937f6b3c5fe52482616",
     "company": "EPRI",
     "source": "simplify",
@@ -318,7 +734,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-08T04:46:48.711729+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6e22d4b86bd522709aee",
@@ -1010,7 +1426,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-05T01:46:56.571798+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7d94d137e7d2331c00dc",
@@ -1138,7 +1554,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T10:11:37.579892+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cfea48c2605dfeb83c63",
@@ -2055,7 +2471,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-02T18:34:00.096208+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bea6ec3e51e0e996a854",
@@ -3196,7 +3612,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-28T02:46:54.719327+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2c7b74b185ef399e1148",
@@ -3516,7 +3932,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718793+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0d7f3e235f45b310323a",
@@ -3837,7 +4253,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718488+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "6b39448ce2de60fd2330",
@@ -4639,7 +5055,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-24T05:22:15.078768+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9d8e45f08a76ebfb290e",
@@ -5620,7 +6036,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-21T03:59:16.224282+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6058070a78879a4eac11",
@@ -6550,7 +6966,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-17T04:50:39.396266+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0a8226dbcba7747534bf",
@@ -7032,7 +7448,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-13T17:40:18.565461+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "ecf79c693a43235cd52d",
@@ -7818,7 +8234,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-12T00:41:42.886865+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5e0cb205df601a67149a",
@@ -7883,7 +8299,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-12T00:41:42.886731+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "40a7874071f905d546ef",
@@ -8156,7 +8572,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-11T03:04:07.550248+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fb3530a1d41e81a57c20",
@@ -9661,7 +10077,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-06T01:29:46.123693+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "26c20eb1134957ac541c",
@@ -13097,7 +13513,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-10-28T00:05:22.981209+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d59cb1a787354d22f370",
@@ -14073,7 +14489,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-24T13:38:21.628472+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8d06d8a75a5ad4421d50",
@@ -14283,7 +14699,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-24T00:54:10.363603+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fc562c9f3b01b8e01bf8",
@@ -15100,7 +15516,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-23T00:36:01.860831+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0ebf16e02b67c0b46f8d",
@@ -21728,7 +22144,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-10-04T18:17:22.377020+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0672994dc3f8aa0126bf",
@@ -25231,7 +25647,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-22T04:40:38.765112+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "5110a8d1f99e3a4cc023",
@@ -26192,7 +26608,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-19T05:07:57.023337+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e08625d89e5c9e56507c",
@@ -28003,7 +28419,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-15T19:09:22.057351+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "367da98f32117f2988a2",
@@ -31726,7 +32142,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "b80ccc802024d7a21209",
@@ -38007,7 +38423,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.474305+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d2f3cf32d68501aca6b0",
@@ -40236,7 +40652,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.456578+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d20be8a18598140bb4a7",
@@ -41423,7 +41839,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "1ebb0997a5fa3224a844",
