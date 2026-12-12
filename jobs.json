@@ -1,5 +1,293 @@
 [
   {
+    "id": "98e61805b2ac8838137f",
+    "company": "General Dynamics Information Technology",
+    "source": "simplify",
+    "title": "Artificial Intelligence/Machine Learning Associate Intern",
+    "location": "Falls Church, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1",
+    "published_at": 1796947200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859882+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c316209d36e549c3892a",
+    "company": "General Dynamics Information Technology",
+    "source": "simplify",
+    "title": "Artificial Intelligence/Machine Learning Associate Intern",
+    "location": "Falls Church, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2",
+    "published_at": 1796947200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859872+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9bd272c610e9a525ac1b",
+    "company": "The Clearing House",
+    "source": "simplify",
+    "title": "Data & AI Intern",
+    "location": "Winston-Salem, NC, NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+    "published_at": 1796947200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859847+00:00",
+    "status": "open"
+  },
+  {
+    "id": "61c016b34d17646a03d4",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Data Analyst Intern - Commercial Banking",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
+    "published_at": 1796947200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859820+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f2ccf734654c6e7a7170",
+    "company": "CarMax",
+    "source": "simplify",
+    "title": "Software Engineering & AI Intern",
+    "location": "Richmond, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447",
+    "published_at": 1796947200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859776+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8121495d8e1bf0858a00",
+    "company": "General Dynamics Information Technology",
+    "source": "simplify",
+    "title": "Artificial Intelligence / Software Developer Intern",
+    "location": "Sterling, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1",
+    "published_at": 1796947200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859738+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1f43065bfcd5209a1193",
+    "company": "Barr",
+    "source": "simplify",
+    "title": "GIS Intern - GIS",
+    "location": "Minneapolis, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467",
+    "published_at": 1796947200,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859686+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ce67c74a20e95f654e1f",
+    "company": "Philadelphia Gas Works",
+    "source": "simplify",
+    "title": "Data Science Intern - Engineering Services",
+    "location": "Philadelphia, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false",
+    "published_at": 1796947200,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859625+00:00",
+    "status": "open"
+  },
+  {
+    "id": "3029efb76a8859188e0d",
+    "company": "Synopsys",
+    "source": "simplify",
+    "title": "Agentic AI Intern",
+    "location": "Sunnyvale, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20082",
+    "published_at": 1797031371,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859519+00:00",
+    "status": "open"
+  },
+  {
+    "id": "78deda7f7b1bb149cc15",
+    "company": "Newmark Group",
+    "source": "simplify",
+    "title": "Real Estate Data Analyst Intern",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250889",
+    "published_at": 1797004681,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859493+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e6613aff5bc204d78c03",
+    "company": "Haleon",
+    "source": "simplify",
+    "title": "Supply Chain & Logistics Industrial Placement Intern",
+    "location": "Weybridge, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606",
+    "published_at": 1796947200,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859408+00:00",
+    "status": "open"
+  },
+  {
+    "id": "085296d39d76ff75d811",
+    "company": "Halliburton",
+    "source": "simplify",
+    "title": "Geoscience Intern - AI - Machine Learning",
+    "location": "Abingdon, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.halliburton.com/job/Abingdon-Geoscience-Internship-(AI,-Machine-Learning-)-OXF-OX14-4RW/1457910200/?ats=successfactors",
+    "published_at": 1797002037,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859394+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ef60504c400fdeca4f69",
+    "company": "Bose",
+    "source": "simplify",
+    "title": "Audio Machine Learning Research Intern - Summer 2027",
+    "location": "Framingham, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455",
+    "published_at": 1796947200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859383+00:00",
+    "status": "open"
+  },
+  {
+    "id": "02b08db4e120b602da2b",
+    "company": "Mott MacDonald",
+    "source": "simplify",
+    "title": "GIS Intern",
+    "location": "Charleston, WV",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors",
+    "published_at": 1796988150,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859367+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4bb5b83512780961dfb5",
+    "company": "Allianz",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Richmond, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors",
+    "published_at": 1796985737,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859342+00:00",
+    "status": "open"
+  },
+  {
+    "id": "cfc31bbbcd39d3e78554",
+    "company": "Allianz",
+    "source": "simplify",
+    "title": "Graduate Data Science Intern",
+    "location": "Minneapolis, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors",
+    "published_at": 1796985738,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859323+00:00",
+    "status": "open"
+  },
+  {
+    "id": "13a5c65705c54a2d0dae",
+    "company": "Komatsu",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Warrendale, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors",
+    "published_at": 1796986346,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859298+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d6a64f4021a0e5de200e",
+    "company": "Atlas Copco Group",
+    "source": "simplify",
+    "title": "Business Intelligence Intern",
+    "location": "Rock Hill, SC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors",
+    "published_at": 1796984283,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-12T03:37:26.859251+00:00",
+    "status": "open"
+  },
+  {
     "id": "667c37fa71e1d8deaf88",
     "company": "TikTok",
     "source": "simplify",
@@ -350,7 +638,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-11T10:25:05.707896+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e553a0cd22e69fa5f85b",
@@ -430,7 +718,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-11T10:25:05.707806+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "50936f908ddde4aa8aca",
@@ -943,7 +1231,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-10T04:41:27.477649+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1937f6b3c5fe52482616",
@@ -1474,7 +1762,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-08T04:46:48.711323+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8bea462fd96c519e2437",
@@ -1522,7 +1810,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-08T04:46:48.711192+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f2438c3838a1db350b0a",
@@ -1636,7 +1924,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-07T15:53:29.821070+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6a5aca28c159373c5333",
@@ -2454,7 +2742,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-03T19:58:11.034690+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "c2646e2d9e4f4eeb0c77",
@@ -3693,7 +3981,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-01T05:03:28.086726+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ca8bac8c978d84b07903",
@@ -4158,7 +4446,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-28T02:46:54.719250+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f854ad11197f01ae25f6",
@@ -4558,7 +4846,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718721+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9d0540c032e9915e7e33",
@@ -4574,7 +4862,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718707+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e169609f73146e28fc68",
@@ -4783,7 +5071,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718488+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6b39448ce2de60fd2330",
@@ -6951,7 +7239,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-20T08:36:07.318317+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6a44aa366f564726c57e",
@@ -8316,7 +8604,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-13T02:42:55.927412+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "147feca26c4b2784062a",
@@ -8716,7 +9004,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-12T07:45:24.683024+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9b197cb33cc61127fa1b",
@@ -8942,7 +9230,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-12T00:41:42.886561+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6f6cbe0915b359ed9af9",
@@ -9038,7 +9326,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-11T10:47:15.594659+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "28764293719843022250",
@@ -9950,7 +10238,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-10T02:57:09.885047+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "900808d4977db0941893",
@@ -16223,7 +16511,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-23T00:36:01.860626+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "de2bdff24b5432c218bd",
@@ -16288,7 +16576,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-23T00:36:01.860535+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "304a522bf35f4745b184",
@@ -22560,7 +22848,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-06T01:33:02.289198+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2ca8d4c823e6b0e190e2",
@@ -23268,7 +23556,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-01T23:43:25.907635+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "255970ff1f002c9d3021",
@@ -23816,7 +24104,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-01T07:45:12.874181+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "886ad77c5adde3ae558c",
@@ -23848,7 +24136,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-10-01T07:45:12.874111+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "62480d24ad977014a3af",
@@ -35483,7 +35771,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e6272c1302b0ae663c71",
@@ -36126,7 +36414,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "5b6fdf5680b1b77b2670",
@@ -39675,7 +39963,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.459696+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "1414674c8c2233abc93b",
@@ -44642,7 +44930,7 @@
     "description": "As an Applied Science Intern, you will join a cross-functional team of engineers and applied scientists building AI-powered features within the Datadog platform. You will contribute to both existing and new products by improving machine learning models, developing new AI capabilities, and helping bring research into production. Working closely with engineering and product partners, you'll gain hands-on experience deploying AI systems at scale while strengthening your product mindset, collaboration, and communication skills. You'll also have opportunities to contribute to cutting-edge research that directly powers customer-facing features. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. &nbsp; What You’ll Do: Design solutions for AI use cases by researching and benchmarking state-of-the-art models to identify the best approach Build highly scalable product features using generative AI, machine learning algorithms, and statistical techniques Contribute to the development, deployment, monitoring, and maintenance of production AI models, services, and infrastructure Explore, analyze, and derive insights from the large-scale observability data flowing through Datadog systems Participate in technical knowledge sharing by presenting recent academic research and investigating emerging model architectures to improve existing and future products Collaborate with engineering and product teams to productionize AI solutions and deliver customer-facing features &nbsp; Who You Are: You will graduate in 2027 with a degree in Machine Learning, Artificial Intelligence, Statistics, Computer Science, or a related field You have experience building machine learning models through coursework, research, internships, or personal projects You have strong programming skills and are eager to learn new languages and technologies You communicate complex technical concepts clearly to both technical and non-technical audiences You have a strong interest in artificial intelligence, machine learning, and data-driven product development Available to complete a 6-month internship beginning in February, March, April, May, or June 2027 (we are unable to accommodate internships starting at any other time) Datadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That’s okay. If you’re passionate about technology and want to grow your experience, we encourage you to apply. &nbsp; Benefits and Growth: Work on meaningful technical challenges alongside engineers across the globe Participate in mentorship and buddy programs designed to support learning and development Join an in-person intern cohort, attend company social events, and engage with Datadog Community Guilds and employee resource groups throughout the internship Receive relocation support and travel benefits where applicable Enjoy office perks including snacks, drinks, and catered lunches on Monday, Wednesday, and Friday Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog. &nbsp; Please ensure that you submit your CV/resume in English. If possible, please apply using your personal email address instead of your university email address. Students can sign up for a free Datadog Pro account to learn more about our platform and products. #LI-Hybrid About Datadog:&nbsp; Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center. Equal Opportunity at Datadog: Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference.&nbsp; Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp; Privacy and AI Guidelines: Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s&nbsp; Applicant and Candidate Privacy Notice . For information on our AI policy, please visit Interviewing at Datadog AI Guidelines .",
     "employment_type": "",
     "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440",
-    "published_at": "2026-12-04T09:55:19-05:00",
+    "published_at": "2026-12-11T15:18:54-05:00",
     "categories": [
       "Machine Learning / AI"
     ],
