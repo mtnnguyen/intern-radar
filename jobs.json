@@ -1,5 +1,37 @@
 [
   {
+    "id": "4cbad777db8788a75c7f",
+    "company": "Tiffany & Co.",
+    "source": "simplify",
+    "title": "MBA Internship - Global Pricing & Product Reporting Analytics",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210",
+    "published_at": 1797062220,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-12T18:55:40.832253+00:00",
+    "status": "open"
+  },
+  {
+    "id": "364b4f105033536c07eb",
+    "company": "Tiffany & Co.",
+    "source": "simplify",
+    "title": "Digital Product Analytics Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207",
+    "published_at": 1797062224,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-12T18:55:40.832220+00:00",
+    "status": "open"
+  },
+  {
     "id": "98e61805b2ac8838137f",
     "company": "General Dynamics Information Technology",
     "source": "simplify",
@@ -1584,7 +1616,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-08T04:46:48.711697+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7965ba2a608307c62acb",
@@ -2998,7 +3030,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-03T19:58:11.034156+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d25c87f7ee92549a81ae",
@@ -4478,7 +4510,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-28T02:46:54.719232+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9ba57b2a422a975dae45",
