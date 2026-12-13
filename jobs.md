@@ -4,9 +4,9 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 938
+**Active matching jobs:** 937
 
-**New in the last 24 hours:** 2
+**New in the last 24 hours:** 0
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -217,8 +217,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Undergraduate Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664780) |
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664221) |
 | 🇺🇸 USA |  | Expedia Group | Machine Learning Science Intern | Machine Learning / AI | Austin, TX, San Jose, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585) |
-| 🌎 Other | 🔥 NEW | Tiffany & Co. | MBA Internship - Global Pricing & Product Reporting Analytics | Analytics | NYC | simplify | 2026-12-12 01:55 PM EST | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210) |
-| 🌎 Other | 🔥 NEW | Tiffany & Co. | Digital Product Analytics Intern | Analytics | NYC | simplify | 2026-12-12 01:55 PM EST | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) |
+| 🌎 Other |  | Tiffany & Co. | MBA Internship - Global Pricing & Product Reporting Analytics | Analytics | NYC | simplify | 2026-12-12 01:55 PM EST | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210) |
+| 🌎 Other |  | Tiffany & Co. | Digital Product Analytics Intern | Analytics | NYC | simplify | 2026-12-12 01:55 PM EST | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) |
 | 🌎 Other |  | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Machine Learning / AI | Falls Church, VA | simplify | 2026-12-11 10:37 PM EST | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1) |
 | 🌎 Other |  | The Clearing House | Data & AI Intern | Machine Learning / AI | Winston-Salem, NC, NYC | simplify | 2026-12-11 10:37 PM EST | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) |
 | 🌎 Other |  | CarMax | Software Engineering & AI Intern | Machine Learning / AI | Richmond, VA | simplify | 2026-12-11 10:37 PM EST | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447) |
@@ -314,7 +314,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Xometry | Marketing Analytics Intern | Analytics | Lexington, KY, North Bethesda, MD | simplify | 2026-12-04 08:46 PM EST | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
 | 🌎 Other |  | USAFacts | Graduate Research and Data Analyst Intern | Analytics | Bellevue, WA | simplify | 2026-12-04 08:46 PM EST | [Apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) |
 | 🌎 Other |  | Tactile Medical | Data Analytics Intern - Enablement | Analytics | Minneapolis, MN | simplify | 2026-12-04 08:46 PM EST | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
-| 🌎 Other |  | Parsons | Data Science Intern | Data Science | Huntsville, AL | simplify | 2026-12-04 08:46 PM EST | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) |
 | 🌎 Other |  | North Carolina's Electric Cooperatives | Data Analyst Intern | Analytics | Raleigh, NC | simplify | 2026-12-04 08:46 PM EST | [Apply](https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354) |
 | 🌎 Other |  | Jones Lang LaSalle | Data Analytics Intern | Analytics | Atlanta, GA | simplify | 2026-12-04 08:46 PM EST | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
 | 🌎 Other |  | Entrust | Applied Science Intern | Machine Learning / AI | London, UK | simplify | 2026-12-04 02:08 PM EST | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004524) |
