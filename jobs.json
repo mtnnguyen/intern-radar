@@ -1,5 +1,150 @@
 [
   {
+    "id": "ae5b0003e1a3fde5ff90",
+    "company": "Tesla",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.tesla.com/careers/search/job/291817",
+    "published_at": 1797242842,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-14T10:57:33.848942+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e5a384d44c741e03a062",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Wealth Management Data Analyst Intern",
+    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-2",
+    "published_at": 1797206400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-14T10:57:33.848905+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d6a6bdaee2451d3be8fb",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Machine Learning Software Engineer Co-op",
+    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2",
+    "published_at": 1797206400,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-14T10:57:33.848890+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4b8d0a83149cd47bbc1c",
+    "company": "Invenergy",
+    "source": "simplify",
+    "title": "Applied AI Intern - Enterprise Analytics & AI",
+    "location": "Chicago, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1",
+    "published_at": 1797206400,
+    "categories": [
+      "Analytics",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-14T10:57:33.848860+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a267e18c7ea510d45a56",
+    "company": "Invenergy",
+    "source": "simplify",
+    "title": "Data Engineer Intern - Operations Engineering",
+    "location": "Chicago, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1",
+    "published_at": 1797206400,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-14T10:57:33.848849+00:00",
+    "status": "open"
+  },
+  {
+    "id": "373b085f23591f29f4bf",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Wealth Management Data Analyst Intern",
+    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1",
+    "published_at": 1797206400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-14T10:57:33.848820+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ba31192e77fd92d26e4b",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Machine Learning Software Engineer Co-op - Machine Learning Software Engineer",
+    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1",
+    "published_at": 1797206400,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-14T10:57:33.848809+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ad53fe8bf2a9b42abc13",
+    "company": "Pfizer",
+    "source": "simplify",
+    "title": "Optimization Undergraduate Intern - Analytics & Recruitment Solutions - Data Analytics",
+    "location": "United Kingdom",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192",
+    "published_at": 1797206400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-14T10:57:33.848757+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6d936b014b5804f32690",
+    "company": "Connelly Partners",
+    "source": "simplify",
+    "title": "Data & Analytics Intern",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://connellypartners.bamboohr.com/careers/223/",
+    "published_at": 1797205081,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-14T10:57:33.848719+00:00",
+    "status": "open"
+  },
+  {
     "id": "4cbad777db8788a75c7f",
     "company": "Tiffany & Co.",
     "source": "simplify",
@@ -478,7 +623,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-11T10:25:05.708210+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8110d89172898c902c70",
@@ -1087,7 +1232,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-10T04:41:27.477941+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e4c15369b1a6686c0967",
@@ -7559,7 +7704,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-18T12:18:09.853357+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "adc73cad0eb4bf31ace2",
@@ -16004,12 +16149,12 @@
     "id": "4ee6268ee04f8fda7125",
     "company": "ByteDance",
     "source": "simplify",
-    "title": "Applied Scientist Intern",
+    "title": "Applied Scientist Intern - LLM Training System as a Service",
     "location": "San Jose, CA",
     "description": "",
     "employment_type": "internship",
     "url": "https://jobs.bytedance.com/en/position/7629488401364060469/detail",
-    "published_at": 1776492550,
+    "published_at": 1780438061,
     "categories": [
       "Machine Learning / AI"
     ],
@@ -42689,7 +42834,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1ebb0997a5fa3224a844",
