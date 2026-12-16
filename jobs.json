@@ -1,5 +1,277 @@
 [
   {
+    "id": "3aa6d077bdfa2b3518ed",
+    "company": "Barracuda Networks",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Campbell, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
+    "published_at": 1797451035,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605842+00:00",
+    "status": "open"
+  },
+  {
+    "id": "fef40a2997cff1ac0eb9",
+    "company": "Nokia",
+    "source": "simplify",
+    "title": "Machine Learning & AI Intern",
+    "location": "New Providence, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
+    "published_at": 1797451027,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605835+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2de53e08ea719ced6250",
+    "company": "CoServ",
+    "source": "simplify",
+    "title": "GIS Real Estate Intern",
+    "location": "Corinth, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd",
+    "published_at": 1797451409,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605822+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b51059b4d37ebca0c8af",
+    "company": "The Wonderful Company",
+    "source": "simplify",
+    "title": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
+    "location": "Shafter, CA, LA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
+    "published_at": 1797445586,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605814+00:00",
+    "status": "open"
+  },
+  {
+    "id": "bce11b5016e9f770d064",
+    "company": "UTA",
+    "source": "simplify",
+    "title": "Data Reporting and Analytics Intern",
+    "location": "Salt Lake City, UT",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605798+00:00",
+    "status": "open"
+  },
+  {
+    "id": "35673e94526027eeb4d6",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605775+00:00",
+    "status": "open"
+  },
+  {
+    "id": "712a79797f7bde4d1fec",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Capital Markets Data Analyst Co-op - COO Group",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403-1",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605768+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8da47fefee868ac92923",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "2027 Capital Markets Intern - COO Group - Data Analyst",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605758+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1dcb07c150cae68b713d",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605738+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2e01cd36ddf0c572ef86",
+    "company": "Port Authority NY NJ",
+    "source": "simplify",
+    "title": "Summer Intern - Data Analytics & Digital Products",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
+    "published_at": 1797449946,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605730+00:00",
+    "status": "open"
+  },
+  {
+    "id": "91c79ed47f01f23e7454",
+    "company": "CrowdStrike",
+    "source": "simplify",
+    "title": "Marketing and Analytics Launch Intern",
+    "location": "Redmond, WA, Sunnyvale, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605722+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2806d4bfa77e86f11540",
+    "company": "Microsoft",
+    "source": "simplify",
+    "title": "Applied Scientist Intern - AI Agent Safety",
+    "location": "Cambridge, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138802",
+    "published_at": 1797450188,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605713+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7614c0acfe5f8bc1b039",
+    "company": "Superhuman",
+    "source": "simplify",
+    "title": "Machine Learning Research Intern",
+    "location": "Toronto, ON, Canada, NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true",
+    "published_at": 1797379200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605642+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e92fb1ea00693bacd931",
+    "company": "Cummins",
+    "source": "simplify",
+    "title": "Data Analytics Apprentice - Level 6",
+    "location": "Huddersfield, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441189",
+    "published_at": 1797448744,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605612+00:00",
+    "status": "open"
+  },
+  {
+    "id": "178368c447031ae973e7",
+    "company": "Synopsys",
+    "source": "simplify",
+    "title": "AI Engineering Intern",
+    "location": "Mississauga, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20043",
+    "published_at": 1797435149,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605574+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f2392a5e4bb0edb16daf",
+    "company": "T-Mobile",
+    "source": "simplify",
+    "title": "AI Engineering Intern",
+    "location": "Overland Park, KS",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
+    "published_at": 1797379200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605534+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e7bfeb982b7a65911da4",
+    "company": "Bloomberg Industry Group",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Arlington County, Arlington, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T22:36:19.605478+00:00",
+    "status": "open"
+  },
+  {
     "id": "9ac1cc2e923958d2c596",
     "company": "Keyfactor",
     "source": "simplify",
@@ -881,7 +1153,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-15T08:28:50.406164+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "48cf79fa8e5b81002737",
@@ -1986,7 +2258,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-11T10:25:05.708320+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6f661a94c7c579019457",
@@ -2002,7 +2274,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-11T10:25:05.708312+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "35391dd8191d3ec73057",
@@ -3205,7 +3477,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-08T04:46:48.711673+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "378abe391c4f710d1c0c",
@@ -3253,7 +3525,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-08T04:46:48.711522+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "e852bf653ffa5877e455",
@@ -3769,7 +4041,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-05T01:46:56.571981+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "3d55ab6bc9d25ebd9968",
@@ -6612,7 +6884,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718547+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "551c51545faf1a5e5168",
@@ -6628,7 +6900,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-28T02:46:54.718534+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "f8674fe7f95b03682fbc",
@@ -6708,7 +6980,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718463+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "56a35cad658865373222",
@@ -9164,7 +9436,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-18T03:42:19.077274+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d704f946b542d6e395f5",
@@ -9614,7 +9886,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-14T16:09:56.308552+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "ffc23d57e69eaed0d1f5",
@@ -12484,7 +12756,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-06T16:10:08.971999+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "369ce4125f98dd9984e0",
@@ -13189,7 +13461,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-04T11:12:16.265805+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "cc0d30490e57d47ee3c4",
@@ -13205,7 +13477,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-04T11:12:16.265795+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "1ae4d37563be36c33008",
@@ -16112,7 +16384,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-28T00:05:22.981023+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ad7e0f3ac5fdaf78ba02",
@@ -19560,7 +19832,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-19T06:53:46.838859+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "93836b89d2388667d91e",
@@ -20523,7 +20795,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-15T00:09:17.418304+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cf2fa6524b2db538534d",
@@ -21311,7 +21583,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-13T23:51:45.262061+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "1f6a7a735ca6340dda72",
@@ -34677,7 +34949,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4c4c7750906d13694d61",
@@ -41102,7 +41374,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.472307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d8f37afe92b7d1f104e9",
@@ -41263,7 +41535,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.471297+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d0ec0d7cdb630e9f51ee",
@@ -41279,7 +41551,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.471297+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d7f4a6acdb0984bf5c79",
@@ -46535,7 +46807,7 @@
     "description": "As an Applied Science Intern, you will join a cross-functional team of engineers and applied scientists building AI-powered features within the Datadog platform. You will contribute to both existing and new products by improving machine learning models, developing new AI capabilities, and helping bring research into production. Working closely with engineering and product partners, you'll gain hands-on experience deploying AI systems at scale while strengthening your product mindset, collaboration, and communication skills. You'll also have opportunities to contribute to cutting-edge research that directly powers customer-facing features. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. &nbsp; What You’ll Do: Design solutions for AI use cases by researching and benchmarking state-of-the-art models to identify the best approach Build highly scalable product features using generative AI, machine learning algorithms, and statistical techniques Contribute to the development, deployment, monitoring, and maintenance of production AI models, services, and infrastructure Explore, analyze, and derive insights from the large-scale observability data flowing through Datadog systems Participate in technical knowledge sharing by presenting recent academic research and investigating emerging model architectures to improve existing and future products Collaborate with engineering and product teams to productionize AI solutions and deliver customer-facing features &nbsp; Who You Are: You will graduate in 2027 with a degree in Machine Learning, Artificial Intelligence, Statistics, Computer Science, or a related field You have experience building machine learning models through coursework, research, internships, or personal projects You have strong programming skills and are eager to learn new languages and technologies You communicate complex technical concepts clearly to both technical and non-technical audiences You have a strong interest in artificial intelligence, machine learning, and data-driven product development Available to complete a 6-month internship beginning in February, March, April, May, or June 2027 (we are unable to accommodate internships starting at any other time) Datadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That’s okay. If you’re passionate about technology and want to grow your experience, we encourage you to apply. &nbsp; Benefits and Growth: Work on meaningful technical challenges alongside engineers across the globe Participate in mentorship and buddy programs designed to support learning and development Join an in-person intern cohort, attend company social events, and engage with Datadog Community Guilds and employee resource groups throughout the internship Receive relocation support and travel benefits where applicable Enjoy office perks including snacks, drinks, and catered lunches on Monday, Wednesday, and Friday Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog. &nbsp; Please ensure that you submit your CV/resume in English. If possible, please apply using your personal email address instead of your university email address. Students can sign up for a free Datadog Pro account to learn more about our platform and products. #LI-Hybrid About Datadog:&nbsp; Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center. Equal Opportunity at Datadog: Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference.&nbsp; Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp; Privacy and AI Guidelines: Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s&nbsp; Applicant and Candidate Privacy Notice . For information on our AI policy, please visit Interviewing at Datadog AI Guidelines .",
     "employment_type": "",
     "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440",
-    "published_at": "2026-12-11T15:18:54-05:00",
+    "published_at": "2026-12-16T11:02:06-05:00",
     "categories": [
       "Machine Learning / AI"
     ],
