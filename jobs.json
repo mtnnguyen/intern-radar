@@ -1,5 +1,21 @@
 [
   {
+    "id": "9ac1cc2e923958d2c596",
+    "company": "Keyfactor",
+    "source": "simplify",
+    "title": "Software Development Intern - Analytics & AI",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
+    "published_at": 1797280865,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-16T15:04:07.081190+00:00",
+    "status": "open"
+  },
+  {
     "id": "e286e33b5c9a270ed526",
     "company": "Empire State Realty Trust",
     "source": "simplify",
@@ -881,7 +897,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-15T08:28:50.406153+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9cb942225310745e236b",
@@ -1474,7 +1490,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-14T10:57:33.848860+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a267e18c7ea510d45a56",
@@ -1490,7 +1506,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-14T10:57:33.848849+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "373b085f23591f29f4bf",
@@ -2003,7 +2019,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-11T10:25:05.708286+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2ffb5c9557f4923097e9",
@@ -2772,7 +2788,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-10T04:41:27.477751+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7cfbc5d3f35b6fcf39e3",
@@ -18679,7 +18695,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-21T02:02:56.575222+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bd8e1eabc1b9541855b6",
@@ -21647,7 +21663,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-13T00:33:50.784980+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d859a0077d8e47564942",
@@ -23908,7 +23924,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-06T08:05:04.904321+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6a9daddddf2f527eb4f7",
@@ -37827,7 +37843,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6eb3236fcb2819ec5a9b",
