@@ -1,5 +1,69 @@
 [
   {
+    "id": "9c9120566979d2643544",
+    "company": "Centene",
+    "source": "simplify",
+    "title": "Health Equity Data Analyst Intern - Undergraduate",
+    "location": "Missouri",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592",
+    "published_at": 1797465600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T23:31:26.181288+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ff790ae56cf3a8bf14b7",
+    "company": "Centene",
+    "source": "simplify",
+    "title": "Data Analytics Intern - Specialty Pharmacy, Undergraduate",
+    "location": "Missouri",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852",
+    "published_at": 1797465600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T23:31:26.181266+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c2b6eda76ab7d6361034",
+    "company": "VELCO",
+    "source": "simplify",
+    "title": "GIS Intern",
+    "location": "Rutland, VT",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77",
+    "published_at": 1797465600,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-17T23:31:26.181240+00:00",
+    "status": "open"
+  },
+  {
+    "id": "764de5bde03b26270cdc",
+    "company": "Kontoor Brands",
+    "source": "simplify",
+    "title": "Data Science Intern - Demand Planning",
+    "location": "Greensboro, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011",
+    "published_at": 1797465600,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-17T23:31:26.181191+00:00",
+    "status": "open"
+  },
+  {
     "id": "d7df7cc215b491b1e449",
     "company": "TechInsights",
     "source": "simplify",
@@ -466,7 +530,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-17T02:47:54.168872+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8c62ca7940922800d216",
@@ -11350,7 +11414,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-12T16:19:47.900767+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7198f06cb5989729ff2b",
@@ -25740,7 +25804,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-02T23:46:44.025099+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d5e141f35c9cd73a891d",
@@ -27319,7 +27383,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-29T05:57:25.465799+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "520dac42427032e8b232",
@@ -39531,7 +39595,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.490935+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b14a286a228f171e05b6",
@@ -47329,7 +47393,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.419194+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9487ee5076bb5c65bbd7",
