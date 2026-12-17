@@ -1,5 +1,201 @@
 [
   {
+    "id": "96eabd83005848766e36",
+    "company": "Bank of Montreal",
+    "source": "simplify",
+    "title": "Data Scientist Intern Co-op",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703",
+    "published_at": 1795996800,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837821+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e0e344c26603d4088410",
+    "company": "Bank of Montreal",
+    "source": "simplify",
+    "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621",
+    "published_at": 1795996800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837801+00:00",
+    "status": "open"
+  },
+  {
+    "id": "41c2fd4f4243766b501a",
+    "company": "NetApp",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Morrisville, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors",
+    "published_at": 1794610968,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837709+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ac1f1d38ed295f404a00",
+    "company": "Qualcomm",
+    "source": "simplify",
+    "title": "Machine Learning and Artificial Intelligence Engineering Intern",
+    "location": "San Diego, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720740525",
+    "published_at": 1789770267,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837698+00:00",
+    "status": "open"
+  },
+  {
+    "id": "dadf9684de56c05f20bf",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "source": "simplify",
+    "title": "Data Engineering Intern - AI & Analytics",
+    "location": "Palo Alto, CA, Irvine, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true",
+    "published_at": 1796169600,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837675+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5e51f3eded3a8367aa8a",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "source": "simplify",
+    "title": "Data Engineering Intern - AI & Analytics",
+    "location": "Palo Alto, CA, Irvine, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464/application?embed=true",
+    "published_at": 1792718955,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837646+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ecf733af2c1e7bfaa808",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "source": "simplify",
+    "title": "Data Engineering Intern - AI & Analytics",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083/application?embed=true",
+    "published_at": 1796256000,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837635+00:00",
+    "status": "open"
+  },
+  {
+    "id": "65edd9c36918657f69f0",
+    "company": "SharkNinja",
+    "source": "simplify",
+    "title": "Applied AI – Analytics & Data Science Intern",
+    "location": "Miami, FL, Needham, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006",
+    "published_at": 1789683397,
+    "categories": [
+      "Data Science",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837587+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6a05af53650def59a829",
+    "company": "Bank of Montreal",
+    "source": "simplify",
+    "title": "Data Analyst Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707",
+    "published_at": 1795996800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837570+00:00",
+    "status": "open"
+  },
+  {
+    "id": "90aee886dace485286e3",
+    "company": "Equitable Holdings",
+    "source": "simplify",
+    "title": "Marketing Insights & Analytics Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ",
+    "published_at": 1797476533,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837490+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1110abebfec10f0acd27",
+    "company": "Applied Materials",
+    "source": "simplify",
+    "title": "AI/Machine Learning Engineering Intern",
+    "location": "Santa Clara, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+    "published_at": 1797379200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837472+00:00",
+    "status": "open"
+  },
+  {
+    "id": "637f2fb234fd18f97bf3",
+    "company": "Amazon",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Seattle, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
+    "published_at": 1797474308,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-17T08:57:20.837435+00:00",
+    "status": "open"
+  },
+  {
     "id": "ffb96b3d7739bf098a72",
     "company": "Tesla",
     "source": "simplify",
@@ -11588,7 +11784,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-11-10T23:40:36.163335+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "689e3e79f3adf4b69901",
@@ -14023,7 +14219,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-03T18:31:33.896136+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b46569fef6e75bc9742b",
@@ -18983,7 +19179,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-22T00:11:43.424624+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3049ad19c59e2723ca20",
@@ -34096,7 +34292,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.531139+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b64abf795f207c2ea25a",
