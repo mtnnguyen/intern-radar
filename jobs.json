@@ -1,5 +1,230 @@
 [
   {
+    "id": "ffb96b3d7739bf098a72",
+    "company": "Tesla",
+    "source": "simplify",
+    "title": "Machine Learning Software Engineer Intern - Information Security",
+    "location": "Bellevue, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.tesla.com/careers/search/job/293242",
+    "published_at": 1797473240,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-17T02:47:54.169086+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8aa948c41fca3b5fef00",
+    "company": "Copart",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "Dallas, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247",
+    "published_at": 1797379200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-17T02:47:54.169008+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4009998bebdbf17bd558",
+    "company": "University of Phoenix",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://uop.avature.net/careers/JobDetail/26122",
+    "published_at": 1797465825,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168987+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8c0e4c66f53d3a6d16a9",
+    "company": "Port Authority NY NJ",
+    "source": "simplify",
+    "title": "Summer Intern - Data Analytics & Business Intelligence",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false",
+    "published_at": 1797463672,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168969+00:00",
+    "status": "open"
+  },
+  {
+    "id": "edd4cf469904742ff946",
+    "company": "Panasonic Holdings",
+    "source": "simplify",
+    "title": "Data Analytics and AI Intern - Cloud Applications",
+    "location": "Newark, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us",
+    "published_at": 1797463380,
+    "categories": [
+      "Analytics",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168923+00:00",
+    "status": "open"
+  },
+  {
+    "id": "439b13fdeb147015e909",
+    "company": "ASML",
+    "source": "simplify",
+    "title": "Engineering Intern - Data Science & Computer Vision",
+    "location": "San Diego, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796",
+    "published_at": 1797379200,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168910+00:00",
+    "status": "open"
+  },
+  {
+    "id": "dcba30b1d5b1d655275d",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Summer Markets Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168896+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1032a1d3386f83b899be",
+    "company": "Clorox",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Spring Hill, KS",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168872+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8c62ca7940922800d216",
+    "company": "Genentech",
+    "source": "simplify",
+    "title": "Computational Sciences Center of Excellence Intern - Analytics and Workflows",
+    "location": "South SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168860+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e12d7fdef5c235abd248",
+    "company": "Red Bull",
+    "source": "simplify",
+    "title": "Data Analytics & CRM Intern - Data Analytics & CRM",
+    "location": "Harrison, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167524309",
+    "published_at": 1797455761,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168823+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0d21586547c375f1092d",
+    "company": "RLI",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Peoria, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935",
+    "published_at": 1797379200,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168792+00:00",
+    "status": "open"
+  },
+  {
+    "id": "22ee38af29308b85a9b5",
+    "company": "Planet Labs",
+    "source": "simplify",
+    "title": "Machine Learning & AI Intern",
+    "location": "SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
+    "published_at": 1797459725,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168708+00:00",
+    "status": "open"
+  },
+  {
+    "id": "af2b4a28357c70568d10",
+    "company": "Airbus",
+    "source": "simplify",
+    "title": "Data Analyst Intern - Support & Services",
+    "location": "Grand Prairie, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376",
+    "published_at": 1797379200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-17T02:47:54.168686+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b66a53f2479677696e02",
+    "company": "CVS Health",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Hartford, CT, NYC, Woonsocket, RI, Wellesley, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224",
+    "published_at": 1797289552,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-17T02:47:54.166610+00:00",
+    "status": "open"
+  },
+  {
     "id": "3aa6d077bdfa2b3518ed",
     "company": "Barracuda Networks",
     "source": "simplify",
@@ -2355,7 +2580,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-11T10:25:05.708146+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a7010b74f098be4d725b",
@@ -2419,7 +2644,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-12-11T10:25:05.708038+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d8e5a65686fd05b627db",
@@ -3205,7 +3430,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-09T01:48:07.036794+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "622b7a70c466bdd7bb2d",
@@ -4554,7 +4779,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T10:11:37.579397+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "822d99b5145ce21175d8",
@@ -6884,7 +7109,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718547+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "551c51545faf1a5e5168",
@@ -6916,7 +7141,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-28T02:46:54.718520+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "c20bcc74e1f0c468e2a5",
@@ -6948,7 +7173,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718488+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "6b39448ce2de60fd2330",
@@ -7044,7 +7269,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-11-28T02:46:54.718349+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cb27fb4c7eff48ea38bc",
@@ -8186,7 +8411,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-21T12:27:45.185244+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "20b5231aef3ca30deb8e",
@@ -14395,7 +14620,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-10-31T12:51:10.340322+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f09802f8d0d7656bea9a",
