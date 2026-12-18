@@ -1,5 +1,117 @@
 [
   {
+    "id": "ac71face80508265286c",
+    "company": "Corsair",
+    "source": "simplify",
+    "title": "E-commerce Data Analytics Intern",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038",
+    "published_at": 1797588837,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T15:28:01.102175+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a9423e802b8061c913db",
+    "company": "Corsair",
+    "source": "simplify",
+    "title": "HR Data Analytics Intern",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059",
+    "published_at": 1797588837,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T15:28:01.102148+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8161329b5d0feee6d433",
+    "company": "Corsair",
+    "source": "simplify",
+    "title": "Systems Analytics Intern",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047",
+    "published_at": 1797588837,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T15:28:01.102138+00:00",
+    "status": "open"
+  },
+  {
+    "id": "88a30dd1217299a61c2e",
+    "company": "Corsair",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062",
+    "published_at": 1797588838,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-18T15:28:01.102116+00:00",
+    "status": "open"
+  },
+  {
+    "id": "893a17245982b6b351ca",
+    "company": "Corsair",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079",
+    "published_at": 1797588838,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-18T15:28:01.102107+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ec48450c948b906afe09",
+    "company": "Corsair",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063",
+    "published_at": 1797588838,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-18T15:28:01.102083+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6cb1ac50f0dd1cd6b5e0",
+    "company": "Arup",
+    "source": "simplify",
+    "title": "Geospatial Digital Consulting Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2",
+    "published_at": 1797589161,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-18T15:28:01.102039+00:00",
+    "status": "open"
+  },
+  {
     "id": "71e4b8d8ee4fbe0ca843",
     "company": "Tesla",
     "source": "simplify",
@@ -175,7 +287,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-17T23:31:26.181288+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ff790ae56cf3a8bf14b7",
@@ -563,7 +675,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-17T08:57:20.837435+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ffb96b3d7739bf098a72",
@@ -1060,7 +1172,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-16T22:36:19.605478+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9ac1cc2e923958d2c596",
@@ -1478,7 +1590,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-15T08:28:50.406760+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "538ada1066b6e316c79d",
@@ -2809,7 +2921,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-12T03:37:26.859519+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "78deda7f7b1bb149cc15",
@@ -3707,7 +3819,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-10T04:41:27.477949+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "003647151962305857ff",
@@ -4300,7 +4412,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-08T04:46:48.711550+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9bc5f1aa808c86d4463f",
@@ -5233,7 +5345,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T10:11:37.579584+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8468454945086fb90c50",
@@ -6408,7 +6520,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-01T23:44:03.505813+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6fc82c263a978db61043",
@@ -8413,7 +8525,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-24T16:04:33.204884+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5020ef999368a60a8345",
@@ -8815,7 +8927,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-22T20:48:46.759810+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "23962e794fb2dbc03de4",
@@ -8945,7 +9057,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-21T19:41:54.286913+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c8817e41a81fd53a4b42",
@@ -12090,7 +12202,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-11T03:04:07.550190+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "aae228092916b53ee269",
@@ -18986,7 +19098,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-23T00:36:01.860843+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "aa2421c32cf57e5025fb",
@@ -25227,7 +25339,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-06T01:33:02.289746+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "c96877797b67e56cfb62",
@@ -29133,7 +29245,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-22T04:40:38.765112+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5110a8d1f99e3a4cc023",
@@ -35628,7 +35740,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b80ccc802024d7a21209",
@@ -39082,7 +39194,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5b6fdf5680b1b77b2670",
@@ -42535,7 +42647,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.459696+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5a8d583f5678e08d8524",
@@ -44781,7 +44893,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.453561+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "0d8270032ede2f47f67b",
