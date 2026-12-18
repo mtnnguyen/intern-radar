@@ -1,5 +1,167 @@
 [
   {
+    "id": "fdf2c96eedd320712d28",
+    "company": "CSL",
+    "source": "simplify",
+    "title": "Data Science / Analytics Co-op",
+    "location": "King of Prussia, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294684",
+    "published_at": 1797552000,
+    "categories": [
+      "Data Science",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396682+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9a63e819e6fb52cf9bd5",
+    "company": "CSL",
+    "source": "simplify",
+    "title": "Data Science / Analytics Co-op",
+    "location": "King of Prussia, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294682",
+    "published_at": 1797552000,
+    "categories": [
+      "Data Science",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396673+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b1f0c7dad1930f24f38e",
+    "company": "EPRI",
+    "source": "simplify",
+    "title": "Data Science Student Employee Intern - Multiple Teams",
+    "location": "Charlotte, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213",
+    "published_at": 1797552000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396605+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2932b2dfa9b1cdd66aff",
+    "company": "Kontoor Brands",
+    "source": "simplify",
+    "title": "Data & Analytics Intern - Analytics & Data Governance",
+    "location": "Greensboro, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006",
+    "published_at": 1797552000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396595+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4d9215acf0d884914d10",
+    "company": "Booz Allen",
+    "source": "simplify",
+    "title": "Technologist Intern",
+    "location": "Honolulu, HI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University--2027-Spring-Technologist-Intern_R0255374",
+    "published_at": 1797552000,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396578+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f36d8db2bb1f1f4347d7",
+    "company": "Booz Allen",
+    "source": "simplify",
+    "title": "Technologist Intern",
+    "location": "Honolulu, HI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University--2027-Spring-Technologist-Intern_R0255653",
+    "published_at": 1797552000,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396564+00:00",
+    "status": "open"
+  },
+  {
+    "id": "249d9705487613b6540f",
+    "company": "Tanium",
+    "source": "simplify",
+    "title": "AI Data Scientist Intern",
+    "location": "Emeryville, CA, Durham, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
+    "published_at": 1797618674,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396550+00:00",
+    "status": "open"
+  },
+  {
+    "id": "65fd9ab891109f8f629b",
+    "company": "Galderma",
+    "source": "simplify",
+    "title": "Sales Capabilities Data Analyst Intern",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1",
+    "published_at": 1797552000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396526+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1bec42e00adb7f20fa06",
+    "company": "Apple",
+    "source": "simplify",
+    "title": "Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation",
+    "location": "Cambridge, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.apple.com/en-us/details/200701681",
+    "published_at": 1797623019,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396505+00:00",
+    "status": "open"
+  },
+  {
+    "id": "190882994e7b4f583412",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Wealth Management Summer Data Analyst Intern",
+    "location": "Richmond Hill, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332",
+    "published_at": 1797552000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T23:32:23.396422+00:00",
+    "status": "open"
+  },
+  {
     "id": "ce1aee4bf7a300b62ba7",
     "company": "Proofpoint",
     "source": "simplify",
@@ -2794,7 +2956,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-14T10:57:33.848860+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "a267e18c7ea510d45a56",
@@ -2810,7 +2972,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-14T10:57:33.848849+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "373b085f23591f29f4bf",
@@ -29133,7 +29295,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-22T23:37:19.083128+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "989fec1a87a5bbcf5f12",
@@ -29149,7 +29311,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-22T23:37:19.083109+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ef0b6389467dae5b72cd",
@@ -37443,7 +37605,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.507606+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e5dc61ce4e093d57fa3b",
@@ -44781,7 +44943,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.454571+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e38d256f948d6c70246b",
