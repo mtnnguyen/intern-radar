@@ -1,5 +1,134 @@
 [
   {
+    "id": "ce1aee4bf7a300b62ba7",
+    "company": "Proofpoint",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "Washington, Toronto, ON, Canada, California, Texas, Florida, NYC, Illinois",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
+    "published_at": 1797552000,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-18T19:58:57.611206+00:00",
+    "status": "open"
+  },
+  {
+    "id": "377ec60be57337d46dca",
+    "company": "Elevance Health",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Indianapolis, IN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613",
+    "published_at": 1797552000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T19:58:57.611195+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c890170084dd3d1af420",
+    "company": "Biogen",
+    "source": "simplify",
+    "title": "Real World Data Analytics Intern",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
+    "published_at": 1797552000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T19:58:57.611170+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d810cd57f6a6fcb9711e",
+    "company": "GM Financial",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Fort Worth, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
+    "published_at": 1797609909,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-18T19:58:57.611149+00:00",
+    "status": "open"
+  },
+  {
+    "id": "32fcbf7463ffdff563dd",
+    "company": "Apple",
+    "source": "simplify",
+    "title": "Software Engineer Intern - AI & Data Platforms",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.apple.com/en-us/details/200699899",
+    "published_at": 1797610159,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-18T19:58:57.611122+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b5e9eb50ab41ec6a127c",
+    "company": "PODS",
+    "source": "simplify",
+    "title": "Marketing Analytics/Business Intelligence Intern",
+    "location": "Clearwater, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a",
+    "published_at": 1797607734,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T19:58:57.611107+00:00",
+    "status": "open"
+  },
+  {
+    "id": "bb21f940411e35ee819e",
+    "company": "Envita Solutions",
+    "source": "simplify",
+    "title": "Data Analyst Intern - Operations",
+    "location": "United States",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938",
+    "published_at": 1797552000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T19:58:57.611078+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5362031ac4682b029866",
+    "company": "Teknor Apex Company",
+    "source": "simplify",
+    "title": "Analytics Engineer Co-op",
+    "location": "Pawtucket, RI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17",
+    "published_at": 1797606804,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T19:58:57.610998+00:00",
+    "status": "open"
+  },
+  {
     "id": "ac71face80508265286c",
     "company": "Corsair",
     "source": "simplify",
@@ -30976,7 +31105,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-17T01:50:25.626047+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d871790124032a384f98",
@@ -32033,7 +32162,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-15T19:09:22.057313+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9ceb4aba2c7a4ec2d6d8",
@@ -40093,7 +40222,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.489934+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9c13be47928042a75b76",
@@ -40737,7 +40866,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.476307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "90fa633c2be0b838706c",
@@ -47715,6 +47844,6 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T03:44:33.579998+00:00",
-    "status": "open"
+    "status": "closed"
   }
 ]
