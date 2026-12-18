@@ -1,5 +1,37 @@
 [
   {
+    "id": "71e4b8d8ee4fbe0ca843",
+    "company": "Tesla",
+    "source": "simplify",
+    "title": "Software Engineer Intern - Cell Data Engineering",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.tesla.com/careers/search/job/293227",
+    "published_at": 1797561536,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-18T08:50:14.288979+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1af8707c1edcf7166f58",
+    "company": "Corsair",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Milpitas, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+    "published_at": 1797561767,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-18T08:50:14.288912+00:00",
+    "status": "open"
+  },
+  {
     "id": "84b0988c34da7a86418b",
     "company": "Prosper Global",
     "source": "simplify",
@@ -16871,7 +16903,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-28T05:32:25.664324+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "88d9469113a7d5cf5add",
@@ -20063,7 +20095,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-20T17:45:10.442487+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cce27384546eabbdf1cb",
@@ -20591,7 +20623,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-19T06:53:46.838859+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "93836b89d2388667d91e",
