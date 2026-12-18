@@ -1,5 +1,135 @@
 [
   {
+    "id": "84b0988c34da7a86418b",
+    "company": "Prosper Global",
+    "source": "simplify",
+    "title": "Geospatial Analytics & Mapping Intern",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false",
+    "published_at": 1797559575,
+    "categories": [
+      "Analytics",
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-18T02:41:01.531873+00:00",
+    "status": "open"
+  },
+  {
+    "id": "79ec0d589da38215fb7c",
+    "company": "Roblox",
+    "source": "simplify",
+    "title": "Analytics Data Product Intern",
+    "location": "San Mateo, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+    "published_at": 1797553386,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T02:41:01.531865+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e24721d4c8e9ea7d9f77",
+    "company": "Hitachi",
+    "source": "simplify",
+    "title": "Industrial VLM & Knowledge AI Intern",
+    "location": "Novi, MI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118",
+    "published_at": 1797465600,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-18T02:41:01.531857+00:00",
+    "status": "open"
+  },
+  {
+    "id": "cd218b6605fedfe086b8",
+    "company": "Lozier",
+    "source": "simplify",
+    "title": "Enterprise Analytics Intern",
+    "location": "Omaha, NE",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420",
+    "published_at": 1797465600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T02:41:01.531830+00:00",
+    "status": "open"
+  },
+  {
+    "id": "212ee201576dd8e1bbd2",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "AI & Data Scientist Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
+    "published_at": 1797465600,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-18T02:41:01.531803+00:00",
+    "status": "open"
+  },
+  {
+    "id": "98f78aae98551b43822a",
+    "company": "Honeywell",
+    "source": "simplify",
+    "title": "Cybersecurity Data Engineering & AI/Analytics Intern",
+    "location": "Charlotte, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200",
+    "published_at": 1797550619,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-18T02:41:01.531794+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8e185eb38b820a81d601",
+    "company": "Dominion Energy",
+    "source": "simplify",
+    "title": "Data Platform Engineer Intern",
+    "location": "Richmond, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors",
+    "published_at": 1797550962,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-18T02:41:01.531775+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d6fd7abf8dd3bf37efdf",
+    "company": "Planet Labs",
+    "source": "simplify",
+    "title": "Edge AI Intern",
+    "location": "SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
+    "published_at": 1797538143,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-18T02:41:01.531710+00:00",
+    "status": "open"
+  },
+  {
     "id": "9c9120566979d2643544",
     "company": "Centene",
     "source": "simplify",
@@ -29,7 +159,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-17T23:31:26.181266+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c2b6eda76ab7d6361034",
@@ -157,7 +287,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-17T20:00:08.779673+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1cc99e3157cec52c62c5",
@@ -626,7 +756,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-17T02:47:54.166610+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3aa6d077bdfa2b3518ed",
@@ -4991,7 +5121,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T10:11:37.579725+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fa260185a8520f195cac",
