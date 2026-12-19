@@ -63,7 +63,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-18T23:32:23.396673+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b1f0c7dad1930f24f38e",
@@ -1592,7 +1592,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-16T03:53:49.930301+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9969979b6e073310cbf5",
@@ -1961,7 +1961,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-15T08:28:50.406723+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0913ad969551247caf0e",
@@ -2107,7 +2107,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-15T08:28:50.406528+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4caad32978b0d5b4c821",
@@ -8575,7 +8575,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-26T02:15:54.516053+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0f93ec9ea5a8523a074b",
@@ -45520,7 +45520,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e3ae33e5bbbd16e37a14",
