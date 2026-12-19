@@ -4,9 +4,9 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 999
+**Active matching jobs:** 1000
 
-**New in the last 24 hours:** 23
+**New in the last 24 hours:** 20
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -90,6 +90,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇨🇦 Canada |  | Elk Valley Resources | Geographic Information Systems Co-op | GIS / Geospatial | Calgary, AB, Canada | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply) |
 | 🇨🇦 Canada |  | Epic Games | Machine Learning Intern | Machine Learning / AI | Canada, United Kingdom, United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004) |
 | 🇨🇦 Canada |  | Epic Games | Machine Learning Intern - Special Projects - Epic Research Group | Machine Learning / AI | Montreal, QC, Canada | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
+| 🇺🇸 USA | 🔥 NEW | Exowatt | Physical Systems & AI Intern - Austin | Machine Learning / AI | Austin, TX, Miami, FL | simplify | 2026-12-19 01:48 PM EST | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
 | 🇺🇸 USA | 🔥 NEW | Santander | Data & Analytics Intern | Analytics | Boston, MA | simplify | 2026-12-18 09:36 PM EST | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
 | 🇺🇸 USA | 🔥 NEW | CCC Intelligent Solutions | R&D & Data Science Intern | Data Science | Chicago, IL | simplify | 2026-12-18 09:36 PM EST | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/R-D---Data-Science-Internship-Spring-2027_0015098) |
 | 🇺🇸 USA | 🔥 NEW | Galderma | Sales Capabilities Data Analyst Intern | Analytics | Boston, MA | simplify | 2026-12-18 06:32 PM EST | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
@@ -265,10 +266,10 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other | 🔥 NEW | Apple | Software Engineer Intern - AI & Data Platforms | Data Engineering | London, UK | simplify | 2026-12-18 02:58 PM EST | [Apply](https://jobs.apple.com/en-us/details/200699899) |
 | 🌎 Other | 🔥 NEW | PODS | Marketing Analytics/Business Intelligence Intern | Analytics | Clearwater, FL | simplify | 2026-12-18 02:58 PM EST | [Apply](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) |
 | 🌎 Other | 🔥 NEW | Teknor Apex Company | Analytics Engineer Co-op | Data Engineering, Analytics | Pawtucket, RI | simplify | 2026-12-18 02:58 PM EST | [Apply](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) |
-| 🌎 Other | 🔥 NEW | Corsair | E-commerce Data Analytics Intern | Analytics | Milpitas, CA | simplify | 2026-12-18 10:28 AM EST | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) |
-| 🌎 Other | 🔥 NEW | Corsair | HR Data Analytics Intern | Analytics | Milpitas, CA | simplify | 2026-12-18 10:28 AM EST | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
-| 🌎 Other | 🔥 NEW | Corsair | Systems Analytics Intern | Analytics | Milpitas, CA | simplify | 2026-12-18 10:28 AM EST | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) |
-| 🌎 Other | 🔥 NEW | Arup | Geospatial Digital Consulting Intern | GIS / Geospatial | NYC | simplify | 2026-12-18 10:28 AM EST | [Apply](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) |
+| 🌎 Other |  | Corsair | E-commerce Data Analytics Intern | Analytics | Milpitas, CA | simplify | 2026-12-18 10:28 AM EST | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) |
+| 🌎 Other |  | Corsair | HR Data Analytics Intern | Analytics | Milpitas, CA | simplify | 2026-12-18 10:28 AM EST | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
+| 🌎 Other |  | Corsair | Systems Analytics Intern | Analytics | Milpitas, CA | simplify | 2026-12-18 10:28 AM EST | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) |
+| 🌎 Other |  | Arup | Geospatial Digital Consulting Intern | GIS / Geospatial | NYC | simplify | 2026-12-18 10:28 AM EST | [Apply](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) |
 | 🌎 Other |  | Tesla | Software Engineer Intern - Cell Data Engineering | Data Engineering | Palo Alto, CA | simplify | 2026-12-18 03:50 AM EST | [Apply](https://www.tesla.com/careers/search/job/293227) |
 | 🌎 Other |  | Corsair | Data Scientist Intern | Data Science | Milpitas, CA | simplify | 2026-12-18 03:50 AM EST | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062) |
 | 🌎 Other |  | Roblox | Analytics Data Product Intern | Analytics | San Mateo, CA | simplify | 2026-12-17 09:41 PM EST | [Apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
