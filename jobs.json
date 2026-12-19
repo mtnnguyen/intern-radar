@@ -1,5 +1,21 @@
 [
   {
+    "id": "ae688d002f5559e4363f",
+    "company": "Tesla",
+    "source": "simplify",
+    "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.tesla.com/careers/search/job/293527",
+    "published_at": 1797675202,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-19T14:36:09.067707+00:00",
+    "status": "open"
+  },
+  {
     "id": "24eb5b5c4135899b624e",
     "company": "Santander",
     "source": "simplify",
@@ -2555,7 +2571,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-15T08:28:50.405757+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a224872afbed5a87866e",
@@ -37525,7 +37541,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.507606+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "fdf4e786964ea8104bf2",
@@ -41959,7 +41975,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.476307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b2dfae8f1a82caa7fe65",
