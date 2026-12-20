@@ -6,7 +6,7 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Active matching jobs:** 999
 
-**New in the last 24 hours:** 4
+**New in the last 24 hours:** 2
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -91,8 +91,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇨🇦 Canada |  | Epic Games | Machine Learning Intern | Machine Learning / AI | Canada, United Kingdom, United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004) |
 | 🇨🇦 Canada |  | Epic Games | Machine Learning Intern - Special Projects - Epic Research Group | Machine Learning / AI | Montreal, QC, Canada | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
 | 🇺🇸 USA | 🔥 NEW | Exowatt | Physical Systems & AI Intern - Austin | Machine Learning / AI | Austin, TX, Miami, FL | simplify | 2026-12-19 01:48 PM EST | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
-| 🇺🇸 USA | 🔥 NEW | Santander | Data & Analytics Intern | Analytics | Boston, MA | simplify | 2026-12-18 09:36 PM EST | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
-| 🇺🇸 USA | 🔥 NEW | CCC Intelligent Solutions | R&D & Data Science Intern | Data Science | Chicago, IL | simplify | 2026-12-18 09:36 PM EST | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/R-D---Data-Science-Internship-Spring-2027_0015098) |
+| 🇺🇸 USA |  | Santander | Data & Analytics Intern | Analytics | Boston, MA | simplify | 2026-12-18 09:36 PM EST | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
+| 🇺🇸 USA |  | CCC Intelligent Solutions | R&D & Data Science Intern | Data Science | Chicago, IL | simplify | 2026-12-18 09:36 PM EST | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/R-D---Data-Science-Internship-Spring-2027_0015098) |
 | 🇺🇸 USA |  | Galderma | Sales Capabilities Data Analyst Intern | Analytics | Boston, MA | simplify | 2026-12-18 06:32 PM EST | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
 | 🇺🇸 USA |  | Biogen | Real World Data Analytics Intern | Analytics | Remote in USA | simplify | 2026-12-18 02:58 PM EST | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
 | 🇺🇸 USA |  | Envita Solutions | Data Analyst Intern - Operations | Analytics | United States | simplify | 2026-12-18 02:58 PM EST | [Apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
