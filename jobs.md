@@ -4,9 +4,9 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 999
+**Active matching jobs:** 998
 
-**New in the last 24 hours:** 2
+**New in the last 24 hours:** 1
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -254,7 +254,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Undergraduate Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664780) |
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664221) |
 | 🇺🇸 USA |  | Expedia Group | Machine Learning Science Intern | Machine Learning / AI | Austin, TX, San Jose, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585) |
-| 🌎 Other | 🔥 NEW | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Data Engineering | Palo Alto, CA | simplify | 2026-12-19 09:36 AM EST | [Apply](https://www.tesla.com/careers/search/job/293527) |
+| 🌎 Other |  | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Data Engineering | Palo Alto, CA | simplify | 2026-12-19 09:36 AM EST | [Apply](https://www.tesla.com/careers/search/job/293527) |
 | 🌎 Other |  | EPRI | Data Science Student Employee Intern - Multiple Teams | Data Science | Charlotte, NC | simplify | 2026-12-18 06:32 PM EST | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
 | 🌎 Other |  | Kontoor Brands | Data & Analytics Intern - Analytics & Data Governance | Analytics | Greensboro, NC | simplify | 2026-12-18 06:32 PM EST | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
 | 🌎 Other |  | Booz Allen | Technologist Intern | GIS / Geospatial | Honolulu, HI | simplify | 2026-12-18 06:32 PM EST | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University--2027-Spring-Technologist-Intern_R0255374) |
@@ -665,7 +665,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Divergent Technologies | Production Business Intelligence Intern | Analytics | Torrance, CA | simplify | 2026-11-02 10:39 PM EST | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393537008) |
 | 🌎 Other |  | Flagship Pioneering | Machine Learning Intern | Machine Learning / AI | Cambridge, MA | simplify | 2026-11-02 10:39 PM EST | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002) |
 | 🌎 Other |  | Qube Research & Technologies | Business Data Analytics Intern | Analytics | London, UK | simplify | 2026-11-02 05:27 PM EST | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002) |
-| 🌎 Other |  | Stifel | Data Analyst Intern | Analytics | St. Louis, MO | simplify | 2026-10-31 08:51 AM EDT | [Apply](https://stifel.jibeapply.com/jobs/9137?icims=1) |
 | 🌎 Other |  | Intercontinental Exchange | Agentic AI Data Science Intern | Data Science | Jacksonville, FL | simplify | 2026-10-31 08:51 AM EDT | [Apply](https://careers-ice.icims.com/jobs/14070/job?mobile=true&needsRedirect=false) |
 | 🌎 Other |  | Intercontinental Exchange | Quantitative Financial Analytics Intern | Analytics | Atlanta, GA | simplify | 2026-10-31 08:51 AM EDT | [Apply](https://careers-ice.icims.com/jobs/14055/job?mobile=true&needsRedirect=false) |
 | 🌎 Other |  | Intercontinental Exchange | Audit Analytics Intern | Analytics | Atlanta, GA | simplify | 2026-10-31 08:51 AM EDT | [Apply](https://careers-ice.icims.com/jobs/14069/job?mobile=true&needsRedirect=false) |
