@@ -1,5 +1,85 @@
 [
   {
+    "id": "67bfc2610ae18baf6fbd",
+    "company": "General Dynamics Information Technology",
+    "source": "simplify",
+    "title": "Data Analytics Associate Intern",
+    "location": "Falls Church, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1",
+    "published_at": 1797811200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T17:47:14.102546+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8651460a619e0d7a7cd1",
+    "company": "Paccar",
+    "source": "simplify",
+    "title": "Pricing & Sales Analytics Intern",
+    "location": "Bellevue, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors",
+    "published_at": 1797866934,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T17:47:14.102536+00:00",
+    "status": "open"
+  },
+  {
+    "id": "eb8d01104630730d99f8",
+    "company": "Applied Research Associates",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Alexandria, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643",
+    "published_at": 1797867210,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-21T17:47:14.102507+00:00",
+    "status": "open"
+  },
+  {
+    "id": "407048b32d14abdeabb5",
+    "company": "Applied Research Associates",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Alexandria, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90",
+    "published_at": 1797867210,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-21T17:47:14.102494+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6a9ec1f628792ff2d0d9",
+    "company": "Microsoft",
+    "source": "simplify",
+    "title": "Applied Scientist Intern - Multi-Person Tracking",
+    "location": "Cambridge, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
+    "published_at": 1797866817,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-21T17:47:14.102421+00:00",
+    "status": "open"
+  },
+  {
     "id": "f27ed54b073a11757f58",
     "company": "Exowatt",
     "source": "simplify",
@@ -802,7 +882,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-17T20:00:08.779661+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bf71ce6fc7ffc90c308c",
@@ -5556,7 +5636,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-04T10:11:37.579811+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a0d63eea97931c33e1e1",
@@ -6714,7 +6794,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-01T23:44:03.506090+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2d3b38f28a937ac515d3",
@@ -9685,7 +9765,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-11-21T03:59:16.224745+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d897fd534fe9d985e264",
@@ -16536,7 +16616,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-10-29T19:48:05.974525+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "e55a0d9c3b3e6d9c7e09",
@@ -17722,7 +17802,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-28T00:05:22.980858+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2eeb834ed12d3db8f295",
@@ -26867,7 +26947,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-01T23:43:25.907488+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f51691435b615e9286a1",
@@ -26883,7 +26963,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-01T23:43:25.907479+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ad96bc384752001c06ad",
@@ -26899,7 +26979,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-01T23:43:25.907458+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "40542feae7643bacec1f",
@@ -26915,7 +26995,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-01T23:43:25.907429+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "09ccd268810c833029af",
