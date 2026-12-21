@@ -1,5 +1,229 @@
 [
   {
+    "id": "066c0a41cb26b28a9dd4",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "GenAI Engineer Co-op",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701",
+    "published_at": 1797811200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854844+00:00",
+    "status": "open"
+  },
+  {
+    "id": "60df6738f8562e6562e9",
+    "company": "Nissan",
+    "source": "simplify",
+    "title": "Customer Loyalty Data Analytics Intern",
+    "location": "Franklin, TN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433",
+    "published_at": 1797811200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854816+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a979d916f82acdd156e2",
+    "company": "Entergy",
+    "source": "simplify",
+    "title": "Student Intern - Data Scientist/Engineering",
+    "location": "New Orleans, LA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors",
+    "published_at": 1797894705,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854806+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4781a9eb2192fbc7c525",
+    "company": "Pennon",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Harrisburg, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683",
+    "published_at": 1797037179,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854797+00:00",
+    "status": "open"
+  },
+  {
+    "id": "acf16fd82a04b40482c0",
+    "company": "Insulet",
+    "source": "simplify",
+    "title": "Product Analytics Intern",
+    "location": "Texas, Florida, Remote in UK, Remote in Mexico, Lisbon, Portugal, Guadalajara, Jalisco, Mexico, Massachusetts, Remote in Spain",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171",
+    "published_at": 1797811200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854782+00:00",
+    "status": "open"
+  },
+  {
+    "id": "201fc92b10ca109223e2",
+    "company": "Port Authority NY NJ",
+    "source": "simplify",
+    "title": "Business & Data Analytics Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false",
+    "published_at": 1797883381,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854755+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b519b67187eb2af2d271",
+    "company": "Callaway Golf",
+    "source": "simplify",
+    "title": "Artificial Intelligence Intern",
+    "location": "Carlsbad, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029",
+    "published_at": 1797811200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854714+00:00",
+    "status": "open"
+  },
+  {
+    "id": "09b3d0c012dbcc9215a0",
+    "company": "GEICO",
+    "source": "simplify",
+    "title": "AI Applied Research & Machine Learning Intern",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025",
+    "published_at": 1797811200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854705+00:00",
+    "status": "open"
+  },
+  {
+    "id": "11ad0e46059bccfb90fa",
+    "company": "The Wonderful Company",
+    "source": "simplify",
+    "title": "CSR Intern - Health and Wellness Data and Analytics",
+    "location": "Shafter, CA, LA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968",
+    "published_at": 1797881446,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854682+00:00",
+    "status": "open"
+  },
+  {
+    "id": "34039b920250441f4883",
+    "company": "Equipment & Controls",
+    "source": "simplify",
+    "title": "Data & AI Analytics Intern",
+    "location": "Lawrence, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062",
+    "published_at": 1790028755,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854644+00:00",
+    "status": "open"
+  },
+  {
+    "id": "366d58de40a4ffbc6c2c",
+    "company": "Henry Ford Health",
+    "source": "simplify",
+    "title": "College Intern Data Analytics",
+    "location": "Troy, MI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686",
+    "published_at": 1797876726,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854634+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b8413570394a52b2cc6e",
+    "company": "Kelvion",
+    "source": "simplify",
+    "title": "People Analytics Intern",
+    "location": "Catoosa, OK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949",
+    "published_at": 1797868413,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854590+00:00",
+    "status": "open"
+  },
+  {
+    "id": "661f3bc5f628b2504009",
+    "company": "State Street",
+    "source": "simplify",
+    "title": "Software Engineer/AI Engineering Technology Intern",
+    "location": "Boston, MA, Quincy, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+    "published_at": 1797811200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854578+00:00",
+    "status": "open"
+  },
+  {
+    "id": "47afa71645da03cfa97f",
+    "company": "Airbnb",
+    "source": "simplify",
+    "title": "Data Science Intern - Guest & Host",
+    "location": "SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+    "published_at": 1797878602,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-21T23:50:10.854491+00:00",
+    "status": "open"
+  },
+  {
     "id": "67bfc2610ae18baf6fbd",
     "company": "General Dynamics Information Technology",
     "source": "simplify",
@@ -141,7 +365,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-19T02:36:13.842745+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fdf2c96eedd320712d28",
@@ -351,7 +575,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-18T19:58:57.611170+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d810cd57f6a6fcb9711e",
@@ -882,7 +1106,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-17T20:00:08.779661+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "bf71ce6fc7ffc90c308c",
@@ -1399,7 +1623,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-16T22:36:19.605814+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bce11b5016e9f770d064",
@@ -1672,7 +1896,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-16T03:53:49.930320+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cc0889dff058813bc748",
@@ -1928,7 +2152,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-16T03:53:49.929000+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1f1bd67ccc1e889a5582",
@@ -3981,7 +4205,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-11T10:25:05.707749+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1373c1f545ed00ed584b",
@@ -3997,7 +4221,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-11T10:25:05.707720+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "10234f29781febc3b32d",
@@ -5041,7 +5265,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-08T04:46:48.711132+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7a7a1a06e0d6f8010553",
@@ -5395,7 +5619,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-05T01:46:56.571961+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cf033a544ceac4da00ff",
@@ -5668,7 +5892,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T10:11:37.579773+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1d2d0bb37bc2a4c1c524",
@@ -5700,7 +5924,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T10:11:37.579725+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fa260185a8520f195cac",
@@ -8254,7 +8478,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-28T02:46:54.718520+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c20bcc74e1f0c468e2a5",
@@ -9957,7 +10181,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-21T03:59:16.224433+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ff27a72d528c397fb6b5",
@@ -9989,7 +10213,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-21T03:59:16.224389+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cd67b945282947fdf437",
@@ -10886,7 +11110,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-18T03:42:19.077040+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5c05922cc6f23d2b2287",
@@ -10934,7 +11158,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-17T13:56:46.880404+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2b6c585536785e647738",
@@ -11031,7 +11255,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-11-17T04:50:39.396215+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "71e1ab1408192193d53e",
@@ -11047,7 +11271,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-11-17T04:50:39.396152+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "783b9ffc8d6aef053fe8",
@@ -13373,7 +13597,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-10T02:57:09.885322+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "03f26061a35bf714c7c3",
@@ -15395,7 +15619,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-03T03:39:36.303762+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ccb39342ecf2acdfc82c",
@@ -36609,7 +36833,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.520207+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "63f30c3da1f95a081756",
@@ -40400,7 +40624,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-09-14T14:26:16.490935+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "098b68ecf5d8ac54d7f0",
