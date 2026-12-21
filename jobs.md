@@ -4,7 +4,7 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 998
+**Active matching jobs:** 997
 
 **New in the last 24 hours:** 0
 
@@ -37,8 +37,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🔥 Toronto / GTA |  | Royal Bank of Canada | Data Scientist Intern | Data Science | Toronto, ON, Canada | simplify | 2026-12-15 03:28 AM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133-2) |
 | 🔥 Toronto / GTA |  | Royal Bank of Canada | Data Analyst Co-op Intern | Analytics | Toronto, ON, Canada | simplify | 2026-12-15 03:28 AM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1) |
 | 🔥 Toronto / GTA |  | Royal Bank of Canada | Machine Learning Software Engineer Co-op | Machine Learning / AI | Toronto, ON, Canada, Vancouver, BC, Canada | simplify | 2026-12-14 05:57 AM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2) |
+| 🔥 Toronto / GTA |  | Royal Bank of Canada | Wealth Management Data Analyst Intern | Analytics | Toronto, ON, Canada, Vancouver, BC, Canada | simplify | 2026-12-14 05:57 AM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-2) |
 | 🔥 Toronto / GTA |  | Royal Bank of Canada | Machine Learning Software Engineer Co-op - Machine Learning Software Engineer | Machine Learning / AI | Toronto, ON, Canada, Vancouver, BC, Canada | simplify | 2026-12-14 05:57 AM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1) |
-| 🔥 Toronto / GTA |  | Royal Bank of Canada | Wealth Management Data Analyst Intern | Analytics | Toronto, ON, Canada, Vancouver, BC, Canada | simplify | 2026-12-11 05:25 AM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-2) |
 | 🔥 Toronto / GTA |  | Mackenzie Investments | Data Engineer Intern - Pod Data Enablement | Data Engineering | Toronto, ON, Canada | simplify | 2026-12-11 05:25 AM EST | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false) |
 | 🔥 Toronto / GTA |  | Mackenzie Investments | Data Science Intern | Data Science | Toronto, ON, Canada | simplify | 2026-12-11 05:25 AM EST | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false) |
 | 🔥 Toronto / GTA |  | Capital One | Data Analytics Engineering Intern - Summer 2027 | Data Engineering, Analytics | Toronto, ON, Canada | simplify | 2026-12-10 03:17 PM EST | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) |
@@ -54,7 +54,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🔥 Toronto / GTA |  | Stripe | Machine Learning Engineer Intern | Machine Learning / AI | Toronto, ON, Canada | simplify | 2026-10-30 08:40 PM EDT | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | 🔥 Toronto / GTA |  | Workday | Machine Learning Engineer Intern | Machine Learning / AI | Toronto, ON, Canada, Vancouver, BC, Canada | simplify | 2026-10-09 10:43 PM EDT | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806) |
 | 🔥 Toronto / GTA |  | Capital One | Data Scientist Intern | Data Science | Toronto, ON, Canada | simplify | 2026-10-05 09:33 PM EDT | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) |
-| 🔥 Toronto / GTA |  | The Home Depot | AI Machine Learning Developer Intern | Machine Learning / AI | Toronto, ON, Canada | simplify | 2026-10-01 07:43 PM EDT | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010) |
 | 🔥 Toronto / GTA |  | Stripe | Data Scientist Intern | Data Science | Toronto, ON, Canada | simplify | 2026-10-01 07:43 PM EDT | [Apply](https://stripe.com/jobs/search?gh_jid=8194285) |
 | 🔥 Toronto / GTA |  | Stripe | Data Analyst Intern | Analytics | Toronto, ON, Canada | simplify | 2026-10-01 07:43 PM EDT | [Apply](https://stripe.com/jobs/search?gh_jid=8194287) |
 | 🔥 Toronto / GTA |  | Amazon | Machine Learning Systems Software Development Engineer Intern - Annapurna Labs | Machine Learning / AI | Toronto, ON, Canada | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027) |
