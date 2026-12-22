@@ -1,5 +1,166 @@
 [
   {
+    "id": "f6bce872744d5b490820",
+    "company": "Seagate Technology",
+    "source": "simplify",
+    "title": "Generative AI & Machine Learning Engineer Intern",
+    "location": "United States",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors",
+    "published_at": 1797905616,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653856+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b488a4b886addc9a7f9c",
+    "company": "Seagate Technology",
+    "source": "simplify",
+    "title": "AFM Software and Data Analytics Development Intern",
+    "location": "United States",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
+    "published_at": 1797905652,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653803+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2fdaef8da53fda1c0c27",
+    "company": "Seagate Technology",
+    "source": "simplify",
+    "title": "Machine Learning Intern",
+    "location": "Londonderry, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://seagatecareers.com/job/DerryLondonderry-AI-Machine-Learning-Intern/1456355900/?ats=successfactors",
+    "published_at": 1797905641,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653793+00:00",
+    "status": "open"
+  },
+  {
+    "id": "3f4b06e76500b56489d4",
+    "company": "Rolls-Royce Motorcars",
+    "source": "simplify",
+    "title": "Quality & Data Analytics Co-op",
+    "location": "Spartanburg, SC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors",
+    "published_at": 1797905691,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653774+00:00",
+    "status": "open"
+  },
+  {
+    "id": "75def7e016a7db62fbf5",
+    "company": "Yunex Traffic",
+    "source": "simplify",
+    "title": "Data Analytics Engineer Apprentice",
+    "location": "Dorset, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Data-Analytics-Engineer-BH23-6BU/1376915157/?ats=successfactors",
+    "published_at": 1797897448,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653723+00:00",
+    "status": "open"
+  },
+  {
+    "id": "88454c20caf276db571f",
+    "company": "Samsung",
+    "source": "simplify",
+    "title": "Sales Data Analyst Intern",
+    "location": "Plano, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815",
+    "published_at": 1797811200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653701+00:00",
+    "status": "open"
+  },
+  {
+    "id": "31ed6051bf24aa2730dc",
+    "company": "United Imaging Healthcare",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "Bellevue, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450",
+    "published_at": 1797130163,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653663+00:00",
+    "status": "open"
+  },
+  {
+    "id": "142257dd0b4bf492ae4f",
+    "company": "AMETEK",
+    "source": "simplify",
+    "title": "Artificial Intelligence Co-op",
+    "location": "Rochester, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors",
+    "published_at": 1797895740,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653650+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f20aede96f275e545fb6",
+    "company": "Ryder System",
+    "source": "simplify",
+    "title": "AI Intern",
+    "location": "Florida",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323",
+    "published_at": 1797811200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653612+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a9323481168a0f03b547",
+    "company": "Echo Neurotechnologies",
+    "source": "simplify",
+    "title": "Machine Learning Intern",
+    "location": "SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/echo/jobs/4552580009",
+    "published_at": 1797893733,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-22T04:36:18.653563+00:00",
+    "status": "open"
+  },
+  {
     "id": "066c0a41cb26b28a9dd4",
     "company": "Royal Bank of Canada",
     "source": "simplify",
@@ -3452,7 +3613,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-12T03:37:26.859882+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c316209d36e549c3892a",
@@ -3468,7 +3629,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-12T03:37:26.859872+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9bd272c610e9a525ac1b",
@@ -3933,7 +4094,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-11T10:25:05.708104+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cf93bac5b18aaa99bb6d",
@@ -13661,7 +13822,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-10T02:57:09.885142+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "de6229ae56fe1f1eed99",
@@ -23802,7 +23963,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-10T02:43:23.212584+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "76e640e06dd37a2c404a",
