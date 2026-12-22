@@ -4,9 +4,9 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 993
+**Active matching jobs:** 990
 
-**New in the last 24 hours:** 28
+**New in the last 24 hours:** 29
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -248,6 +248,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Undergraduate Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664780) |
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664221) |
 | 🇺🇸 USA |  | Expedia Group | Machine Learning Science Intern | Machine Learning / AI | Austin, TX, San Jose, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585) |
+| 🌎 Other | 🔥 NEW | Element Biosciences | AI Intern | Machine Learning / AI | San Diego, CA | simplify | 2026-12-22 07:04 AM EST | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) |
 | 🌎 Other | 🔥 NEW | Seagate Technology | Machine Learning Intern | Machine Learning / AI | Londonderry, UK | simplify | 2026-12-21 11:36 PM EST | [Apply](https://seagatecareers.com/job/DerryLondonderry-AI-Machine-Learning-Intern/1456355900/?ats=successfactors) |
 | 🌎 Other | 🔥 NEW | Rolls-Royce Motorcars | Quality & Data Analytics Co-op | Analytics | Spartanburg, SC | simplify | 2026-12-21 11:36 PM EST | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors) |
 | 🌎 Other | 🔥 NEW | Yunex Traffic | Data Analytics Engineer Apprentice | Data Engineering, Analytics | Dorset, UK | simplify | 2026-12-21 11:36 PM EST | [Apply](https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Data-Analytics-Engineer-BH23-6BU/1376915157/?ats=successfactors) |
@@ -297,7 +298,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Planet Labs | Edge AI Intern | Machine Learning / AI | SF | simplify | 2026-12-17 09:41 PM EST | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) |
 | 🌎 Other |  | VELCO | GIS Intern | GIS / Geospatial | Rutland, VT | simplify | 2026-12-17 06:31 PM EST | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
 | 🌎 Other |  | Kontoor Brands | Data Science Intern - Demand Planning | Data Science | Greensboro, NC | simplify | 2026-12-17 06:31 PM EST | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
-| 🌎 Other |  | RTX | Networking and Machine Learning Research Intern | Machine Learning / AI | Cambridge, MA | simplify | 2026-12-17 03:00 PM EST | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) |
 | 🌎 Other |  | Global Partners | Data Engineer Intern | Data Engineering | Newton, MA | simplify | 2026-12-17 03:00 PM EST | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
 | 🌎 Other |  | Humana | Supply Chain & Business Intelligence Intern | Analytics | Ohio | simplify | 2026-12-17 03:00 PM EST | [Apply](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) |
 | 🌎 Other |  | Paccar | Data Analyst Intern | Analytics | McKinney, TX | simplify | 2026-12-17 03:00 PM EST | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
@@ -370,7 +370,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Indianapolis Colts | Business Analytics Intern | Analytics | Indianapolis, IN | simplify | 2026-12-15 03:28 AM EST | [Apply](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) |
 | 🌎 Other |  | Interactive Brokers | Marketing Data Analytics and Automation Intern | Analytics | Greenwich, CT | simplify | 2026-12-15 03:28 AM EST | [Apply](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025) |
 | 🌎 Other |  | T-Mobile | AI Engineering Intern - IntentCX AI Agents Team | Machine Learning / AI | Bellevue, WA | simplify | 2026-12-15 03:28 AM EST | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
-| 🌎 Other |  | T-Mobile | AI Engineer Intern | Machine Learning / AI | Bellevue, WA | simplify | 2026-12-15 03:28 AM EST | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |
 | 🌎 Other |  | Global Partners | Data Science Intern | Data Science | Newton, MA | simplify | 2026-12-15 03:28 AM EST | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) |
 | 🌎 Other |  | Point72 | Macro Data Analyst Intern | Analytics | London, UK | simplify | 2026-12-15 03:28 AM EST | [Apply](https://boards.greenhouse.io/point72/jobs/8985097002) |
 | 🌎 Other |  | Medpace | Data Engineer Intern | Data Engineering | Cincinnati, OH | simplify | 2026-12-15 03:28 AM EST | [Apply](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) |
@@ -517,7 +516,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Nelnet | Data Analytics Intern | Analytics | Lincoln, NE | simplify | 2026-11-27 09:46 PM EST | [Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) |
 | 🌎 Other |  | Barclays | Markets Quantitative Analyst Intern | Analytics | NYC | simplify | 2026-11-27 09:46 PM EST | [Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049) |
 | 🌎 Other |  | Revelyst | IT AI Process Innovation Intern - Business Intelligence | Analytics | Irvine, CA | simplify | 2026-11-27 09:46 PM EST | [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666) |
-| 🌎 Other |  | Regeneron Pharmaceuticals | Workplace Strategy & Planning Analytics Intern | Analytics | Tarrytown, NY | simplify | 2026-11-27 09:46 PM EST | [Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1) |
 | 🌎 Other |  | Regeneron Pharmaceuticals | Environment Intern - Health & Safety Training & Analytics | Analytics | Tarrytown, NY | simplify | 2026-11-27 09:46 PM EST | [Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2) |
 | 🌎 Other |  | Generac | AI Engineer Intern | Machine Learning / AI | Waukesha, WI | simplify | 2026-11-27 09:46 PM EST | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511) |
 | 🌎 Other |  | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern | Data Engineering | Indianapolis, IN | simplify | 2026-11-27 09:46 PM EST | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
@@ -728,7 +726,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Creative Artists Agency | Data Analytics Intern | Analytics | Denver, CO | simplify | 2026-10-19 07:33 PM EDT | [Apply](https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391) |
 | 🌎 Other |  | Marsh & McLennan | Data and Analytics Apprentice | Analytics | Newcastle upon Tyne, UK | simplify | 2026-10-19 07:33 PM EDT | [Apply](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Apprenticeship-2027---Newcastle_R_369738-1) |
 | 🌎 Other |  | Microsoft | Research Intern - Machine Learning | Machine Learning / AI | Cambridge, MA, NYC | simplify | 2026-10-16 08:42 PM EDT | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557042145) |
-| 🌎 Other |  | Hilb Group | Benefits Analytics Intern | Analytics | Hunt Valley, Cockeysville, MD | simplify | 2026-10-16 12:59 PM EDT | [Apply](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Benefits-Analytics-Intern_JR100866) |
 | 🌎 Other |  | Duolingo | Data Scientist Intern | Data Science | Pittsburgh, PA, NYC | simplify | 2026-10-15 07:52 PM EDT | [Apply](https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002) |
 | 🌎 Other |  | Rivian | Software Engineer Intern Co-op - Machine Learning Research - Perception | Machine Learning / AI | Palo Alto, CA | simplify | 2026-10-15 07:52 PM EDT | [Apply](https://careers.rivian.com/jobs/33801?icims=1) |
 | 🌎 Other |  | Expedia Group | Applied Science Intern | Machine Learning / AI | London, UK | simplify | 2026-10-15 02:24 PM EDT | [Apply](https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---Masters---2027---London_R-110540) |
