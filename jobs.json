@@ -1,5 +1,21 @@
 [
   {
+    "id": "24301aa6d3a4970095e7",
+    "company": "Wawa",
+    "source": "simplify",
+    "title": "Business Insights and Analytics Intern",
+    "location": "Media, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357",
+    "published_at": 1795826809,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-22T19:14:01.926113+00:00",
+    "status": "open"
+  },
+  {
     "id": "0cd53bb623eec13ea4c4",
     "company": "Element Biosciences",
     "source": "simplify",
@@ -158,7 +174,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-22T04:36:18.653612+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a9323481168a0f03b547",
@@ -800,7 +816,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-18T19:58:57.611107+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bb21f940411e35ee819e",
@@ -2940,7 +2956,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-15T08:28:50.406106+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4ee6e54538cc69803631",
@@ -3196,7 +3212,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-15T08:28:50.405441+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bf5aa9201cb215263e18",
@@ -5908,7 +5924,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-04T19:08:26.811757+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "830e3e21456a023d76c7",
@@ -8815,7 +8831,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-28T02:46:54.718330+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1d25bfec0de98fbfc0db",
@@ -14335,7 +14351,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-07T01:07:30.714233+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "30387e1165ff31afeb39",
@@ -19486,7 +19502,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-23T15:12:07.368368+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5bb5dacafaf224a9269f",
@@ -26818,7 +26834,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-02T23:46:44.025381+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1712ffe1a7863ec6f79a",
