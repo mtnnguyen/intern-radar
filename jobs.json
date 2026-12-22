@@ -1,5 +1,165 @@
 [
   {
+    "id": "c068735ef217a9e0523b",
+    "company": "Faith Technologies",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "Menasha, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
+    "published_at": 1797897600,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366356+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9ab6191dbbc10d7d9b93",
+    "company": "Faith Technologies",
+    "source": "simplify",
+    "title": "Data Engineering Intern",
+    "location": "Menasha, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
+    "published_at": 1797897600,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366347+00:00",
+    "status": "open"
+  },
+  {
+    "id": "821f2af7c7247b22b5db",
+    "company": "Vallourec",
+    "source": "simplify",
+    "title": "Supply Chain Planning & Business Intelligence Intern",
+    "location": "Houston, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42",
+    "published_at": 1797968330,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366238+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0bbfcb25ec8d2a3cd53d",
+    "company": "Sun Life",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
+    "published_at": 1797897600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366227+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4e4bf2504db20ccdc6fb",
+    "company": "Waymo",
+    "source": "simplify",
+    "title": "Machine Learning Intern",
+    "location": "Mountain View, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+    "published_at": 1797967598,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366213+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e447b3aa224cf285a8cc",
+    "company": "Rio Tinto",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Superior, AZ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032",
+    "published_at": 1797897600,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366205+00:00",
+    "status": "open"
+  },
+  {
+    "id": "36bf26e1db70a7765f89",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Data Analyst Co-op - AI Analytics, Automation",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931",
+    "published_at": 1797897600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366186+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0df42b3afe41289c11c5",
+    "company": "Phoenix Contact",
+    "source": "simplify",
+    "title": "Business Intelligence Intern",
+    "location": "Harrisburg, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003",
+    "published_at": 1797958559,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366155+00:00",
+    "status": "open"
+  },
+  {
+    "id": "89ce27620f40a0f52226",
+    "company": "Techo-Bloc",
+    "source": "simplify",
+    "title": "Data Engineering Intern",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168557576",
+    "published_at": 1797953430,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366113+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ee6b4ec43f72de67560b",
+    "company": "Techo-Bloc",
+    "source": "simplify",
+    "title": "Data Engineering Intern",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168556881",
+    "published_at": 1797953511,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-22T23:52:43.366080+00:00",
+    "status": "open"
+  },
+  {
     "id": "24301aa6d3a4970095e7",
     "company": "Wawa",
     "source": "simplify",
@@ -768,7 +928,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-18T19:58:57.611170+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "d810cd57f6a6fcb9711e",
@@ -5572,7 +5732,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-07T15:53:29.821021+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d93c726af497885f51dc",
@@ -7997,7 +8157,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-28T02:46:54.719384+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fad4cd1f43845c5e65fb",
@@ -10614,7 +10774,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-11-20T17:16:10.381396+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "72df0b359076779869f3",
@@ -18779,7 +18939,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-26T16:50:50.496509+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "0dbfafbcf676942bce99",
@@ -23786,7 +23946,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-10-13T00:33:50.784831+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "90d254c5a34ca81d6c8d",
@@ -27896,7 +28056,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-01T01:33:07.409195+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b7588e01ea5a2a063842",
@@ -39516,7 +39676,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "781906d3b063b2cd2d81",
