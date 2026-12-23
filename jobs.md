@@ -4,12 +4,13 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 987
+**Active matching jobs:** 992
 
-**New in the last 24 hours:** 20
+**New in the last 24 hours:** 24
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
+| 🔥 Toronto / GTA | 🔥 NEW | Chubb | Summer Intern - Analytics | Analytics | Markham, ON, Canada | simplify | 2026-12-22 11:29 PM EST | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) |
 | 🔥 Toronto / GTA | 🔥 NEW | Sun Life | Data Analyst Intern | Analytics | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | simplify | 2026-12-22 06:52 PM EST | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) |
 | 🔥 Toronto / GTA | 🔥 NEW | Royal Bank of Canada | Data Analyst Co-op - AI Analytics, Automation | Analytics | Toronto, ON, Canada | simplify | 2026-12-22 06:52 PM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) |
 | 🔥 Toronto / GTA |  | Royal Bank of Canada | GenAI Engineer Co-op | Machine Learning / AI | Toronto, ON, Canada | simplify | 2026-12-21 06:50 PM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) |
@@ -65,7 +66,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇨🇦 Ontario |  | Bruce Power | Data Analytics Development Student Intern | Analytics | Ontario, Canada | simplify | 2026-12-01 06:44 PM EST | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) |
 | 🇨🇦 Ontario |  | John Deere | Data Analytics Student Intern - Data and Analytics | Analytics | Des Moines, IA, Waterloo, IA, Moline, IL | simplify | 2026-11-20 10:59 PM EST | [Apply](https://johndeere.eightfold.ai/careers/job/137484575742) |
 | 🇨🇦 Ontario |  | Honeywell Aerospace | Artificial Intelligence Engineer Intern | Machine Learning / AI | Kanata, Ottawa, ON, Canada | simplify | 2026-11-20 03:36 AM EST | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) |
-| 🇨🇦 Canada | 🔥 NEW | Techo-Bloc | Data Engineering Intern | Data Engineering | Saint-Hubert, Longueuil, QC, Canada | simplify | 2026-12-22 06:52 PM EST | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168556881) |
+| 🇨🇦 Canada | 🔥 NEW | Rio Tinto | Data Engineer Intern | Data Engineering | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | simplify | 2026-12-22 11:29 PM EST | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) |
+| 🇨🇦 Canada | 🔥 NEW | Techo-Bloc | Data Engineering Intern | Data Engineering | Saint-Hubert, Longueuil, QC, Canada | simplify | 2026-12-22 06:52 PM EST | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168557576) |
 | 🇨🇦 Canada |  | Royal Bank of Canada | Reference Data Analyst Intern - CDO | Analytics | Bedford, NS, Canada | simplify | 2026-12-15 03:28 AM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994-1) |
 | 🇨🇦 Canada |  | Royal Bank of Canada | Reference Data Analyst Intern | Analytics | Bedford, NS, Canada | simplify | 2026-12-15 03:28 AM EST | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994) |
 | 🇨🇦 Canada |  | Orennia | Analytics Intern | Analytics | Calgary, AB, Canada | simplify | 2026-12-15 03:28 AM EST | [Apply](https://boards.greenhouse.io/orennia/jobs/5510007008) |
@@ -248,6 +250,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Undergraduate Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664780) |
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664221) |
 | 🇺🇸 USA |  | Expedia Group | Machine Learning Science Intern | Machine Learning / AI | Austin, TX, San Jose, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585) |
+| 🌎 Other | 🔥 NEW | Sierra Nevada Corporation | AI Intern | Machine Learning / AI | Lone Tree, CO | simplify | 2026-12-22 11:29 PM EST | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) |
+| 🌎 Other | 🔥 NEW | Synopsys | AI Intern | Machine Learning / AI | Sunnyvale, CA | simplify | 2026-12-22 11:29 PM EST | [Apply](https://synopsys.avature.net/careers/JobDetail/20168) |
 | 🌎 Other | 🔥 NEW | Faith Technologies | AI Engineer Intern | Machine Learning / AI | Menasha, WI | simplify | 2026-12-22 06:52 PM EST | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) |
 | 🌎 Other | 🔥 NEW | Faith Technologies | Data Engineering Intern | Data Engineering | Menasha, WI | simplify | 2026-12-22 06:52 PM EST | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) |
 | 🌎 Other | 🔥 NEW | Vallourec | Supply Chain Planning & Business Intelligence Intern | Analytics | Houston, TX | simplify | 2026-12-22 06:52 PM EST | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
@@ -833,6 +837,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Graco | Marketing Analytics Intern | Analytics | Dayton, MN | simplify | 2026-09-15 08:26 PM EDT | [Apply](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Marketing-Analytics-Intern_R0023534) |
 | 🌎 Other |  | APEX Analytix | Data Engineering Intern - Summer 2027 | Data Engineering | Greensboro, NC | simplify | 2026-09-15 08:26 PM EDT | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/52353bce-cb36-423f-ae0a-f2057ef3b5d9) |
 | 🌎 Other |  | APEX Analytix | Data Science Intern | Data Science | Greensboro, NC | simplify | 2026-09-15 08:26 PM EDT | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/0cfde729-9d23-4186-91a7-464a4b87af53) |
+| 🌎 Other |  | Baxter International | Associate Data Scientist Co-op | Data Science | Skaneateles, NY | simplify | 2026-09-15 08:26 PM EDT | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1) |
 | 🌎 Other |  | Ekimetrics | Data Science & Marketing Effectiveness Intern | Data Science | London, UK | simplify | 2026-09-15 03:09 PM EDT | [Apply](https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548/apply) |
 | 🌎 Other |  | Brevan Howard | Quantitative Analyst Intern | Analytics | London, UK | simplify | 2026-09-15 03:09 PM EDT | [Apply](https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/London/AI---Quantitative-Analyst--London_JR101605) |
 | 🌎 Other |  | QTS | Tableau Analytics and Business Intelligence Intern | Analytics | Overland Park, KS | simplify | 2026-09-15 03:09 PM EDT | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/Overland-Park-KS/Summer-2027-Internship--Tableau-Analytics-and-Business-Intelligence_R2026-2090) |
