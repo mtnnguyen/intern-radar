@@ -1,5 +1,149 @@
 [
   {
+    "id": "1eb2bb260c564e355927",
+    "company": "Moss & Associates",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Fort Lauderdale, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305",
+    "published_at": 1797984000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-23T23:13:45.876947+00:00",
+    "status": "open"
+  },
+  {
+    "id": "19b60c623351d09f00b3",
+    "company": "LEGO",
+    "source": "simplify",
+    "title": "Analytics Intern",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/London/Analytics-Intern_0000040842",
+    "published_at": 1797984000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-23T23:13:45.876936+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0126207612d9cc78e57b",
+    "company": "NetApp",
+    "source": "simplify",
+    "title": "AI Intern",
+    "location": "San Jose, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors",
+    "published_at": 1798054354,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-23T23:13:45.876927+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e41ecea117f6abb591c3",
+    "company": "Port Authority NY NJ",
+    "source": "simplify",
+    "title": "Roadside Tolling and Data Analytics Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
+    "published_at": 1798054765,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-23T23:13:45.876910+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6821266b9d69e1798bc9",
+    "company": "Motorola Solutions",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Schaumburg, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
+    "published_at": 1797984000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-23T23:13:45.876849+00:00",
+    "status": "open"
+  },
+  {
+    "id": "831d98e242ef04ba55c5",
+    "company": "CTP",
+    "source": "simplify",
+    "title": "Analytics Intern",
+    "location": "United States",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern",
+    "published_at": 1798053111,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-23T23:13:45.876838+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1009355dfddb9e3f3468",
+    "company": "Neurocrine Biosciences",
+    "source": "simplify",
+    "title": "Clinical Solutions Data Engineering Intern",
+    "location": "San Diego, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
+    "published_at": 1797984000,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-23T23:13:45.876798+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b487f315f144685f4edf",
+    "company": "Neurocrine Biosciences",
+    "source": "simplify",
+    "title": "R&D IT Analyst & Applied AI Intern",
+    "location": "San Diego, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
+    "published_at": 1797984000,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-23T23:13:45.876781+00:00",
+    "status": "open"
+  },
+  {
+    "id": "59e8e6988f9d32da643c",
+    "company": "Neurocrine Biosciences",
+    "source": "simplify",
+    "title": "Omnichannel Analytics Intern",
+    "location": "San Diego, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582",
+    "published_at": 1797984000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-23T23:13:45.876734+00:00",
+    "status": "open"
+  },
+  {
     "id": "c6ad2d25bde236c3aa3c",
     "company": "Techo-Bloc",
     "source": "simplify",
@@ -61,7 +205,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-23T18:15:29.632155+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a3f487e21d8d9f5c27e9",
@@ -1024,7 +1168,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-18T19:58:57.611206+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "377ec60be57337d46dca",
@@ -1249,7 +1393,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-12-18T15:28:01.102039+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "71e4b8d8ee4fbe0ca843",
@@ -1896,7 +2040,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-17T02:47:54.168923+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "439b13fdeb147015e909",
@@ -2940,7 +3084,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-15T08:28:50.406519+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4f29ea4d6854445e154d",
@@ -2972,7 +3116,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-15T08:28:50.406497+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8dfcd2f09afae315c909",
@@ -7129,7 +7273,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-02T18:34:00.096330+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3179e02614c1ce29d146",
@@ -20672,7 +20816,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-10-22T14:42:58.712749+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f7775633d1fb8d3fcc26",
@@ -24475,7 +24619,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-09T23:34:31.968771+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8556005ffbfdf6891522",
@@ -25998,7 +26142,7 @@
       "Statistics"
     ],
     "first_seen": "2026-10-06T15:05:30.406771+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bf16efa28e97e2e91ab7",
@@ -32965,7 +33109,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-16T00:26:30.972651+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f13fab76c5b150b769f4",
@@ -46305,7 +46449,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d353d62dabcb19bef5c9",
