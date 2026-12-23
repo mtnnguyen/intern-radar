@@ -1,5 +1,69 @@
 [
   {
+    "id": "c6ad2d25bde236c3aa3c",
+    "company": "Techo-Bloc",
+    "source": "simplify",
+    "title": "Data Engineering Intern",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168741929",
+    "published_at": 1798031518,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-23T18:15:29.632261+00:00",
+    "status": "open"
+  },
+  {
+    "id": "613141b4c5c8293265d0",
+    "company": "QuEra Computing",
+    "source": "simplify",
+    "title": "Applied AI Engineer Intern",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+    "published_at": 1798031824,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-23T18:15:29.632238+00:00",
+    "status": "open"
+  },
+  {
+    "id": "04098e1444f70cf48fda",
+    "company": "Honda",
+    "source": "simplify",
+    "title": "Information Technology/Data Analytics Co-op Intern",
+    "location": "Alpharetta, GA, Marysville, OH, Alabama",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.honda.com/us/en/job/13758",
+    "published_at": 1798038014,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-23T18:15:29.632199+00:00",
+    "status": "open"
+  },
+  {
+    "id": "fdd9179bfb49fee66788",
+    "company": "United Educators",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Bethesda, MD",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
+    "published_at": 1798033489,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-23T18:15:29.632155+00:00",
+    "status": "open"
+  },
+  {
     "id": "a3f487e21d8d9f5c27e9",
     "company": "Sierra Nevada Corporation",
     "source": "simplify",
@@ -205,7 +269,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-22T23:52:43.366113+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ee6b4ec43f72de67560b",
@@ -2232,7 +2296,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-16T22:36:19.605534+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e7bfeb982b7a65911da4",
@@ -5360,7 +5424,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-08T16:00:27.927633+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bacf4c6bda411c6636e6",
@@ -6985,7 +7049,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-02T18:34:00.096472+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "76e796a0c1ac55161b4e",
