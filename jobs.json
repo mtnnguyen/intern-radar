@@ -1,5 +1,149 @@
 [
   {
+    "id": "83bb394bd7f918766632",
+    "company": "OceanX",
+    "source": "simplify",
+    "title": "Data & AI Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
+    "published_at": 1798061334,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-24T03:24:45.284773+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4e1e3bb68686b8888a96",
+    "company": "Cincinnati Financial",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Fairfield, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
+    "published_at": 1798069475,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-24T03:24:45.284734+00:00",
+    "status": "open"
+  },
+  {
+    "id": "15356b1db4b9f369208e",
+    "company": "Vallourec",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Houston, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b",
+    "published_at": 1798069950,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T03:24:45.284692+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6f1a1e088a6f89b7934b",
+    "company": "Vallourec",
+    "source": "simplify",
+    "title": "Business Development Data & Analytics Intern",
+    "location": "Houston, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=5cea6a83-65fd-415d-b9da-adfb5867aaca",
+    "published_at": 1798069950,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T03:24:45.284682+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2bd119104a120f3a9d2d",
+    "company": "Mistral AI",
+    "source": "simplify",
+    "title": "Applied Scientist Intern",
+    "location": "London, UK, Île-de-France, France",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c/application?embed=true",
+    "published_at": 1797984000,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-24T03:24:45.284670+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7e0f1575ff17045e223b",
+    "company": "KIPP DC",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Washington, DC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
+    "published_at": 1798067158,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T03:24:45.284660+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f1d2a4e852adefc1ed79",
+    "company": "Adobe",
+    "source": "simplify",
+    "title": "GTM AI Engineer Intern",
+    "location": "San Jose, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+    "published_at": 1797984000,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-24T03:24:45.284650+00:00",
+    "status": "open"
+  },
+  {
+    "id": "85b7bc27c9701bd4ee6a",
+    "company": "Weave",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Lehi, UT",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true",
+    "published_at": 1797984000,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-24T03:24:45.284628+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b217bbc1d3e31951ff08",
+    "company": "Evolve Technology",
+    "source": "simplify",
+    "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+    "location": "Waltham, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
+    "published_at": 1798067843,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-24T03:24:45.284595+00:00",
+    "status": "open"
+  },
+  {
     "id": "1eb2bb260c564e355927",
     "company": "Moss & Associates",
     "source": "simplify",
@@ -7209,7 +7353,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-02T18:34:00.096430+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d656f70b22348a3bdd5d",
@@ -37392,7 +37536,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.520207+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "471e6df0bbba2762f59f",
