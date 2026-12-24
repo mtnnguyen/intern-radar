@@ -1,5 +1,85 @@
 [
   {
+    "id": "67cf07200e06d9e7a7e1",
+    "company": "Kaiser Permanente",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Tustin, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
+    "published_at": 1798142242,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T22:08:45.327234+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ce3433450ef479105f2a",
+    "company": "Lithium Americas",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Reno, NV",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG/job/Reno-Business-Office/Data-Analyst-Intern_JR100113",
+    "published_at": 1791763200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T22:08:45.327224+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e7ec0fcf772f89e17112",
+    "company": "Sunoco",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Dallas, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics---UNB_JR_2610003377-1",
+    "published_at": 1797552000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T22:08:45.327216+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d1ddbd298c76494ba355",
+    "company": "Sunoco",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Dallas, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1",
+    "published_at": 1797552000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T22:08:45.327202+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4f732c9e3356531cccf1",
+    "company": "Sunoco",
+    "source": "simplify",
+    "title": "IT Product Intern - Data and Analytics",
+    "location": "Calgary, AB, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1",
+    "published_at": 1797811200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T22:08:45.327164+00:00",
+    "status": "open"
+  },
+  {
     "id": "ddc144704eea0ed6230c",
     "company": "S&P Global",
     "source": "simplify",
@@ -39451,7 +39531,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.506605+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "03694bc83e0cfbd93a90",
