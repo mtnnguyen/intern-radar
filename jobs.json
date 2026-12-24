@@ -1,5 +1,149 @@
 [
   {
+    "id": "ddc144704eea0ed6230c",
+    "company": "S&P Global",
+    "source": "simplify",
+    "title": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
+    "published_at": 1798070400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T17:28:13.812414+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f22227559150923b8c64",
+    "company": "Evolve Technology",
+    "source": "simplify",
+    "title": "Applied Scientist Intern - CV & Sensor Fusion",
+    "location": "Waltham, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+    "published_at": 1798126276,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-24T17:28:13.812398+00:00",
+    "status": "open"
+  },
+  {
+    "id": "00554d25a40431059345",
+    "company": "Summit Credit Union",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Cottage Grove, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
+    "published_at": 1798125681,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T17:28:13.812360+00:00",
+    "status": "open"
+  },
+  {
+    "id": "96ebc6b095e536b36095",
+    "company": "Guardant Health",
+    "source": "simplify",
+    "title": "Machine Learning Intern",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1",
+    "published_at": 1798070400,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-24T17:28:13.812340+00:00",
+    "status": "open"
+  },
+  {
+    "id": "737a42f6ece70dae01cc",
+    "company": "Guardant Health",
+    "source": "simplify",
+    "title": "AI/Data Science Intern",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+    "published_at": 1798070400,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-24T17:28:13.812329+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0df90653982f257083aa",
+    "company": "Guardant Health",
+    "source": "simplify",
+    "title": "Software AI Intern",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
+    "published_at": 1798070400,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-24T17:28:13.812317+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ec05eec24df0ab38a448",
+    "company": "Guardant Health",
+    "source": "simplify",
+    "title": "Machine Learning Intern",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
+    "published_at": 1798070400,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-24T17:28:13.812306+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f101e9f06de38bbf9c6d",
+    "company": "Guardant Health",
+    "source": "simplify",
+    "title": "Software AI Intern",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+    "published_at": 1798070400,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-24T17:28:13.812276+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c47b64edc808c495270e",
+    "company": "Guardant Health",
+    "source": "simplify",
+    "title": "Performance Analytics Intern",
+    "location": "Palo Alto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+    "published_at": 1798070400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-24T17:28:13.812240+00:00",
+    "status": "open"
+  },
+  {
     "id": "83bb394bd7f918766632",
     "company": "OceanX",
     "source": "simplify",
@@ -317,7 +461,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-23T18:15:29.632238+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "04098e1444f70cf48fda",
@@ -1586,7 +1730,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-12-18T02:41:01.531873+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "79ec0d589da38215fb7c",
@@ -4686,7 +4830,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-11T10:25:05.708146+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a7010b74f098be4d725b",
