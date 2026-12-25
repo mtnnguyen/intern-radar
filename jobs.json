@@ -1,5 +1,37 @@
 [
   {
+    "id": "cfd91330ce67eadf9aa4",
+    "company": "Grande Cheese Company",
+    "source": "simplify",
+    "title": "Sales Analytics Intern",
+    "location": "Fond du Lac, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf",
+    "published_at": 1798167748,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T09:27:39.112587+00:00",
+    "status": "open"
+  },
+  {
+    "id": "3bbb48660564b25caba9",
+    "company": "American Trim",
+    "source": "simplify",
+    "title": "Artificial Intelligence Co-op",
+    "location": "Sidney, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
+    "published_at": 1798164248,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T09:27:39.112543+00:00",
+    "status": "open"
+  },
+  {
     "id": "7553139b0bdb0e1aa08c",
     "company": "Vibrantz Technologies",
     "source": "simplify",
@@ -46110,7 +46142,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.456578+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b84c471d6c2a274b5cab",
