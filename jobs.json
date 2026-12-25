@@ -1,5 +1,53 @@
 [
   {
+    "id": "7553139b0bdb0e1aa08c",
+    "company": "Vibrantz Technologies",
+    "source": "simplify",
+    "title": "Business Intelligence Intern",
+    "location": "Houston, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Intern---Business-Intelligence_REQ269127",
+    "published_at": 1795046400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T02:33:24.045962+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2d10a3efe4415b50a368",
+    "company": "Tepa",
+    "source": "simplify",
+    "title": "Environmental GIS Intern",
+    "location": "Denver, CO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277",
+    "published_at": 1793750400,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-25T02:33:24.045904+00:00",
+    "status": "open"
+  },
+  {
+    "id": "fabb0d5175b5792982fd",
+    "company": "Tepa",
+    "source": "simplify",
+    "title": "Environmental Data Analyst Intern",
+    "location": "Denver, CO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274",
+    "published_at": 1793664000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T02:33:24.045864+00:00",
+    "status": "open"
+  },
+  {
     "id": "67cf07200e06d9e7a7e1",
     "company": "Kaiser Permanente",
     "source": "simplify",
@@ -39368,7 +39416,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.507606+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "b0bbdc1fb0bdd5343165",
@@ -40830,7 +40878,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.495552+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "facaf7a7e4fa3dc2b345",
