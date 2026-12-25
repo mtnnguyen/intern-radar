@@ -1,5 +1,293 @@
 [
   {
+    "id": "50708303589bd98e70e6",
+    "company": "Siemens",
+    "source": "simplify",
+    "title": "Research Intern - Machine Learning for Electronics Design Automation",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530520",
+    "published_at": 1798231005,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T21:40:54.895086+00:00",
+    "status": "open"
+  },
+  {
+    "id": "55ae3cca2da2e716beb9",
+    "company": "Siemens",
+    "source": "simplify",
+    "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
+    "published_at": 1798231009,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T21:40:54.895062+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4a46827f6724c4574442",
+    "company": "MS Transverse Insurance Group",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089",
+    "published_at": 1792108800,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-25T21:40:54.895041+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1cf14affac09b462922d",
+    "company": "Randa Apparel & Accessories",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Farmers Branch, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
+    "published_at": 1798228768,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T21:40:54.895031+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5334b2cb59063b8a0870",
+    "company": "Fossil Group",
+    "source": "simplify",
+    "title": "People Analytics Intern",
+    "location": "Richardson, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.dayforcehcm.com/en-US/fossil/CANDIDATEPORTAL/jobs/7301",
+    "published_at": 1792062000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894995+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7a5d2835cb3f0dda32a9",
+    "company": "ITC Holdings",
+    "source": "simplify",
+    "title": "GIS Intern",
+    "location": "Novi, MI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223",
+    "published_at": 1798227189,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894859+00:00",
+    "status": "open"
+  },
+  {
+    "id": "362465f18bf93b3d8768",
+    "company": "Mapei",
+    "source": "simplify",
+    "title": "Analytics Specialist Intern",
+    "location": "Deerfield Beach, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868",
+    "published_at": 1798228033,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894734+00:00",
+    "status": "open"
+  },
+  {
+    "id": "45ccfe3c78153470460a",
+    "company": "First Solar",
+    "source": "simplify",
+    "title": "Product Strategy & AI Intern",
+    "location": "Perrysburg, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166",
+    "published_at": 1798227971,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894708+00:00",
+    "status": "open"
+  },
+  {
+    "id": "bef762f4c8af758a5e7a",
+    "company": "First Solar",
+    "source": "simplify",
+    "title": "Data Science Intern - Device Characterization",
+    "location": "Perrysburg, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161",
+    "published_at": 1798227966,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894696+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f592845a6d8aac82aa45",
+    "company": "Tenet Healthcare",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Dallas, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291",
+    "published_at": 1798228254,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894670+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a4ba558c7feced925da0",
+    "company": "Northrop Grumman Federal Credit Union",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Gardena, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
+    "published_at": 1798228278,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894659+00:00",
+    "status": "open"
+  },
+  {
+    "id": "93fb9c2795fff6ac5bd2",
+    "company": "Lockheed Martin",
+    "source": "simplify",
+    "title": "Data Engineer Intern - Enterprise Business Services",
+    "location": "Colorado Springs, CO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360115",
+    "published_at": 1798228528,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894589+00:00",
+    "status": "open"
+  },
+  {
+    "id": "34c6ea21bb73681ffdf8",
+    "company": "Lockheed Martin",
+    "source": "simplify",
+    "title": "Data Engineer Intern - Enterprise Business Services",
+    "location": "Colorado",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360352",
+    "published_at": 1798228529,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894449+00:00",
+    "status": "open"
+  },
+  {
+    "id": "28c208f45c0043583bbc",
+    "company": "Lockheed Martin",
+    "source": "simplify",
+    "title": "Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services",
+    "location": "Fort Worth, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477363194",
+    "published_at": 1798228578,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894428+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d8b6f620a4c399b40163",
+    "company": "Vanderbilt Mortgage and Finance",
+    "source": "simplify",
+    "title": "Business Analytics Intern",
+    "location": "Maryville, TN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450",
+    "published_at": 1796342400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894395+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b053d6a4f1ade0f0d499",
+    "company": "Stellantis",
+    "source": "simplify",
+    "title": "Planning Student Program Intern - Data Analytics",
+    "location": "Auburn Hills, MI, Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300",
+    "published_at": 1798226550,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894318+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b1c91abd764d0c4bc4e2",
+    "company": "ConnectPrep",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Washington",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.workable.com/connectprep/j/620BFD5091/apply",
+    "published_at": 1798219808,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894295+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8655a96a404664e1bc0e",
+    "company": "Siemens",
+    "source": "simplify",
+    "title": "Research Intern - Machine Learning for Power Systems",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+    "published_at": 1798216431,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T21:40:54.894262+00:00",
+    "status": "open"
+  },
+  {
     "id": "10632f47bbbce5fb324a",
     "company": "iA",
     "source": "simplify",
