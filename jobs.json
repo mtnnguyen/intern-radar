@@ -1,5 +1,360 @@
 [
   {
+    "id": "10632f47bbbce5fb324a",
+    "company": "iA",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Binghamton, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1",
+    "published_at": 1798212582,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669900+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7f119362c0c7074fe11d",
+    "company": "iA",
+    "source": "simplify",
+    "title": "Software Data Engineer Intern",
+    "location": "Indianapolis, IN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1",
+    "published_at": 1798212582,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669886+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a850077e065f53e60310",
+    "company": "IBM",
+    "source": "simplify",
+    "title": "Data Engineer Intern - AI & Analytics",
+    "location": "Monroe, LA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628",
+    "published_at": 1798213259,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669802+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e7d940d19045db0086e1",
+    "company": "IBM",
+    "source": "simplify",
+    "title": "Quantum Data Analyst Intern",
+    "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431",
+    "published_at": 1798213259,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669750+00:00",
+    "status": "open"
+  },
+  {
+    "id": "cf4418a6d593b02e51f7",
+    "company": "IBM",
+    "source": "simplify",
+    "title": "AI & Automation Data Scientist Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509",
+    "published_at": 1798213278,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669726+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d27e0383803c233f1b5d",
+    "company": "IBM",
+    "source": "simplify",
+    "title": "Data Engineer Intern - AI & Analytics",
+    "location": "Baton Rouge, LA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818",
+    "published_at": 1798213321,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669701+00:00",
+    "status": "open"
+  },
+  {
+    "id": "719ac5cf0038984edb6c",
+    "company": "IBM",
+    "source": "simplify",
+    "title": "Quantum Algorithms and Quantum Machine Learning Intern",
+    "location": "Chicago, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433",
+    "published_at": 1798213342,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669621+00:00",
+    "status": "open"
+  },
+  {
+    "id": "724f54f2a6457910c6f3",
+    "company": "IBM",
+    "source": "simplify",
+    "title": "Microsoft Agentic AI Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+    "published_at": 1798213331,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669589+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f9e4abb3957ef18d434a",
+    "company": "Hendrickson",
+    "source": "simplify",
+    "title": "Machine Learning Co-op - Spring 2027",
+    "location": "Canton, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406",
+    "published_at": 1798213387,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669534+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6fb64afc1819277cc24e",
+    "company": "Hendrickson",
+    "source": "simplify",
+    "title": "Marketing Data Analytics Intern",
+    "location": "Canton, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506",
+    "published_at": 1798213386,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669510+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9b3d6ce738ffe77bee78",
+    "company": "Hendrickson",
+    "source": "simplify",
+    "title": "Machine Learning Co-op",
+    "location": "Canton, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001228579406",
+    "published_at": 1798213387,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669500+00:00",
+    "status": "open"
+  },
+  {
+    "id": "414a53fc55e3c39e637e",
+    "company": "Hendrickson",
+    "source": "simplify",
+    "title": "Artificial Intelligence Engineering Intern Co-op",
+    "location": "Woodridge, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906",
+    "published_at": 1798213386,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669479+00:00",
+    "status": "open"
+  },
+  {
+    "id": "60ccaec6ad45a72ae602",
+    "company": "IBM",
+    "source": "simplify",
+    "title": "Quantum Data Scientist Intern",
+    "location": "Yorktown Heights, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
+    "published_at": 1798213381,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669468+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a6f890fe769ffe2ba73f",
+    "company": "Hendrickson",
+    "source": "simplify",
+    "title": "Machine Learning Co-op",
+    "location": "Canton, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106",
+    "published_at": 1798213389,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669453+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1baf70f01fc76ad77ad3",
+    "company": "IBM",
+    "source": "simplify",
+    "title": "Data Engineer Intern - Data Services",
+    "location": "Baton Rouge, LA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
+    "published_at": 1798213366,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669400+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7410c83d67ed851a43ea",
+    "company": "McLaren",
+    "source": "simplify",
+    "title": "Data Engineering Industrial Placement Intern",
+    "location": "Woking, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://mclaren.avature.net/careers/JobDetail/59976",
+    "published_at": 1798213754,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669346+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9d2188de66b962206611",
+    "company": "Halff",
+    "source": "simplify",
+    "title": "GIS Intern - Infrastructure Management & Data Analytics",
+    "location": "Austin, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088",
+    "published_at": 1798211608,
+    "categories": [
+      "Analytics",
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669267+00:00",
+    "status": "open"
+  },
+  {
+    "id": "641707256e69d8251c3b",
+    "company": "LG Energy Solution Vertech",
+    "source": "simplify",
+    "title": "Data Science Co-op",
+    "location": "Westborough, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1",
+    "published_at": 1798211884,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669224+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0b87fd849eef69cf281b",
+    "company": "Takeda",
+    "source": "simplify",
+    "title": "Process Data Engineer Intern",
+    "location": "Lexington, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752",
+    "published_at": 1797379200,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669194+00:00",
+    "status": "open"
+  },
+  {
+    "id": "214cce4f1cf00e64126f",
+    "company": "Plexus",
+    "source": "simplify",
+    "title": "IT Data Science Intern",
+    "location": "Neenah, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586",
+    "published_at": 1788220800,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669152+00:00",
+    "status": "open"
+  },
+  {
+    "id": "17102c95c2b21383deb0",
+    "company": "Metropolitan Family Services",
+    "source": "simplify",
+    "title": "Business Intelligence Intern - Information Systems Department",
+    "location": "Chicago, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981",
+    "published_at": 1798196223,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669134+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0e031ba14fbd92aa705b",
+    "company": "Township of Springwater",
+    "source": "simplify",
+    "title": "Student – Information Technology/GIS Intern",
+    "location": "Minesing, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
+    "published_at": 1798197469,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-25T16:47:14.669080+00:00",
+    "status": "open"
+  },
+  {
     "id": "cfd91330ce67eadf9aa4",
     "company": "Grande Cheese Company",
     "source": "simplify",
@@ -3628,7 +3983,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-15T08:28:50.406380+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fc9a0e1a879a5fa0c744",
@@ -12891,7 +13246,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-13T10:03:39.475711+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ba4776adb4fca9e1c6f6",
@@ -47393,7 +47748,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e8df8bcbf15a2d194048",
@@ -47441,7 +47796,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6682ce40c174e30ef74b",
@@ -47793,7 +48148,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.443405+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "51b5d295f99568683069",
