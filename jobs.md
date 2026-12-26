@@ -6,7 +6,7 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Active matching jobs:** 1025
 
-**New in the last 24 hours:** 45
+**New in the last 24 hours:** 42
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -288,9 +288,9 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other | 🔥 NEW | Plexus | IT Data Science Intern | Data Science | Neenah, WI | simplify | 2026-12-25 11:47 AM EST | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586) |
 | 🌎 Other | 🔥 NEW | Grande Cheese Company | Sales Analytics Intern | Analytics | Fond du Lac, WI | simplify | 2026-12-25 04:27 AM EST | [Apply](https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf) |
 | 🌎 Other | 🔥 NEW | American Trim | Artificial Intelligence Co-op | Machine Learning / AI | Sidney, OH | simplify | 2026-12-25 04:27 AM EST | [Apply](https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d) |
-| 🌎 Other | 🔥 NEW | Vibrantz Technologies | Business Intelligence Intern | Analytics | Houston, TX | simplify | 2026-12-24 09:33 PM EST | [Apply](https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Intern---Business-Intelligence_REQ269127) |
-| 🌎 Other | 🔥 NEW | Tepa | Environmental GIS Intern | GIS / Geospatial | Denver, CO | simplify | 2026-12-24 09:33 PM EST | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |
-| 🌎 Other | 🔥 NEW | Tepa | Environmental Data Analyst Intern | Analytics | Denver, CO | simplify | 2026-12-24 09:33 PM EST | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274) |
+| 🌎 Other |  | Vibrantz Technologies | Business Intelligence Intern | Analytics | Houston, TX | simplify | 2026-12-24 09:33 PM EST | [Apply](https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Intern---Business-Intelligence_REQ269127) |
+| 🌎 Other |  | Tepa | Environmental GIS Intern | GIS / Geospatial | Denver, CO | simplify | 2026-12-24 09:33 PM EST | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |
+| 🌎 Other |  | Tepa | Environmental Data Analyst Intern | Analytics | Denver, CO | simplify | 2026-12-24 09:33 PM EST | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274) |
 | 🌎 Other |  | Kaiser Permanente | Data Analytics Intern | Analytics | Tustin, CA | simplify | 2026-12-24 05:08 PM EST | [Apply](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655) |
 | 🌎 Other |  | Lithium Americas | Data Analyst Intern | Analytics | Reno, NV | simplify | 2026-12-24 05:08 PM EST | [Apply](https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG/job/Reno-Business-Office/Data-Analyst-Intern_JR100113) |
 | 🌎 Other |  | Sunoco | Data Analytics Intern | Analytics | Dallas, TX | simplify | 2026-12-24 05:08 PM EST | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics---UNB_JR_2610003377-1) |
