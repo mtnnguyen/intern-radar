@@ -1,5 +1,21 @@
 [
   {
+    "id": "17fae52102bce90d1a51",
+    "company": "Municipality of Chatham-Kent",
+    "source": "simplify",
+    "title": "Student Geographic Information Systems Intern - GIS",
+    "location": "Chatham-Kent, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+    "published_at": 1798241962,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T01:48:32.183306+00:00",
+    "status": "open"
+  },
+  {
     "id": "50708303589bd98e70e6",
     "company": "Siemens",
     "source": "simplify",
@@ -10226,7 +10242,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718488+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6b39448ce2de60fd2330",
@@ -10691,7 +10707,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-25T09:08:01.316213+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7c72fb85d403c613c437",
