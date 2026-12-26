@@ -1,5 +1,246 @@
 [
   {
+    "id": "2a3027db33e0bfaee121",
+    "company": "City of Eagan",
+    "source": "simplify",
+    "title": "Geographic Information Systems Intern - GIS, Utilities",
+    "location": "Eagan, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0",
+    "published_at": 1796709600,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678843+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9ab3d83fdb9187bcc4a3",
+    "company": "City of Panama City Beach",
+    "source": "simplify",
+    "title": "GIS Intern",
+    "location": "Panama City Beach, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/pcbgov/jobs/5488272-0",
+    "published_at": 1789707600,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678820+00:00",
+    "status": "open"
+  },
+  {
+    "id": "63cdc7e14b1d1743e3d1",
+    "company": "MP+F",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Nashville, TN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067",
+    "published_at": 1789344000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678811+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0314c33cc0b01b1da40d",
+    "company": "City of Huntsville",
+    "source": "simplify",
+    "title": "GIS Technical Assistant Intern",
+    "location": "Huntsville, AL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0",
+    "published_at": 1798005600,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678800+00:00",
+    "status": "open"
+  },
+  {
+    "id": "69bd28430a6bc5212b9a",
+    "company": "City of Mountain View",
+    "source": "simplify",
+    "title": "Information Technology Intern - GIS",
+    "location": "Mountain View, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+    "published_at": 1797840000,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678789+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ffc6c0881e1f43be85f5",
+    "company": "City of Redlands",
+    "source": "simplify",
+    "title": "Work Experience Program Intern - Geographic Information Systems, GIS",
+    "location": "Redlands, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/redlands/jobs/5529500-0",
+    "published_at": 1796803200,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678769+00:00",
+    "status": "open"
+  },
+  {
+    "id": "49492ac27da8d1fab121",
+    "company": "Navitas Semiconductor",
+    "source": "simplify",
+    "title": "Wafer Yield & Data Analytics Intern",
+    "location": "Torrance, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/357156",
+    "published_at": 1789430400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678734+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8ec93adf1d72f25c19e6",
+    "company": "Central Arizona Project",
+    "source": "simplify",
+    "title": "Data Science Intern - Water Resources",
+    "location": "Phoenix, AZ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+    "published_at": 1797490800,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678721+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6342f4d73c4e5460552c",
+    "company": "Merced County",
+    "source": "simplify",
+    "title": "Geographic Information Systems (GIS) Intern",
+    "location": "Merced, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/merced/jobs/5583123-0",
+    "published_at": 1797408000,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678709+00:00",
+    "status": "open"
+  },
+  {
+    "id": "45c88777d783fcddce3e",
+    "company": "City of Saint Paul",
+    "source": "simplify",
+    "title": "GIS Engineering Intern",
+    "location": "St Paul, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0",
+    "published_at": 1796191200,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678680+00:00",
+    "status": "open"
+  },
+  {
+    "id": "dfd8fdeeba0362a3f93e",
+    "company": "City of Sheboygan",
+    "source": "simplify",
+    "title": "GIS Intern",
+    "location": "Sheboygan, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/sheboyganwi/jobs/5573415-0",
+    "published_at": 1796709600,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678669+00:00",
+    "status": "open"
+  },
+  {
+    "id": "01a4759ffb203749f9de",
+    "company": "Publishers Circulation Fulfillment",
+    "source": "simplify",
+    "title": "Geographic Information System Intern",
+    "location": "Belleville, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/195412",
+    "published_at": 1795392000,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678653+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8929cae056d2a497dff3",
+    "company": "Air Transport Services Group",
+    "source": "simplify",
+    "title": "Talent Acquisition Systems and Analytics Intern",
+    "location": "Wilmington, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4",
+    "published_at": 1798312891,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678639+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8650ca78e6a4dcef33d8",
+    "company": "Air Transport Services Group",
+    "source": "simplify",
+    "title": "Data Analytics AI Intern",
+    "location": "Wilmington, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685",
+    "published_at": 1798312889,
+    "categories": [
+      "Analytics",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678623+00:00",
+    "status": "open"
+  },
+  {
+    "id": "cfe71c533a819ad07286",
+    "company": "Air Transport Services Group",
+    "source": "simplify",
+    "title": "ATG Intern Enterprise Data Analytics",
+    "location": "Wilmington, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65",
+    "published_at": 1798312890,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T22:45:23.678581+00:00",
+    "status": "open"
+  },
+  {
     "id": "9e3fdd5c89e76e999fa1",
     "company": "City of College Station",
     "source": "simplify",
@@ -4464,7 +4705,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-17T02:47:54.168987+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8c0e4c66f53d3a6d16a9",
