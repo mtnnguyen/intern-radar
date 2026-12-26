@@ -1,5 +1,986 @@
 [
   {
+    "id": "7d778253f658b0aaddff",
+    "company": "Alstom",
+    "source": "simplify",
+    "title": "Data Science & AI Intern - Quality",
+    "location": "St-Bruno-de-Montarville, QC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors",
+    "published_at": 1798284596,
+    "categories": [
+      "Data Science",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569895+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e379c13b456c59fccbb2",
+    "company": "The Energy Authority",
+    "source": "simplify",
+    "title": "Energy Market Analytics Intern",
+    "location": "Bellevue, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1",
+    "published_at": 1798284623,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569885+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e500c036851abbda7203",
+    "company": "Selective Insurance",
+    "source": "simplify",
+    "title": "IT Data Engineering Intern",
+    "location": "Charlotte, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029",
+    "published_at": 1797465600,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569878+00:00",
+    "status": "open"
+  },
+  {
+    "id": "49ad5e7a8052b837c1c3",
+    "company": "QinetiQ",
+    "source": "simplify",
+    "title": "Data Scientist Apprentice",
+    "location": "Farnborough, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.qinetiq.com/job/Farnborough-Data-Scientist-Apprentice-Level-6-UKI-2027-Engl/1464555433/?ats=successfactors",
+    "published_at": 1798284806,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569867+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ffc774d5acdaf514ba8f",
+    "company": "QinetiQ",
+    "source": "simplify",
+    "title": "Data Scientist Year in Industry Placement Intern",
+    "location": "Malvern, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.qinetiq.com/job/Malvern-Data-Scientist-Year-in-Industry-Placement-Malvern-UKI-2027-Engl/1466766633/?ats=successfactors",
+    "published_at": 1798284824,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569850+00:00",
+    "status": "open"
+  },
+  {
+    "id": "484563ab6f61873de49a",
+    "company": "New York Power Authority",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "White Plains, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
+    "published_at": 1798284873,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569838+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6f7e79c4d594bc7e2678",
+    "company": "Tepper Sports & Entertainment",
+    "source": "simplify",
+    "title": "Marketing Analytics Intern",
+    "location": "Charlotte, NC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.dayforcehcm.com/en-US/cp87/CANDIDATEPORTAL/jobs/6083",
+    "published_at": 1796878800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569821+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4c6541464372ea5f4fb7",
+    "company": "National Basketball Players Association",
+    "source": "simplify",
+    "title": "Player Operations, Research & Analytics Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12",
+    "published_at": 1798284923,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569776+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e923423a207decf2c003",
+    "company": "National Basketball Players Association",
+    "source": "simplify",
+    "title": "Data & Analytics Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157",
+    "published_at": 1798284923,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569764+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7199ca929fa3f3c5e867",
+    "company": "Capcom",
+    "source": "simplify",
+    "title": "Data Science & Business Analytics Intern",
+    "location": "SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/capcomusa/job/o6MaBfwn?nl=1&nl=1&fr=false",
+    "published_at": 1798283057,
+    "categories": [
+      "Data Science",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569714+00:00",
+    "status": "open"
+  },
+  {
+    "id": "77c71db047f02c1575f7",
+    "company": "Novacore",
+    "source": "simplify",
+    "title": "Business Analytics Intern",
+    "location": "Conshohocken, PA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105",
+    "published_at": 1793836800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569678+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5b296e038d4277af4863",
+    "company": "The Davey Tree Expert Company",
+    "source": "simplify",
+    "title": "GIS Intern",
+    "location": "Richfield, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.davey.com/job/Richfield-GIS-Intern-OH-44286/1268649600/?ats=successfactors",
+    "published_at": 1798283488,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569663+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5d283e8394cb1e16f96b",
+    "company": "MACOM",
+    "source": "simplify",
+    "title": "Sales Opportunity Analytics Intern",
+    "location": "Lowell, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3711/application?c=macomtech",
+    "published_at": 1798284138,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569596+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4253b5a14610a5594140",
+    "company": "DwyerOmega",
+    "source": "simplify",
+    "title": "Applied AI Intern",
+    "location": "Remote in USA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030",
+    "published_at": 1797724800,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569474+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1803682b5f8e0c076a62",
+    "company": "St. Louis CITY SC",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "St. Louis, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839ea2397fdc01a276a0af431c6e",
+    "published_at": 1798280841,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569414+00:00",
+    "status": "open"
+  },
+  {
+    "id": "bf0f9a1b8803aff1efb1",
+    "company": "Mativ Holdings",
+    "source": "simplify",
+    "title": "Data Science and Business Analytics Intern",
+    "location": "Alpharetta, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors",
+    "published_at": 1798280890,
+    "categories": [
+      "Data Science",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569408+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4ebf9fa8ef98ff491eb4",
+    "company": "EssilorLuxottica",
+    "source": "simplify",
+    "title": "Business Transformation & Analytics Intern",
+    "location": "Mason, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors",
+    "published_at": 1798280981,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569401+00:00",
+    "status": "open"
+  },
+  {
+    "id": "13cf590ec7e04ffe2aac",
+    "company": "TGS",
+    "source": "simplify",
+    "title": "Data Science Intern - R&T",
+    "location": "Houston, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.tgs.com/job/Houston-Data-Science-Intern-(R&T)-TX-77001/1376626855/?ats=successfactors",
+    "published_at": 1798281042,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569394+00:00",
+    "status": "open"
+  },
+  {
+    "id": "fec0c07e62a49c7e1604",
+    "company": "Willis Re",
+    "source": "simplify",
+    "title": "Catastrophe Analytics & Advisory Intern",
+    "location": "Atlanta, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://willisre.wd107.myworkdayjobs.com/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309",
+    "published_at": 1798070400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569376+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4055c2c0800de222057c",
+    "company": "Nsight",
+    "source": "simplify",
+    "title": "Marketing Analytics Intern",
+    "location": "Green Bay, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720",
+    "published_at": 1797832800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569355+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c790083ec9b8136b392f",
+    "company": "Aecon Group",
+    "source": "simplify",
+    "title": "GIS Analyst Co-op",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors",
+    "published_at": 1798281278,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569338+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4de47804fea3a46373aa",
+    "company": "Lubrizol",
+    "source": "simplify",
+    "title": "Data Scientist/Statistician Intern",
+    "location": "Hazelwood, Belper, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.lubrizol.com/job/Hazelwood-Data-Scientist-Intern-(PhD-level)-DER-DE56-4AN/1354874200/?ats=successfactors",
+    "published_at": 1798281448,
+    "categories": [
+      "Data Science",
+      "Statistics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569327+00:00",
+    "status": "open"
+  },
+  {
+    "id": "de56a31d4128499129cf",
+    "company": "Arrow Senior Living",
+    "source": "simplify",
+    "title": "Analytics Intern",
+    "location": "St Charles, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/arrowseniorliving/job/ogK7Afwr?nl=1&nl=1&fr=false",
+    "published_at": 1798281393,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569314+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6f19a1b820f8036c9462",
+    "company": "Canadian National Railway",
+    "source": "simplify",
+    "title": "Environmental Data Analytics and Dashboards Intern",
+    "location": "Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.cn.ca/job/Toronto-Stage-Analytique-des-donn%C3%A9es-environnementales-et-tableaux-de-bord-Autochtone-ON-L7J-2E6/609035817/?ats=successfactors",
+    "published_at": 1798281545,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569266+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2459a61990556e37eb4d",
+    "company": "Chiesi",
+    "source": "simplify",
+    "title": "Data Science & Analytics Intern",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors",
+    "published_at": 1798281574,
+    "categories": [
+      "Data Science",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569236+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6a00a205b31f66f01904",
+    "company": "Canadian National Railway",
+    "source": "simplify",
+    "title": "Environmental Data Analytics and Dashboards Intern",
+    "location": "Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.cn.ca/job/Toronto-Intern-Environmental-Data-Analytics-and-Dashboards-Indigenous-ON-L7J-2E6/609035917/?ats=successfactors",
+    "published_at": 1798281543,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569220+00:00",
+    "status": "open"
+  },
+  {
+    "id": "67ba99ccd59b132d0260",
+    "company": "Hubbell",
+    "source": "simplify",
+    "title": "Finance Intern - Analytics & Reporting",
+    "location": "St. Louis, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors",
+    "published_at": 1798281758,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569169+00:00",
+    "status": "open"
+  },
+  {
+    "id": "98d88dedc118f5e5cd55",
+    "company": "Hubbell",
+    "source": "simplify",
+    "title": "Marketing Intern - Digital Analytics",
+    "location": "Greenville, SC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors",
+    "published_at": 1798281759,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569156+00:00",
+    "status": "open"
+  },
+  {
+    "id": "709509a5e35e210e7b81",
+    "company": "Hubbell",
+    "source": "simplify",
+    "title": "Operations Intern - SAP Data Analytics",
+    "location": "St. Louis, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors",
+    "published_at": 1798281766,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569145+00:00",
+    "status": "open"
+  },
+  {
+    "id": "819553cbd1cd3c41c684",
+    "company": "Hubbell",
+    "source": "simplify",
+    "title": "Finance – Pricing Data Analytics Intern",
+    "location": "St. Louis, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200/?ats=successfactors",
+    "published_at": 1798281758,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569134+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c4d5c1e7456870ff4cfd",
+    "company": "Valley National Bank",
+    "source": "simplify",
+    "title": "Data Engineering Intern",
+    "location": "Morristown, NJ, NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001239933000",
+    "published_at": 1798282397,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569097+00:00",
+    "status": "open"
+  },
+  {
+    "id": "db82520cb28f02c3ff0b",
+    "company": "Landis+Gyr",
+    "source": "simplify",
+    "title": "Software Engineering Intern - IoT & Device Data Analytics",
+    "location": "Alpharetta, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833/?ats=successfactors",
+    "published_at": 1798282310,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569088+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8c33cb972e1220552c4b",
+    "company": "Valley National Bank",
+    "source": "simplify",
+    "title": "AI & Data Science Intern",
+    "location": "Morristown, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244033300",
+    "published_at": 1798282398,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569067+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f33d9461de7fce553316",
+    "company": "Regeneron Pharmaceuticals",
+    "source": "simplify",
+    "title": "Data Analytics Intern - Dashboards & Business Process Automation",
+    "location": "Armonk, NY, Warren, NJ, Tarrytown, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Data-Analytics--Dashboards---Business-Process-Automation_R52559",
+    "published_at": 1793145600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569057+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0512213ad049f80e2d2f",
+    "company": "Regeneron Pharmaceuticals",
+    "source": "simplify",
+    "title": "Environment Intern - Health & Safety Training & Analytics",
+    "location": "Tarrytown, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-1",
+    "published_at": 1794787200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569044+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1251f55e37c731d3ac84",
+    "company": "CRH",
+    "source": "simplify",
+    "title": "Business Intelligence Data Analytics Intern",
+    "location": "Atlanta, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.crh.com/job/Atlanta-Business-Intelligence-Data-Analytics-Intern-GA-30328/1468422333/?ats=successfactors",
+    "published_at": 1798282423,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569036+00:00",
+    "status": "open"
+  },
+  {
+    "id": "94f6832fe8c4c1fa9bbf",
+    "company": "Regeneron Pharmaceuticals",
+    "source": "simplify",
+    "title": "Workplace Strategy & Planning Analytics Intern",
+    "location": "Tarrytown, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154",
+    "published_at": 1794787200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569029+00:00",
+    "status": "open"
+  },
+  {
+    "id": "13d2b445f45c4ccdcaae",
+    "company": "CRH",
+    "source": "simplify",
+    "title": "Data Engineering Intern",
+    "location": "Atlanta, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors",
+    "published_at": 1798282423,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569021+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e771334af2d72a738eed",
+    "company": "Regeneron Pharmaceuticals",
+    "source": "simplify",
+    "title": "Data Science & Digital Innovation Co-op - Preclinical Manufacturing & Research IT",
+    "location": "Tarrytown, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Co-op-Data-Science---Digital-Innovation--Preclinical-Manufacturing---Research-IT-_R51031",
+    "published_at": 1790899200,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569014+00:00",
+    "status": "open"
+  },
+  {
+    "id": "277d6ae4afaca319072d",
+    "company": "Regeneron Pharmaceuticals",
+    "source": "simplify",
+    "title": "Data Science & Digital Innovation Intern - Industrial Operations and Product Supply",
+    "location": "Rensselaer, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-Data-Science---Digital-Innovation--IOPS-_R51821",
+    "published_at": 1794182400,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-26T14:35:53.569000+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e0524bbc4ae19c8d9c7a",
+    "company": "Regeneron Pharmaceuticals",
+    "source": "simplify",
+    "title": "Data Analytics & Digital Tools Co-op",
+    "location": "Rensselaer, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983",
+    "published_at": 1790899200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568990+00:00",
+    "status": "open"
+  },
+  {
+    "id": "df9d06a0fbc87e482392",
+    "company": "Constellis",
+    "source": "simplify",
+    "title": "AI Engineering Intern",
+    "location": "Remote in USA, Herndon, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506",
+    "published_at": 1798282422,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568983+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f9be990450a55d7e2419",
+    "company": "Regeneron Pharmaceuticals",
+    "source": "simplify",
+    "title": "AI/ML & Data Engineering Intern",
+    "location": "Cambridge, MA, Armonk, NY, Warren, NJ, Sleepy Hollow, NY, Tarrytown, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-AI-ML---Data-Engineering_R52560",
+    "published_at": 1793145600,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568977+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6d18f2008c4a29535974",
+    "company": "Valley National Bank",
+    "source": "simplify",
+    "title": "Consumer Data Analytics Intern",
+    "location": "Morristown, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244242606",
+    "published_at": 1798282401,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568969+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ab5838caad7af6773011",
+    "company": "MiTek",
+    "source": "simplify",
+    "title": "AI Intern",
+    "location": "Greenwood Village, CO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6",
+    "published_at": 1796947200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568958+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d0cd2fa694b38648e7d4",
+    "company": "MiTek",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Earth City, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6",
+    "published_at": 1793577600,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568949+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d2dc063e7365f359e403",
+    "company": "SPX Technologies",
+    "source": "simplify",
+    "title": "Software Engineer Generative AI Intern",
+    "location": "Elk Grove Village, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors",
+    "published_at": 1798279904,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568923+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2d84c6d006982a1f58c9",
+    "company": "SPX Technologies",
+    "source": "simplify",
+    "title": "Procurement Analytics Intern",
+    "location": "Elk Grove Village, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors",
+    "published_at": 1798279903,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568905+00:00",
+    "status": "open"
+  },
+  {
+    "id": "815399747a541bfb709f",
+    "company": "Take Two",
+    "source": "simplify",
+    "title": "Analytics Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689",
+    "published_at": 1797543061,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568899+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f5dddf16f79fdfb186aa",
+    "company": "Take Two",
+    "source": "simplify",
+    "title": "Player Data Analyst Intern",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494557",
+    "published_at": 1797542626,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568891+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d09da9ca16c3ff1e6392",
+    "company": "Lennar",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "Irving, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288",
+    "published_at": 1791417600,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568842+00:00",
+    "status": "open"
+  },
+  {
+    "id": "57e0a9a4a36f870453a4",
+    "company": "Lennar",
+    "source": "simplify",
+    "title": "Data Engineer Intern - Growth Specialist",
+    "location": "Miami, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516",
+    "published_at": 1795996800,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568834+00:00",
+    "status": "open"
+  },
+  {
+    "id": "78c8d8fb9552094059db",
+    "company": "Lennar",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Miami, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248",
+    "published_at": 1794355200,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568827+00:00",
+    "status": "open"
+  },
+  {
+    "id": "643b90b725e1275fd6a1",
+    "company": "Dallas Mavericks",
+    "source": "simplify",
+    "title": "Business Analytics Intern",
+    "location": "Dallas, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37",
+    "published_at": 1798280210,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568816+00:00",
+    "status": "open"
+  },
+  {
+    "id": "bec794a72a4f90ecc3ce",
+    "company": "Babcock International Group",
+    "source": "simplify",
+    "title": "Data Analytics Apprentice",
+    "location": "Plymouth, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.babcockinternational.com/Babcock/job/Devonport,-Plymouth-Data-Analytics-Apprenticeship-PL2-2BG/1457295433/?ats=successfactors",
+    "published_at": 1798280415,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568810+00:00",
+    "status": "open"
+  },
+  {
+    "id": "011c0002e6f21933e63b",
+    "company": "MIT Lincoln Laboratory",
+    "source": "simplify",
+    "title": "Summer Research Program Intern - Homeland Sensors and Analytics Group",
+    "location": "Lexington, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-(Group-45)-MA-02420/1444705100/?ats=successfactors",
+    "published_at": 1798280608,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568749+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2921a63d8a662727fb42",
+    "company": "MIT Lincoln Laboratory",
+    "source": "simplify",
+    "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
+    "location": "Lexington, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
+    "published_at": 1798280607,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568732+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1dbd848d2a38e400e914",
+    "company": "MIT Lincoln Laboratory",
+    "source": "simplify",
+    "title": "Biomedical Image Processing & Machine Learning Co-op",
+    "location": "Lexington, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
+    "published_at": 1798280609,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568712+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6d3175e38722a6e7367d",
+    "company": "MIT Lincoln Laboratory",
+    "source": "simplify",
+    "title": "Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards",
+    "location": "Lexington, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors",
+    "published_at": 1798280609,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568702+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9321c2bb364e6bf987db",
+    "company": "iManage",
+    "source": "simplify",
+    "title": "Applied AI Intern",
+    "location": "Chicago, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/imanage/jobs/4551811009",
+    "published_at": 1797369884,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568684+00:00",
+    "status": "open"
+  },
+  {
+    "id": "24c6e2a21ac8b2976d09",
+    "company": "MIT Lincoln Laboratory",
+    "source": "simplify",
+    "title": "Student-Applied AI Engineer Co-op - Group",
+    "location": "Lexington, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors",
+    "published_at": 1798280606,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-26T14:35:53.568614+00:00",
+    "status": "open"
+  },
+  {
     "id": "17fae52102bce90d1a51",
     "company": "Municipality of Chatham-Kent",
     "source": "simplify",
@@ -49078,7 +50059,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.438371+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b9e9a9746a0e12893da8",
