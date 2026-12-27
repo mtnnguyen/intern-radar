@@ -1,5 +1,53 @@
 [
   {
+    "id": "fd3f85189b477f596cca",
+    "company": "Plymouth Rock Assurance",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200",
+    "published_at": 1798412789,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-27T23:43:46.859807+00:00",
+    "status": "open"
+  },
+  {
+    "id": "21fa48c0a2011071ba0a",
+    "company": "Geronimo Power",
+    "source": "simplify",
+    "title": "GIS Intern",
+    "location": "Bloomington, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201700806013_1&requisitionId=9201700806013_1",
+    "published_at": 1798413296,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-27T23:43:46.859792+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9615ef38e50883cd8ba8",
+    "company": "Beech-Nut Nutrition Company",
+    "source": "simplify",
+    "title": "Category and Business Analytics Intern - Sales",
+    "location": "New Jersey, Amsterdam, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1",
+    "published_at": 1798413726,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-27T23:43:46.859751+00:00",
+    "status": "open"
+  },
+  {
     "id": "101d0813b9da0912733c",
     "company": "ENGIE",
     "source": "simplify",
@@ -31656,7 +31704,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-29T12:37:40.363315+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "bc7ed9a870c85f47cb3c",
