@@ -1,5 +1,38 @@
 [
   {
+    "id": "7c23cfb90cbc6417863a",
+    "company": "Kentucky Personnel Cabinet",
+    "source": "simplify",
+    "title": "Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics",
+    "location": "Frankfort, KY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet",
+    "published_at": 1798329599,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-27T01:59:04.881614+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ae444e8e215212adb2da",
+    "company": "Fishbeck",
+    "source": "simplify",
+    "title": "Data Science and AI/Machine Learning Intern",
+    "location": "Grand Rapids, MI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
+    "published_at": 1798326512,
+    "categories": [
+      "Data Science",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-27T01:59:04.881528+00:00",
+    "status": "open"
+  },
+  {
     "id": "2a3027db33e0bfaee121",
     "company": "City of Eagan",
     "source": "simplify",

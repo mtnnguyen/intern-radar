@@ -4,9 +4,9 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 1118
+**Active matching jobs:** 1120
 
-**New in the last 24 hours:** 96
+**New in the last 24 hours:** 97
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇨🇦 Canada | 🔥 NEW | Interfor | GIS Intern | GIS / Geospatial | Castlegar, BC, Canada, Grand Forks, BC, Canada | simplify | 2026-12-26 02:05 PM EST | [Apply](https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor) |
 | 🇨🇦 Canada | 🔥 NEW | Alstom | Data Science & AI Intern - Quality | Data Science, Machine Learning / AI | St-Bruno-de-Montarville, QC, Canada | simplify | 2026-12-26 09:35 AM EST | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors) |
 | 🇨🇦 Canada | 🔥 NEW | Canadian National Railway | Environmental Data Analytics and Dashboards Intern | Analytics | Canada | simplify | 2026-12-26 09:35 AM EST | [Apply](https://careers.cn.ca/job/Toronto-Stage-Analytique-des-donn%C3%A9es-environnementales-et-tableaux-de-bord-Autochtone-ON-L7J-2E6/609035817/?ats=successfactors) |
-| 🇨🇦 Canada | 🔥 NEW | Municipality of Chatham-Kent | Student Geographic Information Systems Intern - GIS | GIS / Geospatial | Chatham-Kent, ON, Canada | simplify | 2026-12-25 08:48 PM EST | [Apply](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) |
+| 🇨🇦 Canada |  | Municipality of Chatham-Kent | Student Geographic Information Systems Intern - GIS | GIS / Geospatial | Chatham-Kent, ON, Canada | simplify | 2026-12-25 08:48 PM EST | [Apply](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) |
 | 🇨🇦 Canada |  | Township of Springwater | Student – Information Technology/GIS Intern | GIS / Geospatial | Minesing, ON, Canada | simplify | 2026-12-25 11:47 AM EST | [Apply](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) |
 | 🇨🇦 Canada |  | Sunoco | IT Product Intern - Data and Analytics | Analytics | Calgary, AB, Canada | simplify | 2026-12-24 05:08 PM EST | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1) |
 | 🇨🇦 Canada |  | Rio Tinto | Data Engineer Intern | Data Engineering | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | simplify | 2026-12-22 11:29 PM EST | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) |
@@ -265,6 +265,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Undergraduate Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664780) |
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664221) |
 | 🇺🇸 USA |  | Expedia Group | Machine Learning Science Intern | Machine Learning / AI | Austin, TX, San Jose, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585) |
+| 🌎 Other | 🔥 NEW | Kentucky Personnel Cabinet | Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics | Analytics | Frankfort, KY | simplify | 2026-12-26 08:59 PM EST | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet) |
+| 🌎 Other | 🔥 NEW | Fishbeck | Data Science and AI/Machine Learning Intern | Data Science, Machine Learning / AI | Grand Rapids, MI | simplify | 2026-12-26 08:59 PM EST | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421) |
 | 🌎 Other | 🔥 NEW | City of Eagan | Geographic Information Systems Intern - GIS, Utilities | GIS / Geospatial | Eagan, MN | simplify | 2026-12-26 05:45 PM EST | [Apply](https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0) |
 | 🌎 Other | 🔥 NEW | City of Panama City Beach | GIS Intern | GIS / Geospatial | Panama City Beach, FL | simplify | 2026-12-26 05:45 PM EST | [Apply](https://www.governmentjobs.com/careers/pcbgov/jobs/5488272-0) |
 | 🌎 Other | 🔥 NEW | MP+F | Data Analytics Intern | Analytics | Nashville, TN | simplify | 2026-12-26 05:45 PM EST | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067) |
