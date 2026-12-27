@@ -1,5 +1,85 @@
 [
   {
+    "id": "101d0813b9da0912733c",
+    "company": "ENGIE",
+    "source": "simplify",
+    "title": "GIS Intern - Grid Scale Renewables",
+    "location": "Houston, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755/?ats=successfactors",
+    "published_at": 1798280206,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-27T15:39:13.359350+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a15156deb1828d515361",
+    "company": "American Industrial Transport",
+    "source": "simplify",
+    "title": "Data & Analytics Intern",
+    "location": "St Charles, MO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114",
+    "published_at": 1798367937,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-27T15:39:13.359341+00:00",
+    "status": "open"
+  },
+  {
+    "id": "26ce3c95b409b0e8da95",
+    "company": "ENGIE",
+    "source": "simplify",
+    "title": "Application Development Intern - Grid Scale Renewables GIS",
+    "location": "Houston, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors",
+    "published_at": 1798280206,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-27T15:39:13.359308+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d713a2b12ae930217185",
+    "company": "ENGIE",
+    "source": "simplify",
+    "title": "Performance Analytics Intern",
+    "location": "Houston, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors",
+    "published_at": 1798280171,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-27T15:39:13.359294+00:00",
+    "status": "open"
+  },
+  {
+    "id": "91e4253458fa404119ad",
+    "company": "ENGIE",
+    "source": "simplify",
+    "title": "GIS Intern - Grid Scale Renewables",
+    "location": "Houston, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors",
+    "published_at": 1798280207,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-27T15:39:13.359239+00:00",
+    "status": "open"
+  },
+  {
     "id": "7c23cfb90cbc6417863a",
     "company": "Kentucky Personnel Cabinet",
     "source": "simplify",
@@ -50702,7 +50782,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.438371+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "b9e9a9746a0e12893da8",
@@ -50912,7 +50992,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.434844+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1d8777143970645e996f",
