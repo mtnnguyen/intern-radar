@@ -4,7 +4,7 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 1120
+**Active matching jobs:** 1117
 
 **New in the last 24 hours:** 97
 
@@ -52,8 +52,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🔥 Toronto / GTA |  | DFX5 | AI Engineer Intern | Machine Learning / AI | Toronto, ON, Canada | simplify | 2026-12-09 11:41 PM EST | [Apply](https://dfx5hq.bamboohr.com/careers/67/) |
 | 🔥 Toronto / GTA |  | Cboe | Data Analyst Co-op Intern - Equities Execution Consulting | Analytics | Toronto, ON, Canada | simplify | 2026-12-07 11:46 PM EST | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) |
 | 🔥 Toronto / GTA |  | Magna | AI Vision & Machine Learning Co-op | Machine Learning / AI | Brampton, ON, Canada | simplify | 2026-12-02 01:34 PM EST | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) |
-| 🔥 Toronto / GTA |  | Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | Data Science, Analytics | Toronto, ON, Canada | simplify | 2026-12-01 12:03 AM EST | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
-| 🔥 Toronto / GTA |  | Bank of Montreal | Data Analyst Intern Co-op | Analytics | Toronto, ON, Canada | simplify | 2026-12-01 12:03 AM EST | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) |
 | 🔥 Toronto / GTA |  | Intercept | Analytics & Intelligence Co-op | Analytics | Toronto, ON, Canada | simplify | 2026-11-27 09:46 PM EST | [Apply](https://intercept.bamboohr.com/careers/50/) |
 | 🔥 Toronto / GTA |  | Qualcomm | AI/Machine Learning Intern - Interim Engineering Intern - SW | Machine Learning / AI | Markham, ON, Canada | simplify | 2026-11-17 10:42 PM EST | [Apply](https://qualcomm.eightfold.ai/careers/job/446722176432) |
 | 🔥 Toronto / GTA |  | Huawei | Researcher Co-op - Machine Learning - Speech & Audio AI | Machine Learning / AI | Markham, ON, Canada | simplify | 2026-11-13 05:03 AM EST | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-machine-learning-speech-audio-ai) |
@@ -144,7 +142,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | W.W. Grainger | Applied Machine Learning Intern - Applied Machine Learning | Machine Learning / AI | Chicago, IL | simplify | 2026-12-01 06:44 PM EST | [Apply](https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors) |
 | 🇺🇸 USA |  | S&T Bank | Analytics Intern - Consumer Banking | Analytics | United States | simplify | 2026-12-01 12:03 AM EST | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
 | 🇺🇸 USA |  | S&T Bank | Analytics Intern - Commercial Banking | Analytics | United States | simplify | 2026-12-01 12:03 AM EST | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
-| 🇺🇸 USA |  | Bank of Montreal | Regulatory Data Analyst Co-op Intern | Analytics | Chicago, IL | simplify | 2026-12-01 12:03 AM EST | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | 🇺🇸 USA |  | Camping World | AI Intern | Machine Learning / AI | Chicago, IL, Lincolnshire, IL | simplify | 2026-11-27 09:46 PM EST | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/AI-Intern_26_09302) |
 | 🇺🇸 USA |  | University of Texas at Austin | Analytics Intern | Analytics | Austin, TX | simplify | 2026-11-27 09:46 PM EST | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Analytics-Intern--Texas-Institute-for-Electronics_R_00050136) |
 | 🇺🇸 USA |  | QuEra Computing | Photonics Data Engineer Intern - Data Management | Data Engineering | Boston, MA | simplify | 2026-11-26 06:04 AM EST | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
