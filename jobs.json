@@ -1,5 +1,296 @@
 [
   {
+    "id": "7b909e8d94d703d9c371",
+    "company": "Herschend",
+    "source": "simplify",
+    "title": "Insights & Analytics Intern",
+    "location": "Peachtree Corners, GA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312",
+    "published_at": 1798487887,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-28T22:22:40.247035+00:00",
+    "status": "open"
+  },
+  {
+    "id": "75e916a5dec7075fb8cb",
+    "company": "WEC Energy Group",
+    "source": "simplify",
+    "title": "GIS and Survey Mapping Intern",
+    "location": "Green Bay, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors",
+    "published_at": 1798488051,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-28T22:22:40.247012+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4e495696d8ec9ed7544f",
+    "company": "Beli",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true",
+    "published_at": 1798070400,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-28T22:22:40.247005+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e8d5183fd07949d21c6c",
+    "company": "J. Wagner",
+    "source": "simplify",
+    "title": "Analytics and AI Intern",
+    "location": "Plymouth, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors",
+    "published_at": 1798488622,
+    "categories": [
+      "Analytics",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246968+00:00",
+    "status": "open"
+  },
+  {
+    "id": "e17f3c17d7d7cc3ea06b",
+    "company": "Gallo",
+    "source": "simplify",
+    "title": "Geospatial Data Science Intern",
+    "location": "Modesto, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
+    "published_at": 1798486420,
+    "categories": [
+      "Data Science",
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246907+00:00",
+    "status": "open"
+  },
+  {
+    "id": "78bad6fa0063e7cb52c1",
+    "company": "Keurig Dr Pepper",
+    "source": "simplify",
+    "title": "Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology",
+    "location": "Essex Junction, VT",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kdrp.eightfold.ai/careers/job/1305714520995",
+    "published_at": 1798486623,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246881+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c8bfed1698b1dbe80033",
+    "company": "Keurig Dr Pepper",
+    "source": "simplify",
+    "title": "Quality Data Analytics Intern - Quality Data Analytics, Research & Development",
+    "location": "Frisco, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kdrp.eightfold.ai/careers/job/1305714951841",
+    "published_at": 1798486620,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246869+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1785c559e3048b3eba70",
+    "company": "Keurig Dr Pepper",
+    "source": "simplify",
+    "title": "Quality Data Analytics Co-op - Quality Data Analytics, Research & Development",
+    "location": "Frisco, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://kdrp.eightfold.ai/careers/job/1305714951840",
+    "published_at": 1798486621,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246859+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c5c19ffe201f3d9869e9",
+    "company": "Cintas",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Mason, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357800/?ats=successfactors",
+    "published_at": 1798487181,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246840+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8d2811bd6700c60033e8",
+    "company": "Cintas",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Mason, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors",
+    "published_at": 1798487182,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246830+00:00",
+    "status": "open"
+  },
+  {
+    "id": "16b1a4a3c7030a5237f1",
+    "company": "Knights of Columbus",
+    "source": "simplify",
+    "title": "Data Analytics & AI Intern",
+    "location": "New Haven, CT",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors",
+    "published_at": 1798487708,
+    "categories": [
+      "Analytics",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246748+00:00",
+    "status": "open"
+  },
+  {
+    "id": "04b76c06f45daa055ac1",
+    "company": "RWE",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "Austin, TX, Chicago, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+    "published_at": 1798484667,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246726+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9e5635df392904484246",
+    "company": "Vodafone",
+    "source": "simplify",
+    "title": "Level 6 Data Scientist Apprentice",
+    "location": "Newbury, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://vodafone.eightfold.ai/careers/job/563018698590887",
+    "published_at": 1798484770,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246701+00:00",
+    "status": "open"
+  },
+  {
+    "id": "75c5ebfa37d9e5237ded",
+    "company": "Vodafone",
+    "source": "simplify",
+    "title": "AI Machine Learning Apprentice",
+    "location": "Newbury, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://vodafone.eightfold.ai/careers/job/563018698590021",
+    "published_at": 1798484769,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246693+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c591ee1890c78110fbb0",
+    "company": "AriensCo",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "United States",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360",
+    "published_at": 1798416000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246644+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5116f209b24b9545d32e",
+    "company": "Port Authority NY NJ",
+    "source": "simplify",
+    "title": "Technology & Data Analytics Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false",
+    "published_at": 1798485639,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246628+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4115884fb2a3881ed7f6",
+    "company": "CareSource",
+    "source": "simplify",
+    "title": "Workforce Analytics Intern",
+    "location": "Dayton, OH, United States",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766",
+    "published_at": 1798416000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246597+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6c26843f91fa02f302a5",
+    "company": "Blackstone",
+    "source": "simplify",
+    "title": "Investment Data Science Summer Analyst Intern",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788",
+    "published_at": 1798416000,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-28T22:22:40.246531+00:00",
+    "status": "open"
+  },
+  {
     "id": "4a69f2fc3f533a7f16f7",
     "company": "Bank of Montreal",
     "source": "simplify",
@@ -189,7 +480,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-12-27T23:43:46.859792+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9615ef38e50883cd8ba8",
@@ -1300,7 +1591,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-26T14:35:53.569314+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6f19a1b820f8036c9462",
@@ -3881,7 +4172,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-21T17:47:14.102546+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8651460a619e0d7a7cd1",
@@ -4283,7 +4574,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-18T19:58:57.611078+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5362031ac4682b029866",
@@ -4509,7 +4800,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-18T02:41:01.531830+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "212ee201576dd8e1bbd2",
@@ -4782,7 +5073,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-17T20:00:08.779537+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "96eabd83005848766e36",
@@ -5219,7 +5510,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-16T22:36:19.605842+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fef40a2997cff1ac0eb9",
@@ -6439,7 +6730,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-15T08:28:50.406058+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ed1fc2f0383abd2a17ee",
@@ -8651,7 +8942,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-08T04:46:48.711706+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "31a1a43512dba59c84a5",
@@ -11753,7 +12044,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-28T02:46:54.718934+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "3e253cf4e72981895bfe",
@@ -22824,7 +23115,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-23T15:12:07.368734+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3454216e417047304156",
@@ -44284,7 +44575,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.489934+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ffc143366ada8c521ab1",
@@ -48120,7 +48411,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.459696+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "dfa237fdaf672b248122",
