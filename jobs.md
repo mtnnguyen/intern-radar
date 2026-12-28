@@ -6,7 +6,7 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Active matching jobs:** 1123
 
-**New in the last 24 hours:** 9
+**New in the last 24 hours:** 7
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -269,8 +269,8 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other | 🔥 NEW | ENGIE | Application Development Intern - Grid Scale Renewables GIS | GIS / Geospatial | Houston, TX | simplify | 2026-12-27 10:39 AM EST | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors) |
 | 🌎 Other | 🔥 NEW | ENGIE | Performance Analytics Intern | Analytics | Houston, TX | simplify | 2026-12-27 10:39 AM EST | [Apply](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors) |
 | 🌎 Other | 🔥 NEW | ENGIE | GIS Intern - Grid Scale Renewables | GIS / Geospatial | Houston, TX | simplify | 2026-12-27 10:39 AM EST | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755/?ats=successfactors) |
-| 🌎 Other | 🔥 NEW | Kentucky Personnel Cabinet | Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics | Analytics | Frankfort, KY | simplify | 2026-12-26 08:59 PM EST | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet) |
-| 🌎 Other | 🔥 NEW | Fishbeck | Data Science and AI/Machine Learning Intern | Data Science, Machine Learning / AI | Grand Rapids, MI | simplify | 2026-12-26 08:59 PM EST | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421) |
+| 🌎 Other |  | Kentucky Personnel Cabinet | Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics | Analytics | Frankfort, KY | simplify | 2026-12-26 08:59 PM EST | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet) |
+| 🌎 Other |  | Fishbeck | Data Science and AI/Machine Learning Intern | Data Science, Machine Learning / AI | Grand Rapids, MI | simplify | 2026-12-26 08:59 PM EST | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421) |
 | 🌎 Other |  | City of Eagan | Geographic Information Systems Intern - GIS, Utilities | GIS / Geospatial | Eagan, MN | simplify | 2026-12-26 05:45 PM EST | [Apply](https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0) |
 | 🌎 Other |  | City of Panama City Beach | GIS Intern | GIS / Geospatial | Panama City Beach, FL | simplify | 2026-12-26 05:45 PM EST | [Apply](https://www.governmentjobs.com/careers/pcbgov/jobs/5488272-0) |
 | 🌎 Other |  | MP+F | Data Analytics Intern | Analytics | Nashville, TN | simplify | 2026-12-26 05:45 PM EST | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067) |
