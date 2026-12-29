@@ -1,5 +1,181 @@
 [
   {
+    "id": "6bed8055ff2a8e182b8c",
+    "company": "Cologix",
+    "source": "simplify",
+    "title": "Business Intelligence & Data Analytics Intern",
+    "location": "Ashburn, VA, Columbus, OH, Denver, CO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply",
+    "published_at": 1798508281,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097549+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ea1b383df021e263303b",
+    "company": "Port Authority NY NJ",
+    "source": "simplify",
+    "title": "Summer Intern - E-ZPass Customer Service & Data Analytics",
+    "location": "NYC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false",
+    "published_at": 1798508626,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097440+00:00",
+    "status": "open"
+  },
+  {
+    "id": "28e0ea5f70fd984a1cf2",
+    "company": "Archer Daniels Midland",
+    "source": "simplify",
+    "title": "Audit Data Analytics Intern",
+    "location": "Decatur, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907",
+    "published_at": 1798508629,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097411+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f1a3118f7defec81e88f",
+    "company": "Progress Rail",
+    "source": "simplify",
+    "title": "AI Intern 3 - Student Support",
+    "location": "La Grange, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478",
+    "published_at": 1798508708,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097290+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ae3951a22631345c5ac6",
+    "company": "ALTREN AI",
+    "source": "simplify",
+    "title": "AI Data Science Intern - Simulation Optimization and Reinforcement Learning",
+    "location": "Santa Monica, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.workable.com/altrenai/j/263B34D737/apply",
+    "published_at": 1798508709,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c2a2da63f63557f8a30c",
+    "company": "ALTREN AI",
+    "source": "simplify",
+    "title": "AI Data Science Intern",
+    "location": "Santa Monica, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
+    "published_at": 1798508709,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097258+00:00",
+    "status": "open"
+  },
+  {
+    "id": "995cac2855497b00fe41",
+    "company": "ALTREN AI",
+    "source": "simplify",
+    "title": "AI Data Science Intern",
+    "location": "London, UK",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://apply.workable.com/altrenai/j/1206BF981C/apply",
+    "published_at": 1798508710,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097246+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0b01afd0ce211a58ede6",
+    "company": "Progress Rail",
+    "source": "simplify",
+    "title": "AI Intern 3 - Student Support",
+    "location": "Southlake, TX",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252",
+    "published_at": 1798508707,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097234+00:00",
+    "status": "open"
+  },
+  {
+    "id": "481ac83d9799e8fb3e3f",
+    "company": "Paylocity",
+    "source": "simplify",
+    "title": "Machine Learning Engineer Intern",
+    "location": "Rochester, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853",
+    "published_at": 1796418082,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097155+00:00",
+    "status": "open"
+  },
+  {
+    "id": "ae575fcf4d02630eacc5",
+    "company": "Boston Children's Hospital",
+    "source": "simplify",
+    "title": "Machine Learning in Brain Image Analysis Intern - COACH College",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
+    "published_at": 1798499086,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097123+00:00",
+    "status": "open"
+  },
+  {
+    "id": "1a81c74911c2985dc28f",
+    "company": "Boston Children's Hospital",
+    "source": "simplify",
+    "title": "People Analytics Intern",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841",
+    "published_at": 1798499085,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T04:18:31.097074+00:00",
+    "status": "open"
+  },
+  {
     "id": "7b909e8d94d703d9c371",
     "company": "Herschend",
     "source": "simplify",
@@ -882,7 +1058,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-26T19:05:26.870641+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b05b5a02244e3d0fb9aa",
@@ -2392,7 +2568,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-25T21:40:54.894659+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "93fb9c2795fff6ac5bd2",
@@ -2569,7 +2745,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-25T16:47:14.669750+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cf4418a6d593b02e51f7",
@@ -3900,7 +4076,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-22T04:36:18.653650+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f20aede96f275e545fb6",
@@ -4044,7 +4220,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-21T23:50:10.854714+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "09b3d0c012dbcc9215a0",
@@ -4494,7 +4670,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-18T19:58:57.611195+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c890170084dd3d1af420",
@@ -12477,7 +12653,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-28T02:46:54.718463+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "56a35cad658865373222",
@@ -14645,7 +14821,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-20T01:11:53.512524+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f7256288a52f82b15b25",
@@ -36836,7 +37012,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-15T06:00:13.320557+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9adb90d54c07770d5498",
