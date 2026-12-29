@@ -1,5 +1,136 @@
 [
   {
+    "id": "9a5a05f4b585c01a9c71",
+    "company": "Qualcomm",
+    "source": "simplify",
+    "title": "Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams",
+    "location": "Boulder, CO, San Diego, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://qualcomm.eightfold.ai/careers/job/446723037891",
+    "published_at": 1798572441,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-29T20:32:19.426007+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c55f4a51e93bbd9a9530",
+    "company": "Bank of Montreal",
+    "source": "simplify",
+    "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-2",
+    "published_at": 1798502400,
+    "categories": [
+      "Data Science",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T20:32:19.425980+00:00",
+    "status": "open"
+  },
+  {
+    "id": "2a652f832b4e62f609f2",
+    "company": "Bank of Montreal",
+    "source": "simplify",
+    "title": "Data Analyst Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-2",
+    "published_at": 1798502400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T20:32:19.425970+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f0d4410c8fc1dbc1508d",
+    "company": "Bank of Montreal",
+    "source": "simplify",
+    "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1",
+    "published_at": 1798502400,
+    "categories": [
+      "Data Science",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T20:32:19.425916+00:00",
+    "status": "open"
+  },
+  {
+    "id": "cdc872bb3bbc16a8312b",
+    "company": "Bank of Montreal",
+    "source": "simplify",
+    "title": "Data Analyst Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1",
+    "published_at": 1798502400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T20:32:19.425905+00:00",
+    "status": "open"
+  },
+  {
+    "id": "71991bc109a130a1a4e7",
+    "company": "OMERS",
+    "source": "simplify",
+    "title": "Data Engineering Student Intern - Analytics & AI, 8 Months",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653",
+    "published_at": 1798502400,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T20:32:19.425825+00:00",
+    "status": "open"
+  },
+  {
+    "id": "03947807a8a1f7303349",
+    "company": "OMERS",
+    "source": "simplify",
+    "title": "Data Analyst Intern - Capital Market Finance",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648",
+    "published_at": 1798502400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-29T20:32:19.425789+00:00",
+    "status": "open"
+  },
+  {
+    "id": "20254128ad328e3058fb",
+    "company": "Philips",
+    "source": "simplify",
+    "title": "Data AI/ML Engineer Intern - Image Guided Therapy Devices - Software R&D",
+    "location": "Plymouth, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Data-AI-ML-Engineering---Plymouth--MN---Summer-2027_590404",
+    "published_at": 1787875200,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-29T20:32:19.392881+00:00",
+    "status": "open"
+  },
+  {
     "id": "6bed8055ff2a8e182b8c",
     "company": "Cologix",
     "source": "simplify",
@@ -2536,7 +2667,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-25T21:40:54.894696+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "f592845a6d8aac82aa45",
@@ -3195,7 +3326,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-24T22:08:45.327164+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ddc144704eea0ed6230c",
@@ -12460,7 +12591,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-28T02:46:54.718653+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6c5bc213b8f6dfcf43b3",
@@ -13939,7 +14070,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-21T03:59:16.224896+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "5a7a51383f63c0a33969",
@@ -15559,7 +15690,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-14T16:09:56.308552+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ffc23d57e69eaed0d1f5",
@@ -19102,7 +19233,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-04T18:39:47.751569+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "9001b7efe117695801a8",
@@ -24254,7 +24385,7 @@
       "Data Science"
     ],
     "first_seen": "2026-10-23T00:36:01.860321+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "44422b5811016138abab",
@@ -32152,7 +32283,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-30T01:23:53.357419+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3c345f4200f2e63f1950",
@@ -46213,7 +46344,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.476307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ed1929b1e19e33b3f6a5",
@@ -49631,7 +49762,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.453561+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2965242a77653da09f6a",
