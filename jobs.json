@@ -1,5 +1,69 @@
 [
   {
+    "id": "ccfd2e9e3ad0306f20f7",
+    "company": "Astera Labs",
+    "source": "simplify",
+    "title": "MRP Data Analyst Intern",
+    "location": "San Jose, CA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
+    "published_at": 1798656021,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-30T22:23:47.048589+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a39692ded9c67add2662",
+    "company": "Haemonetics",
+    "source": "simplify",
+    "title": "Service Org Analytics Intern",
+    "location": "Boston, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354",
+    "published_at": 1798588800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-30T22:23:47.048577+00:00",
+    "status": "open"
+  },
+  {
+    "id": "12d61b288e40a64f50b2",
+    "company": "Royal Bank of Canada",
+    "source": "simplify",
+    "title": "Data Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458",
+    "published_at": 1798588800,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-30T22:23:47.048560+00:00",
+    "status": "open"
+  },
+  {
+    "id": "eeae6a1718afd6565cdb",
+    "company": "Green Bay Packaging",
+    "source": "simplify",
+    "title": "Data Analytics Intern",
+    "location": "Green Bay, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5",
+    "published_at": 1798646887,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-30T22:23:47.048479+00:00",
+    "status": "open"
+  },
+  {
     "id": "73188ce391a00a64868f",
     "company": "DC Water",
     "source": "simplify",
@@ -3358,7 +3422,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-24T22:08:45.327234+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ce3433450ef479105f2a",
@@ -4447,7 +4511,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-21T23:50:10.854714+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "09b3d0c012dbcc9215a0",
@@ -6217,7 +6281,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-16T03:53:49.930349+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "086bbb4971f372c0ed2d",
@@ -7854,7 +7918,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-12T03:37:26.859776+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8121495d8e1bf0858a00",
@@ -11437,7 +11501,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-01T23:44:03.505966+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "13ee5837f0fd86c859a8",
@@ -18351,7 +18415,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-07T01:07:30.714586+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "c89a553adc39402230a3",
@@ -18367,7 +18431,7 @@
       "Analytics"
     ],
     "first_seen": "2026-11-07T01:07:30.714557+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "c2310fe789a53901df13",
@@ -26054,7 +26118,7 @@
       "Analytics"
     ],
     "first_seen": "2026-10-17T00:42:57.464282+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "236f27e6e5af5a3258cc",
@@ -36950,7 +37014,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-15T19:09:22.057505+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "9703f26e3eeea9e0470c",
@@ -51684,7 +51748,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.438371+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "b9e9a9746a0e12893da8",
