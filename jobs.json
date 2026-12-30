@@ -1,5 +1,69 @@
 [
   {
+    "id": "73188ce391a00a64868f",
+    "company": "DC Water",
+    "source": "simplify",
+    "title": "Facilities Asset Data Analytics Intern",
+    "location": "Washington, DC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396",
+    "published_at": 1798626989,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-30T16:29:27.998864+00:00",
+    "status": "open"
+  },
+  {
+    "id": "6b9fdf9304dede25db61",
+    "company": "DC Water",
+    "source": "simplify",
+    "title": "GIS Intern - GIS",
+    "location": "Washington, DC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394",
+    "published_at": 1798626990,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-30T16:29:27.998842+00:00",
+    "status": "open"
+  },
+  {
+    "id": "eae943f34bf1a4f82bc7",
+    "company": "DC Water",
+    "source": "simplify",
+    "title": "Summer Intern - Pumping Data Analytics",
+    "location": "Washington, DC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402",
+    "published_at": 1798626989,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-30T16:29:27.998813+00:00",
+    "status": "open"
+  },
+  {
+    "id": "b4c5a0058fa97799f5d2",
+    "company": "DC Water",
+    "source": "simplify",
+    "title": "Summer Intern - IT-Data and Analytics",
+    "location": "Washington, DC",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390",
+    "published_at": 1798626989,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-30T16:29:27.998719+00:00",
+    "status": "open"
+  },
+  {
     "id": "7ad3a709b43c6706bc62",
     "company": "SWD INC",
     "source": "simplify",
@@ -4527,7 +4591,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-21T17:47:14.102536+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "eb8d01104630730d99f8",
@@ -5753,7 +5817,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-17T02:47:54.168860+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "e12d7fdef5c235abd248",

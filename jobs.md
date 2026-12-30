@@ -4,9 +4,9 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Scheduled checks:** Every 5 minutes (Toronto time)
 
-**Active matching jobs:** 1134
+**Active matching jobs:** 1136
 
-**New in the last 24 hours:** 7
+**New in the last 24 hours:** 11
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -266,6 +266,10 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Undergraduate Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664780) |
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664221) |
 | 🇺🇸 USA |  | Expedia Group | Machine Learning Science Intern | Machine Learning / AI | Austin, TX, San Jose, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585) |
+| 🌎 Other | 🔥 NEW | DC Water | Facilities Asset Data Analytics Intern | Analytics | Washington, DC | simplify | 2026-12-30 11:29 AM EST | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396) |
+| 🌎 Other | 🔥 NEW | DC Water | GIS Intern - GIS | GIS / Geospatial | Washington, DC | simplify | 2026-12-30 11:29 AM EST | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) |
+| 🌎 Other | 🔥 NEW | DC Water | Summer Intern - Pumping Data Analytics | Analytics | Washington, DC | simplify | 2026-12-30 11:29 AM EST | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) |
+| 🌎 Other | 🔥 NEW | DC Water | Summer Intern - IT-Data and Analytics | Analytics | Washington, DC | simplify | 2026-12-30 11:29 AM EST | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) |
 | 🌎 Other | 🔥 NEW | SWD INC | Data Analytics/Business Intelligence Intern | Analytics | Addison, IL | simplify | 2026-12-29 08:32 PM EST | [Apply](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) |
 | 🌎 Other | 🔥 NEW | FHLBank Topeka | Data Management and Analytics Intern | Analytics | Topeka, KS | simplify | 2026-12-29 08:32 PM EST | [Apply](https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410) |
 | 🌎 Other | 🔥 NEW | Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | Machine Learning / AI | Boulder, CO, San Diego, CA | simplify | 2026-12-29 03:32 PM EST | [Apply](https://qualcomm.eightfold.ai/careers/job/446723037891) |
@@ -469,7 +473,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Equipment & Controls | Data & AI Analytics Intern | Analytics | Lawrence, PA | simplify | 2026-12-21 06:50 PM EST | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062) |
 | 🌎 Other |  | Kelvion | People Analytics Intern | Analytics | Catoosa, OK | simplify | 2026-12-21 06:50 PM EST | [Apply](https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949) |
 | 🌎 Other |  | Airbnb | Data Science Intern - Guest & Host | Data Science | SF | simplify | 2026-12-21 06:50 PM EST | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
-| 🌎 Other |  | Paccar | Pricing & Sales Analytics Intern | Analytics | Bellevue, WA | simplify | 2026-12-21 12:47 PM EST | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | 🌎 Other |  | Applied Research Associates | Data Science Intern | Data Science | Alexandria, VA | simplify | 2026-12-21 12:47 PM EST | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643) |
 | 🌎 Other |  | Microsoft | Applied Scientist Intern - Multi-Person Tracking | Machine Learning / AI | Cambridge, UK | simplify | 2026-12-21 12:47 PM EST | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557140133) |
 | 🌎 Other |  | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Data Engineering | Palo Alto, CA | simplify | 2026-12-19 09:36 AM EST | [Apply](https://www.tesla.com/careers/search/job/293527) |
@@ -505,7 +508,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other |  | Copart | AI Engineer Intern | Machine Learning / AI | Dallas, TX | simplify | 2026-12-16 09:47 PM EST | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) |
 | 🌎 Other |  | Port Authority NY NJ | Summer Intern - Data Analytics & Business Intelligence | Analytics | NYC | simplify | 2026-12-16 09:47 PM EST | [Apply](https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false) |
 | 🌎 Other |  | ASML | Engineering Intern - Data Science & Computer Vision | Data Science | San Diego, CA | simplify | 2026-12-16 09:47 PM EST | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796) |
-| 🌎 Other |  | Genentech | Computational Sciences Center of Excellence Intern - Analytics and Workflows | Analytics | South SF | simplify | 2026-12-16 09:47 PM EST | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040) |
 | 🌎 Other |  | Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM | Analytics | Harrison, NJ | simplify | 2026-12-16 09:47 PM EST | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
 | 🌎 Other |  | RLI | Data Scientist Intern | Data Science | Peoria, IL | simplify | 2026-12-16 09:47 PM EST | [Apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935) |
 | 🌎 Other |  | Planet Labs | Machine Learning & AI Intern | Machine Learning / AI | SF | simplify | 2026-12-16 09:47 PM EST | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458657) |
