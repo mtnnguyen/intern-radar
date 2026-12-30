@@ -1,5 +1,37 @@
 [
   {
+    "id": "7ad3a709b43c6706bc62",
+    "company": "SWD INC",
+    "source": "simplify",
+    "title": "Data Analytics/Business Intelligence Intern",
+    "location": "Addison, IL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027",
+    "published_at": 1798587186,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-30T01:32:58.772760+00:00",
+    "status": "open"
+  },
+  {
+    "id": "85f194f58df8b26e89e9",
+    "company": "FHLBank Topeka",
+    "source": "simplify",
+    "title": "Data Management and Analytics Intern",
+    "location": "Topeka, KS",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410",
+    "published_at": 1798502400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-30T01:32:58.772713+00:00",
+    "status": "open"
+  },
+  {
     "id": "9a5a05f4b585c01a9c71",
     "company": "Qualcomm",
     "source": "simplify",
@@ -7566,7 +7598,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-14T10:57:33.848860+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a267e18c7ea510d45a56",
@@ -19473,7 +19505,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-03T23:38:08.776920+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "91049eb2b9eef5530505",
@@ -42344,7 +42376,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-09-14T14:26:16.507606+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fe31f841a967723f5ebe",
