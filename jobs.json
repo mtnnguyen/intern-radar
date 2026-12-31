@@ -1,5 +1,391 @@
 [
   {
+    "id": "dadd39037b1a1feab2bc",
+    "company": "State of Iowa",
+    "source": "simplify",
+    "title": "Engineering Data Analytics Intern",
+    "location": "Ames, IA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0",
+    "published_at": 1798610400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988507+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d64caead416b68196d70",
+    "company": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "simplify",
+    "title": "Data Analytics Intern - Meetinghouse Facilities",
+    "location": "Salt Lake City, UT",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728",
+    "published_at": 1798675230,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988500+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5d7258de6e43116a8bc9",
+    "company": "The Church of Jesus Christ of Latter-day Saints",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Salt Lake City, UT",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723",
+    "published_at": 1798675230,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988493+00:00",
+    "status": "open"
+  },
+  {
+    "id": "a4690af12a862966e1f7",
+    "company": "Tucson Electric Power",
+    "source": "simplify",
+    "title": "Student Intern - IS Enterprise Data & Analytics",
+    "location": "Tucson, AZ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597",
+    "published_at": 1798588800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988479+00:00",
+    "status": "open"
+  },
+  {
+    "id": "f5eb47673270d368ba42",
+    "company": "Tucson Electric Power",
+    "source": "simplify",
+    "title": "Enterprise Data & Analytics Intern - Information Systems",
+    "location": "Tucson, AZ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598",
+    "published_at": 1798588800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988471+00:00",
+    "status": "open"
+  },
+  {
+    "id": "72289b686bddf326d42d",
+    "company": "WCIRB California",
+    "source": "simplify",
+    "title": "Data Research Intern - Data Analytics",
+    "location": "SF",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1",
+    "published_at": 1798676322,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988455+00:00",
+    "status": "open"
+  },
+  {
+    "id": "0241c08054d1070571e2",
+    "company": "ITI Engineering",
+    "source": "simplify",
+    "title": "Applied AI Intern",
+    "location": "Winter Springs, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1",
+    "published_at": 1798673697,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988445+00:00",
+    "status": "open"
+  },
+  {
+    "id": "fce118711314ff712593",
+    "company": "U.S. Venture",
+    "source": "simplify",
+    "title": "Data Analytics Engineer Intern",
+    "location": "Green Bay, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.usventure.com/us/en/job/R8572",
+    "published_at": 1798673877,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988425+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8c0fad9799b0890c621a",
+    "company": "Activision-Blizzard",
+    "source": "simplify",
+    "title": "Data Analytics Co-op - Data Analytics",
+    "location": "Vancouver, BC, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406",
+    "published_at": 1797552000,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988377+00:00",
+    "status": "open"
+  },
+  {
+    "id": "4508c155359138381096",
+    "company": "The Venetian Resort Las Vegas",
+    "source": "simplify",
+    "title": "WFM & Labor Analytics Intern",
+    "location": "Las Vegas, NV",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.venetianlasvegas.com/us/en/job/56904",
+    "published_at": 1798674250,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988370+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5528c5eaaff681034e22",
+    "company": "The Venetian Resort Las Vegas",
+    "source": "simplify",
+    "title": "Enterprise Analytics Intern",
+    "location": "Las Vegas, NV",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.venetianlasvegas.com/us/en/job/56905",
+    "published_at": 1798674251,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988362+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8688e6bb545e568968a6",
+    "company": "Genmab",
+    "source": "simplify",
+    "title": "Data Engineer and Analyst Intern - Databricks",
+    "location": "Princeton, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.genmab.com/global/en/job/R18979",
+    "published_at": 1798672449,
+    "categories": [
+      "Data Engineering"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988321+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5f1f951b655a7ab14ff8",
+    "company": "Genmab",
+    "source": "simplify",
+    "title": "Clinical Biomarker Data Analytics Intern",
+    "location": "Princeton, NJ",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.genmab.com/global/en/job/R19035",
+    "published_at": 1798672447,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988308+00:00",
+    "status": "open"
+  },
+  {
+    "id": "820fc57df2429c75eaca",
+    "company": "MITRE",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "McLean, VA, Bedford, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.mitre.org/us/en/job/R117632",
+    "published_at": 1798672715,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988301+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9f0835e4bd361c80b8fb",
+    "company": "MITRE",
+    "source": "simplify",
+    "title": "AI Engineer Intern",
+    "location": "McLean, VA, Bedford, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.mitre.org/us/en/job/R117620",
+    "published_at": 1798672718,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988290+00:00",
+    "status": "open"
+  },
+  {
+    "id": "7b6cac660ed7dc55dca1",
+    "company": "MITRE",
+    "source": "simplify",
+    "title": "Economic Research & Data Analytics Intern",
+    "location": "Bedford, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.mitre.org/us/en/job/R118139",
+    "published_at": 1798672716,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988284+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c6540627684a2083d04d",
+    "company": "MITRE",
+    "source": "simplify",
+    "title": "Data Science and Engineering Intern",
+    "location": "McLean, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.mitre.org/us/en/job/R117661",
+    "published_at": 1798672714,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988271+00:00",
+    "status": "open"
+  },
+  {
+    "id": "84d509add4302a515a1a",
+    "company": "MITRE",
+    "source": "simplify",
+    "title": "Trustworthy AI Intern",
+    "location": "McLean, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.mitre.org/us/en/job/R117833",
+    "published_at": 1798672714,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988264+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9cc8051077be592afe65",
+    "company": "Kinetic Vision",
+    "source": "simplify",
+    "title": "Machine Learning and Data Engineering Co-op",
+    "location": "Cincinnati, OH",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1",
+    "published_at": 1798672795,
+    "categories": [
+      "Data Engineering",
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988250+00:00",
+    "status": "open"
+  },
+  {
+    "id": "d10e44175587c2767e9f",
+    "company": "MITRE",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "McLean, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.mitre.org/us/en/job/R118209",
+    "published_at": 1798672722,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988241+00:00",
+    "status": "open"
+  },
+  {
+    "id": "5aa743d5fedba2e27d75",
+    "company": "MITRE",
+    "source": "simplify",
+    "title": "Generative and Agentic AI Intern",
+    "location": "McLean, VA, Bedford, MA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.mitre.org/us/en/job/R117796",
+    "published_at": 1798672715,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988231+00:00",
+    "status": "open"
+  },
+  {
+    "id": "17aa66856f61cdb8b874",
+    "company": "Brooks Running",
+    "source": "simplify",
+    "title": "Run Research Data Science Intern",
+    "location": "Seattle, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.brooksrunning.com/us/en/job/P-100095",
+    "published_at": 1798672978,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988201+00:00",
+    "status": "open"
+  },
+  {
+    "id": "dfc1cb3e0b100059bc84",
+    "company": "CAPITAL Services",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Sioux Falls, SD",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89",
+    "published_at": 1798672872,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988186+00:00",
+    "status": "open"
+  },
+  {
+    "id": "9a94aaf268e943dec9bd",
+    "company": "Univera Healthcare",
+    "source": "simplify",
+    "title": "College Intern - AI Engineering",
+    "location": "Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://careers.univerahealthcare.com/us/en/job/JR104463",
+    "published_at": 1798673138,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-31T02:54:32.988148+00:00",
+    "status": "open"
+  },
+  {
     "id": "ccfd2e9e3ad0306f20f7",
     "company": "Astera Labs",
     "source": "simplify",
@@ -19633,7 +20019,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-03T23:38:08.776920+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "91049eb2b9eef5530505",
@@ -37431,7 +37817,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-09-15T00:57:07.729673+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1765dc36ab62c1144efb",
