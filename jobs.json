@@ -1,5 +1,69 @@
 [
   {
+    "id": "ae828801d723379d928a",
+    "company": "Loblaw Companies",
+    "source": "simplify",
+    "title": "Master Data Analyst Co-op",
+    "location": "Toronto, ON, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+    "published_at": 1798675200,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T23:23:18.828477+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c06d393410f0a816a92c",
+    "company": "Empower",
+    "source": "simplify",
+    "title": "Data Scientist Intern",
+    "location": "Greenwood Village, CO",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+    "published_at": 1798675200,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-31T23:23:18.828450+00:00",
+    "status": "open"
+  },
+  {
+    "id": "27950120121cea0ba071",
+    "company": "Great West Casualty Company",
+    "source": "simplify",
+    "title": "Data Science Intern",
+    "location": "South Sioux City, NE, Sioux City, IA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906",
+    "published_at": 1798745812,
+    "categories": [
+      "Data Science"
+    ],
+    "first_seen": "2026-12-31T23:23:18.828438+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c7bc355ddfbab7dd984e",
+    "company": "Mayo Clinic",
+    "source": "simplify",
+    "title": "Computational Pathology and AI Intern",
+    "location": "Rochester, MN",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028",
+    "published_at": 1798746493,
+    "categories": [
+      "Machine Learning / AI"
+    ],
+    "first_seen": "2026-12-31T23:23:18.828392+00:00",
+    "status": "open"
+  },
+  {
     "id": "47ccb908901b696b55e5",
     "company": "CNH Industrial",
     "source": "simplify",
@@ -11242,7 +11306,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-03T19:58:11.034213+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "371098c4541452957007",
@@ -13475,7 +13539,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-28T02:46:54.718307+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "19e5a7b6618bb9f70ab9",
@@ -40673,7 +40737,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "26ec333dc3518749fbd9",
