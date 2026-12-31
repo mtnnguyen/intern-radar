@@ -1,5 +1,38 @@
 [
   {
+    "id": "47ccb908901b696b55e5",
+    "company": "CNH Industrial",
+    "source": "simplify",
+    "title": "Geomatics Engineer Intern",
+    "location": "Calgary, AB, Canada",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors",
+    "published_at": 1798733858,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2026-12-31T17:57:27.879038+00:00",
+    "status": "open"
+  },
+  {
+    "id": "8b36f95478db92208451",
+    "company": "Shamrock Trading",
+    "source": "simplify",
+    "title": "Analytics Engineer Intern",
+    "location": "Overland Park, KS",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664",
+    "published_at": 1798700400,
+    "categories": [
+      "Data Engineering",
+      "Analytics"
+    ],
+    "first_seen": "2026-12-31T17:57:27.879000+00:00",
+    "status": "open"
+  },
+  {
     "id": "dadd39037b1a1feab2bc",
     "company": "State of Iowa",
     "source": "simplify",
@@ -6170,7 +6203,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-12-17T02:47:54.168987+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "8c0e4c66f53d3a6d16a9",
@@ -6219,7 +6252,7 @@
       "Data Science"
     ],
     "first_seen": "2026-12-17T02:47:54.168910+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "dcba30b1d5b1d655275d",
@@ -13250,7 +13283,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-28T02:46:54.718534+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "f8674fe7f95b03682fbc",
