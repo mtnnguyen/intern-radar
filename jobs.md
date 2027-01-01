@@ -6,7 +6,7 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Active matching jobs:** 1132
 
-**New in the last 24 hours:** 11
+**New in the last 24 hours:** 9
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇨🇦 Ontario |  | Bruce Power | Data Analytics Development Student Intern | Analytics | Ontario, Canada | simplify | 2026-12-01 06:44 PM EST | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) |
 | 🇨🇦 Ontario |  | John Deere | Data Analytics Student Intern - Data and Analytics | Analytics | Des Moines, IA, Waterloo, IA, Moline, IL | simplify | 2026-11-20 10:59 PM EST | [Apply](https://johndeere.eightfold.ai/careers/job/137484575742) |
 | 🇨🇦 Ontario |  | Honeywell Aerospace | Artificial Intelligence Engineer Intern | Machine Learning / AI | Kanata, Ottawa, ON, Canada | simplify | 2026-11-20 03:36 AM EST | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) |
-| 🇨🇦 Canada | 🔥 NEW | CNH Industrial | Geomatics Engineer Intern | GIS / Geospatial | Calgary, AB, Canada | simplify | 2026-12-31 12:57 PM EST | [Apply](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors) |
+| 🇨🇦 Canada |  | CNH Industrial | Geomatics Engineer Intern | GIS / Geospatial | Calgary, AB, Canada | simplify | 2026-12-31 12:57 PM EST | [Apply](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors) |
 | 🇨🇦 Canada |  | Activision-Blizzard | Data Analytics Co-op - Data Analytics | Analytics | Vancouver, BC, Canada | simplify | 2026-12-30 09:54 PM EST | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406) |
 | 🇨🇦 Canada |  | Interfor | GIS Intern | GIS / Geospatial | Castlegar, BC, Canada, Grand Forks, BC, Canada | simplify | 2026-12-26 02:05 PM EST | [Apply](https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor) |
 | 🇨🇦 Canada |  | Alstom | Data Science & AI Intern - Quality | Data Science, Machine Learning / AI | St-Bruno-de-Montarville, QC, Canada | simplify | 2026-12-26 09:35 AM EST | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors) |
@@ -266,7 +266,7 @@ Automatically discovers internships and co-op positions related to data science,
 | 🌎 Other | 🔥 NEW | Empower | Data Scientist Intern | Data Science | Greenwood Village, CO | simplify | 2026-12-31 06:23 PM EST | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) |
 | 🌎 Other | 🔥 NEW | Great West Casualty Company | Data Science Intern | Data Science | South Sioux City, NE, Sioux City, IA | simplify | 2026-12-31 06:23 PM EST | [Apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) |
 | 🌎 Other | 🔥 NEW | Mayo Clinic | Computational Pathology and AI Intern | Machine Learning / AI | Rochester, MN | simplify | 2026-12-31 06:23 PM EST | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) |
-| 🌎 Other | 🔥 NEW | Shamrock Trading | Analytics Engineer Intern | Data Engineering, Analytics | Overland Park, KS | simplify | 2026-12-31 12:57 PM EST | [Apply](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) |
+| 🌎 Other |  | Shamrock Trading | Analytics Engineer Intern | Data Engineering, Analytics | Overland Park, KS | simplify | 2026-12-31 12:57 PM EST | [Apply](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) |
 | 🌎 Other |  | State of Iowa | Engineering Data Analytics Intern | Analytics | Ames, IA | simplify | 2026-12-30 09:54 PM EST | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5593990-0) |
 | 🌎 Other |  | The Church of Jesus Christ of Latter-day Saints | Data Analytics Intern - Meetinghouse Facilities | Analytics | Salt Lake City, UT | simplify | 2026-12-30 09:54 PM EST | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728) |
 | 🌎 Other |  | The Church of Jesus Christ of Latter-day Saints | Data Scientist Intern | Data Science | Salt Lake City, UT | simplify | 2026-12-30 09:54 PM EST | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) |
