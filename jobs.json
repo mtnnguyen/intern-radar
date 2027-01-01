@@ -1,5 +1,69 @@
 [
   {
+    "id": "1882e904ade24d848130",
+    "company": "Dollar Tree",
+    "source": "simplify",
+    "title": "Supply Chain Intern - Engineering & Analytics",
+    "location": "Chesapeake, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958",
+    "published_at": 1798761600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2027-01-01T12:11:50.223365+00:00",
+    "status": "open"
+  },
+  {
+    "id": "44159c2b8dd6e79eca43",
+    "company": "Dollar Tree",
+    "source": "simplify",
+    "title": "Merchandising Intern Co-op - Advanced Analytics",
+    "location": "Chesapeake, VA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878",
+    "published_at": 1798761600,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2027-01-01T12:11:50.223352+00:00",
+    "status": "open"
+  },
+  {
+    "id": "449a4d4fa8ef0d41743d",
+    "company": "Pasco County",
+    "source": "simplify",
+    "title": "GIS Intern - GIS, Utilities",
+    "location": "Land O' Lakes, FL",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/pasco/jobs/5593927-0",
+    "published_at": 1798779600,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2027-01-01T12:11:50.223316+00:00",
+    "status": "open"
+  },
+  {
+    "id": "49019db9a6d411b45f5e",
+    "company": "ASTM International",
+    "source": "simplify",
+    "title": "Additive Manufacturing Data Analyst Intern",
+    "location": "West Conshohocken, PA, United States",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92",
+    "published_at": 1798800860,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2027-01-01T12:11:50.223265+00:00",
+    "status": "open"
+  },
+  {
     "id": "4f2df96e53ccafd3c322",
     "company": "City of Seattle",
     "source": "simplify",
@@ -45,7 +109,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-31T23:23:18.828477+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "c06d393410f0a816a92c",
@@ -1061,7 +1125,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-12-28T22:22:40.246907+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "78bad6fa0063e7cb52c1",
@@ -1960,7 +2024,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-26T19:05:26.870332+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "427214b5c7f9a6592424",
@@ -2025,7 +2089,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-26T19:05:26.870245+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "ab1d986536278117d2ed",
@@ -2298,7 +2362,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-26T14:35:53.569838+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "6f7e79c4d594bc7e2678",
@@ -4785,7 +4849,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-22T04:36:18.653803+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2fdaef8da53fda1c0c27",
@@ -8000,7 +8064,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-12-15T08:28:50.405363+00:00",
-    "status": "closed"
+    "status": "open"
   },
   {
     "id": "cee32169dd133f129cac",
@@ -24274,7 +24338,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-10-23T15:12:07.368282+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "07132e0860c9cd1a038a",
@@ -36952,7 +37016,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-16T23:49:33.493152+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "23b18c1e14d3c054eafb",
@@ -37657,7 +37721,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-15T19:09:22.057270+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "763233478e30a9b9d262",
@@ -40497,7 +40561,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "3c59a7c5b1307dcd8b3b",
@@ -40529,7 +40593,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "51a6b4439f2a45ec4375",
@@ -40593,7 +40657,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d3090d36ae9edd893d6c",
@@ -40609,7 +40673,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "8defb5d08b257e146fee",
@@ -40625,7 +40689,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "7f1b5ee4b2df83d52f06",
@@ -40641,7 +40705,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d8e7762f9280b2a41a7a",
@@ -40657,7 +40721,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.523129+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "487b1ac37c00f71b0e14",
@@ -41492,7 +41556,7 @@
       "Analytics"
     ],
     "first_seen": "2026-09-14T14:26:16.522217+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "2f8c40bd45e10440e251",
@@ -41556,7 +41620,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.522217+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "efba8a90e5d92bc828a5",
@@ -45831,7 +45895,7 @@
       "Data Science"
     ],
     "first_seen": "2026-09-14T14:26:16.488938+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "d8b0b32ff3c5b7e61a40",
