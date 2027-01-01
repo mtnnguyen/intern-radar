@@ -1,5 +1,37 @@
 [
   {
+    "id": "4f2df96e53ccafd3c322",
+    "company": "City of Seattle",
+    "source": "simplify",
+    "title": "Data Analyst Intern",
+    "location": "Seattle, WA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589660-0",
+    "published_at": 1797926400,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2027-01-01T03:54:18.365983+00:00",
+    "status": "open"
+  },
+  {
+    "id": "c2766a881f6075252acd",
+    "company": "Stuller",
+    "source": "simplify",
+    "title": "Design Technologist Intern",
+    "location": "Lafayette, LA",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US",
+    "published_at": 1798762376,
+    "categories": [
+      "GIS / Geospatial"
+    ],
+    "first_seen": "2027-01-01T03:54:18.365938+00:00",
+    "status": "open"
+  },
+  {
     "id": "ae828801d723379d928a",
     "company": "Loblaw Companies",
     "source": "simplify",
@@ -3182,7 +3214,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-25T21:40:54.895086+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "55ae3cca2da2e716beb9",
@@ -3198,7 +3230,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-25T21:40:54.895062+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "4a46827f6724c4574442",
@@ -3454,7 +3486,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-12-25T21:40:54.894262+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "10632f47bbbce5fb324a",
@@ -4802,7 +4834,7 @@
       "Analytics"
     ],
     "first_seen": "2026-12-22T04:36:18.653723+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "88454c20caf276db571f",
@@ -7968,7 +8000,7 @@
       "GIS / Geospatial"
     ],
     "first_seen": "2026-12-15T08:28:50.405363+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "cee32169dd133f129cac",
@@ -13106,7 +13138,7 @@
       "Data Science"
     ],
     "first_seen": "2026-11-28T02:46:54.718773+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "fa0128a2314a61f231b2",
@@ -14890,7 +14922,7 @@
       "Machine Learning / AI"
     ],
     "first_seen": "2026-11-21T03:59:16.224732+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "1cc0de62ef175dd98b34",
