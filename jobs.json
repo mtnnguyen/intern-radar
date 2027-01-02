@@ -1,5 +1,21 @@
 [
   {
+    "id": "c21b6d6a37bcd25973f7",
+    "company": "Greenheck Group",
+    "source": "simplify",
+    "title": "Data Analyst Co-op",
+    "location": "Schofield, WI",
+    "description": "",
+    "employment_type": "internship",
+    "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1",
+    "published_at": 1795132800,
+    "categories": [
+      "Analytics"
+    ],
+    "first_seen": "2027-01-02T01:06:14.185090+00:00",
+    "status": "open"
+  },
+  {
     "id": "1882e904ade24d848130",
     "company": "Dollar Tree",
     "source": "simplify",
@@ -16445,7 +16461,7 @@
       "Data Engineering"
     ],
     "first_seen": "2026-11-14T16:09:56.308537+00:00",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "a00a9f830196aade0581",

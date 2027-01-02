@@ -6,7 +6,7 @@ Automatically discovers internships and co-op positions related to data science,
 
 **Active matching jobs:** 1132
 
-**New in the last 24 hours:** 9
+**New in the last 24 hours:** 7
 
 | Priority | New | Company | Position | Category | Location | Source | First Detected | Apply |
 |---|---|---|---|---|---|---|---|---|
@@ -160,7 +160,6 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Honeywell Aerospace | Information Systems Data Science Intern - IT | Data Science | United States | simplify | 2026-11-20 03:36 AM EST | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120471) |
 | 🇺🇸 USA |  | Honeywell Aerospace | Information Systems Data Science Intern | Data Science | United States | simplify | 2026-11-20 03:36 AM EST | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238) |
 | 🇺🇸 USA |  | Publicis Groupe | Identity Analytics Intern | Analytics | Chicago, IL | simplify | 2026-11-19 08:11 PM EST | [Apply](https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us) |
-| 🇺🇸 USA |  | Camping World | Data Engineering Intern | Data Engineering | Chicago, IL, Lincolnshire, IL | simplify | 2026-11-14 11:09 AM EST | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297) |
 | 🇺🇸 USA |  | Amazon | Robotics Applied Scientist 2 Intern - Robotics | Machine Learning / AI | Seattle, WA, North Reading, MA, NYC, Bellevue, WA, Sunnyvale, CA, Westborough, MA | simplify | 2026-11-13 09:53 PM EST | [Apply](https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states) |
 | 🇺🇸 USA |  | Bask Health | Machine Learning Engineer Intern | Machine Learning / AI | Remote in USA | simplify | 2026-11-12 09:42 PM EST | [Apply](https://apply.workable.com/bask-health-1/j/71AEBBCADE/apply) |
 | 🇺🇸 USA |  | Environmental Defense Fund | Consumer Energy Analytics Intern | Analytics | Remote in USA, St. Petersburg, FL | simplify | 2026-11-12 09:42 PM EST | [Apply](https://osv-edf.wd5.myworkdayjobs.com/Confidential/job/Remote---US-Home/Florida-Consumer-Energy-Analytics-Intern_REQ-002752) |
@@ -259,13 +258,14 @@ Automatically discovers internships and co-op positions related to data science,
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Undergraduate Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664780) |
 | 🇺🇸 USA |  | Apple | Machine Learning and Artificial Intelligence Intern | Machine Learning / AI | United States | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://jobs.apple.com/en-us/details/200664221) |
 | 🇺🇸 USA |  | Expedia Group | Machine Learning Science Intern | Machine Learning / AI | Austin, TX, San Jose, CA | simplify | 2026-09-14 10:26 AM EDT | [Apply](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585) |
+| 🌎 Other | 🔥 NEW | Greenheck Group | Data Analyst Co-op | Analytics | Schofield, WI | simplify | 2027-01-01 08:06 PM EST | [Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1) |
 | 🌎 Other | 🔥 NEW | Dollar Tree | Supply Chain Intern - Engineering & Analytics | Analytics | Chesapeake, VA | simplify | 2027-01-01 07:11 AM EST | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) |
 | 🌎 Other | 🔥 NEW | Dollar Tree | Merchandising Intern Co-op - Advanced Analytics | Analytics | Chesapeake, VA | simplify | 2027-01-01 07:11 AM EST | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) |
 | 🌎 Other | 🔥 NEW | Pasco County | GIS Intern - GIS, Utilities | GIS / Geospatial | Land O' Lakes, FL | simplify | 2027-01-01 07:11 AM EST | [Apply](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0) |
 | 🌎 Other | 🔥 NEW | Stuller | Design Technologist Intern | GIS / Geospatial | Lafayette, LA | simplify | 2026-12-31 10:54 PM EST | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
-| 🌎 Other | 🔥 NEW | Empower | Data Scientist Intern | Data Science | Greenwood Village, CO | simplify | 2026-12-31 06:23 PM EST | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) |
-| 🌎 Other | 🔥 NEW | Great West Casualty Company | Data Science Intern | Data Science | South Sioux City, NE, Sioux City, IA | simplify | 2026-12-31 06:23 PM EST | [Apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) |
-| 🌎 Other | 🔥 NEW | Mayo Clinic | Computational Pathology and AI Intern | Machine Learning / AI | Rochester, MN | simplify | 2026-12-31 06:23 PM EST | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) |
+| 🌎 Other |  | Empower | Data Scientist Intern | Data Science | Greenwood Village, CO | simplify | 2026-12-31 06:23 PM EST | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) |
+| 🌎 Other |  | Great West Casualty Company | Data Science Intern | Data Science | South Sioux City, NE, Sioux City, IA | simplify | 2026-12-31 06:23 PM EST | [Apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) |
+| 🌎 Other |  | Mayo Clinic | Computational Pathology and AI Intern | Machine Learning / AI | Rochester, MN | simplify | 2026-12-31 06:23 PM EST | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) |
 | 🌎 Other |  | Shamrock Trading | Analytics Engineer Intern | Data Engineering, Analytics | Overland Park, KS | simplify | 2026-12-31 12:57 PM EST | [Apply](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) |
 | 🌎 Other |  | State of Iowa | Engineering Data Analytics Intern | Analytics | Ames, IA | simplify | 2026-12-30 09:54 PM EST | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5593990-0) |
 | 🌎 Other |  | The Church of Jesus Christ of Latter-day Saints | Data Analytics Intern - Meetinghouse Facilities | Analytics | Salt Lake City, UT | simplify | 2026-12-30 09:54 PM EST | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728) |
